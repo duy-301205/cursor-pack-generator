@@ -1,0 +1,312 @@
+{
+  "visual_mass_range": [
+    718.43,
+    726.43
+  ],
+  "technical": "passed",
+  "approval": "pending",
+  "role": "link",
+  "revision": "r1",
+  "events": [],
+  "frames": [
+    {
+      "main_bounds": [
+        9,
+        5,
+        41,
+        41
+      ],
+      "alpha_bounds": [
+        6,
+        2,
+        44,
+        44
+      ],
+      "functional_mass": 685.37,
+      "visual_mass": 725.73,
+      "decorative_mass": 40.36,
+      "stroke_proxy": 19.04,
+      "hotspot": [
+        20,
+        6
+      ],
+      "minimum_padding": 2
+    },
+    {
+      "main_bounds": [
+        9,
+        5,
+        41,
+        41
+      ],
+      "alpha_bounds": [
+        6,
+        2,
+        44,
+        44
+      ],
+      "functional_mass": 685.37,
+      "visual_mass": 724.75,
+      "decorative_mass": 39.38,
+      "stroke_proxy": 19.04,
+      "hotspot": [
+        20,
+        6
+      ],
+      "minimum_padding": 2
+    },
+    {
+      "main_bounds": [
+        9,
+        5,
+        41,
+        41
+      ],
+      "alpha_bounds": [
+        6,
+        2,
+        44,
+        44
+      ],
+      "functional_mass": 685.37,
+      "visual_mass": 722.96,
+      "decorative_mass": 37.6,
+      "stroke_proxy": 19.04,
+      "hotspot": [
+        20,
+        6
+      ],
+      "minimum_padding": 2
+    },
+    {
+      "main_bounds": [
+        9,
+        5,
+        41,
+        41
+      ],
+      "alpha_bounds": [
+        6,
+        2,
+        44,
+        44
+      ],
+      "functional_mass": 685.37,
+      "visual_mass": 718.43,
+      "decorative_mass": 33.06,
+      "stroke_proxy": 19.04,
+      "hotspot": [
+        20,
+        6
+      ],
+      "minimum_padding": 2
+    },
+    {
+      "main_bounds": [
+        9,
+        5,
+        41,
+        41
+      ],
+      "alpha_bounds": [
+        6,
+        2,
+        45,
+        44
+      ],
+      "functional_mass": 685.37,
+      "visual_mass": 719.74,
+      "decorative_mass": 34.37,
+      "stroke_proxy": 19.04,
+      "hotspot": [
+        20,
+        6
+      ],
+      "minimum_padding": 2
+    },
+    {
+      "main_bounds": [
+        9,
+        5,
+        41,
+        41
+      ],
+      "alpha_bounds": [
+        6,
+        2,
+        46,
+        44
+      ],
+      "functional_mass": 685.37,
+      "visual_mass": 721.9,
+      "decorative_mass": 36.53,
+      "stroke_proxy": 19.04,
+      "hotspot": [
+        20,
+        6
+      ],
+      "minimum_padding": 2
+    },
+    {
+      "main_bounds": [
+        9,
+        5,
+        41,
+        41
+      ],
+      "alpha_bounds": [
+        6,
+        2,
+        46,
+        44
+      ],
+      "functional_mass": 685.37,
+      "visual_mass": 721.84,
+      "decorative_mass": 36.47,
+      "stroke_proxy": 19.04,
+      "hotspot": [
+        20,
+        6
+      ],
+      "minimum_padding": 2
+    },
+    {
+      "main_bounds": [
+        9,
+        5,
+        41,
+        41
+      ],
+      "alpha_bounds": [
+        6,
+        2,
+        45,
+        44
+      ],
+      "functional_mass": 685.37,
+      "visual_mass": 722.48,
+      "decorative_mass": 37.11,
+      "stroke_proxy": 19.04,
+      "hotspot": [
+        20,
+        6
+      ],
+      "minimum_padding": 2
+    },
+    {
+      "main_bounds": [
+        9,
+        5,
+        41,
+        41
+      ],
+      "alpha_bounds": [
+        6,
+        2,
+        44,
+        44
+      ],
+      "functional_mass": 685.37,
+      "visual_mass": 725.18,
+      "decorative_mass": 39.81,
+      "stroke_proxy": 19.04,
+      "hotspot": [
+        20,
+        6
+      ],
+      "minimum_padding": 2
+    },
+    {
+      "main_bounds": [
+        9,
+        5,
+        41,
+        41
+      ],
+      "alpha_bounds": [
+        6,
+        2,
+        44,
+        44
+      ],
+      "functional_mass": 685.37,
+      "visual_mass": 725.9,
+      "decorative_mass": 40.53,
+      "stroke_proxy": 19.04,
+      "hotspot": [
+        20,
+        6
+      ],
+      "minimum_padding": 2
+    },
+    {
+      "main_bounds": [
+        9,
+        5,
+        41,
+        41
+      ],
+      "alpha_bounds": [
+        6,
+        2,
+        44,
+        44
+      ],
+      "functional_mass": 685.37,
+      "visual_mass": 725.71,
+      "decorative_mass": 40.35,
+      "stroke_proxy": 19.04,
+      "hotspot": [
+        20,
+        6
+      ],
+      "minimum_padding": 2
+    },
+    {
+      "main_bounds": [
+        9,
+        5,
+        41,
+        41
+      ],
+      "alpha_bounds": [
+        6,
+        2,
+        44,
+        44
+      ],
+      "functional_mass": 685.37,
+      "visual_mass": 726.43,
+      "decorative_mass": 41.06,
+      "stroke_proxy": 19.04,
+      "hotspot": [
+        20,
+        6
+      ],
+      "minimum_padding": 2
+    }
+  ],
+  "unique_frames": 12,
+  "loop_pixel_deltas": [
+    32656,
+    27510,
+    28680,
+    25819,
+    18845,
+    17234,
+    29810,
+    34550,
+    36206,
+    19923,
+    29458,
+    27465
+  ],
+  "protected_area": [
+    18,
+    4,
+    23,
+    9
+  ],
+  "visual_review": "pending",
+  "animation_revision": "r1"
+}

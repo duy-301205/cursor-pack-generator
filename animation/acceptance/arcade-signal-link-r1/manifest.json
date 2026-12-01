@@ -1,0 +1,26 @@
+{
+  "role": "link",
+  "revision": "r1",
+  "candidate": false,
+  "base_scene_sha256": "cef51ee10fe403265710070f26fd44329e5fd3bd54854770ca1eb084fcc7557e",
+  "roles": {
+    "link": {
+      "hotspot": [
+        20,
+        4
+      ],
+      "ani": "arcade-signal-link-compatible.ani",
+      "preview": "link-preview.png"
+    }
+  },
+  "sha256": {
+    "animation-spec.json": "1b8b2af6ac401a679d86af261ce088baad7bf10ed7dc4565189ca2490cd775a9",
+    "arcade-signal-link-compatible.ani": "1d780b39f9b3c785d0e0fa14a1b78eb8757fe1bdf2ac00366ac778c87f8989d3",
+    "frame-set.json": "7251b641f79b67dfab461bed326c52399b616efab2525c8f77ec8d4c6865fca2",
+    "frame-sheet.png": "8f8bbc6b9c796add84fdfb5e80a7563a9c30e1d2fdc82f95923ce1ff7e11b3d9",
+    "functional-mask.png": "c417e35c12cce1b1afa4b7cf3e1937aae9b0c345ef7b1117062415d600c2339f",
+    "link-preview.png": "9bde63465481fca493c1cdf94f8fd33dc2bb425de3dea2d4713b9de7517e609c",
+    "playback.json": "a8a0479542a0afe07d612392c3321623aeb06f68462174f1a9cbedbf16c7bb72",
+    "qc.json": "95bee7b9b344f74346f2a8fee95bdfbb147874daa2cc587cfed31e0be175a835"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "precision-extension",
+  "role": "precision",
+  "base_revision": "r1",
+  "duration_jiffies": 42,
+  "sampling": {
+    "frames": 7
+  },
+  "decorations": [
+    {
+      "id": "accent",
+      "center": [
+        34,
+        11
+      ],
+      "shapes": [
+        {
+          "kind": "polygon",
+          "points": [
+            [
+              34,
+              8
+            ],
+            [
+              37,
+              11
+            ],
+            [
+              34,
+              14
+            ],
+            [
+              31,
+              11
+            ]
+          ],
+          "color": "glint",
+          "width": 1
+        }
+      ]
+    }
+  ],
+  "tracks": {
+    "accent": [
+      {
+        "preset": "faceted-swing"
+      }
+    ]
+  }
+}

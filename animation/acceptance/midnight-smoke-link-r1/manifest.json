@@ -1,0 +1,26 @@
+{
+  "role": "link",
+  "revision": "r1",
+  "candidate": false,
+  "base_scene_sha256": "d80a8b287b499d91364f08a4f467fe124062b80c26b138320d320cbf3adcf36d",
+  "roles": {
+    "link": {
+      "hotspot": [
+        20,
+        6
+      ],
+      "ani": "midnight-smoke-link-compatible.ani",
+      "preview": "link-preview.png"
+    }
+  },
+  "sha256": {
+    "animation-spec.json": "c037286b6a51dfd6a2bdcfc08da3d41810ed4d82fd09ec70b11ad09e2ff4f20c",
+    "frame-set.json": "17bed64ecf95102593186dd1e8f6330bf6b2680ee5e8c45d294e2e5e90009981",
+    "frame-sheet.png": "8a6dde46456f75ab6bd908646751a3baf6698761807f0cd2e6154af082fec4c7",
+    "functional-mask.png": "0b263416113ded226c8005478779b250e72b617501d8fdecb4e8250f9bb1c203",
+    "link-preview.png": "52f096c4dcade695761fcd1898ff565797a79a1dfa681637e095c16d26e95d98",
+    "midnight-smoke-link-compatible.ani": "04da0b7691195ab00bfdbe6cee82908dbb6b5bdba1a8d18956b18daf28fc135d",
+    "playback.json": "6c90a36666033502a57f57c387a9c882e9043a12986f22a3e5ac8894101ba4e1",
+    "qc.json": "9d2a7acc9cd85020f22d9ed3d6222945e8e62d74dda1b2fa09169a725a42549b"
+  }
+}

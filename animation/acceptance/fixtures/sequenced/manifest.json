@@ -1,0 +1,22 @@
+{
+  "role": "working",
+  "revision": "E",
+  "candidate": false,
+  "base_scene_sha256": "1d599ea5d09c7b4d910761324546040057ff2bee2b59ae5c506659cf002e9318",
+  "roles": {
+    "working": {
+      "hotspot": [
+        5,
+        6
+      ],
+      "ani": "crystal-working-compatible.ani",
+      "preview": "working-preview.png"
+    }
+  },
+  "sha256": {
+    "animation-spec.json": "4b045b8984a865fee15a4680191686aef4c30a9d39d7c0203ffb70babf6ca6ec",
+    "crystal-working-compatible.ani": "3067e1014e17bbb04ddc292dca680ae9c766186f73ece9cc8f294d055d773f3a",
+    "playback.json": "be92577f4868c8d8d18415c5c5d1705bbbb3eb1d440dd8e50f07430332132ba7",
+    "working-preview.png": "da1a2e4b8ff8631527331e2954437f57b775f4f5c1305d40d7687a40cd59d33d"
+  }
+}

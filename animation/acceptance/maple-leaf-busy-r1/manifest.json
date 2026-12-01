@@ -1,0 +1,26 @@
+{
+  "role": "busy",
+  "revision": "r1",
+  "candidate": false,
+  "base_scene_sha256": "213627cdfeecafd2b6f0331748ce2b9a107fd2472862a394ea0c50c6d5a70e47",
+  "roles": {
+    "busy": {
+      "hotspot": [
+        24,
+        24
+      ],
+      "ani": "maple-leaf-busy-compatible.ani",
+      "preview": "busy-preview.png"
+    }
+  },
+  "sha256": {
+    "animation-spec.json": "60cb08fc7f3e9fd3944545c53c748b17d2637d64b83b6b25f9027ff67883904d",
+    "busy-preview.png": "c9196a9b76c0567feaaf6fafd73ac2816eed7f0cde38e6174bfb9a2a28f6b352",
+    "frame-set.json": "70705cc79c930fbbdec58c8e636cc1a70044c3b9db428b896c4769625760f551",
+    "frame-sheet.png": "405eb04845bbb34e65d35ea584fa3ed99860eca3c097c787b8db84aaba606d0d",
+    "functional-mask.png": "7415045ff64e89671101b8f19b792564772b8d7dd0c5bbc43fdaa98790a49cd3",
+    "maple-leaf-busy-compatible.ani": "0966b4161e39743fbba040964d3af349b040ad036da93504e961201ee7d09c0c",
+    "playback.json": "951f0e19ec18ba311e7a99936bbcc436143bbd3b044e7e19cc1c1e844971f56b",
+    "qc.json": "3c66746c680393b72ca95f8d5f6d648bb6fd0dc81c8ea67b5b998140fc2a5587"
+  }
+}

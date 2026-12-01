@@ -1,0 +1,26 @@
+{
+  "role": "busy",
+  "revision": "r1",
+  "candidate": false,
+  "base_scene_sha256": "818ef7750cd6c8effcc2a3fea5ad460163d194d4c93e0ef19476831e0e347d25",
+  "roles": {
+    "busy": {
+      "hotspot": [
+        24,
+        24
+      ],
+      "ani": "arcade-signal-busy-compatible.ani",
+      "preview": "busy-preview.png"
+    }
+  },
+  "sha256": {
+    "animation-spec.json": "a9cddffccdf4ac723d7236dfa796d9fa8a3454fd7ddecc13edcdb3ca10c6931c",
+    "arcade-signal-busy-compatible.ani": "c6474c651b83a8b3d794443c304f8296e792e195ed639592d67c7f21f38a8cc7",
+    "busy-preview.png": "3dd7d6b110e73e0c3d3dbed8d0d7229b116bfbd784b22b27000393a6f2b63c64",
+    "frame-set.json": "70705cc79c930fbbdec58c8e636cc1a70044c3b9db428b896c4769625760f551",
+    "frame-sheet.png": "4912de0feb2df72d3c9ed16ac2e72ca28d67cf77b6c08ac7ed19a1025b17e90b",
+    "functional-mask.png": "63d1d57ddd4ba065e2bae13d7db1516968625f0e7ced27fb0789e3ac5a2eeba8",
+    "playback.json": "951f0e19ec18ba311e7a99936bbcc436143bbd3b044e7e19cc1c1e844971f56b",
+    "qc.json": "07c9aeadc0283ab960c7951fc823252ee152c9c13cdaffd135b8e26b22b1544b"
+  }
+}

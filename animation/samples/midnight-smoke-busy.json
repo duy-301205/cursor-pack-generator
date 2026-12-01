@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "id": "midnight-smoke-busy",
+  "role": "busy",
+  "base_revision": "r1",
+  "duration_jiffies": 72,
+  "loop": "repeat",
+  "profile": "dword48",
+  "sampling": {
+    "frames": 12
+  },
+  "functional_layers": [
+    "functional"
+  ],
+  "constraints": {
+    "protected_radius": 2,
+    "allow_hold": true
+  },
+  "decorations": [
+    {
+      "id": "ribbon",
+      "center": [
+        18,
+        12
+      ],
+      "shapes": [
+        {
+          "kind": "line",
+          "points": [
+            [
+              14,
+              15
+            ],
+            [
+              18,
+              10
+            ],
+            [
+              21,
+              12
+            ],
+            [
+              23,
+              8
+            ]
+          ],
+          "color": "shade",
+          "width": 3
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              14,
+              14
+            ],
+            [
+              17,
+              11
+            ],
+            [
+              21,
+              11
+            ]
+          ],
+          "color": "glint",
+          "width": 1.2
+        }
+      ]
+    },
+    {
+      "id": "second",
+      "center": [
+        24,
+        36
+      ],
+      "shapes": [
+        {
+          "kind": "line",
+          "points": [
+            [
+              17,
+              34
+            ],
+            [
+              20,
+              38
+            ],
+            [
+              26,
+              39
+            ],
+            [
+              31,
+              34
+            ]
+          ],
+          "color": "shade",
+          "width": 3
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              20,
+              37
+            ],
+            [
+              25,
+              38
+            ],
+            [
+              29,
+              36
+            ]
+          ],
+          "color": "glint",
+          "width": 1
+        }
+      ]
+    }
+  ],
+  "tracks": {
+    "ribbon": [
+      {
+        "preset": "ribbon-breathe"
+      },
+      {
+        "behavior": "path-follow",
+        "parameters": {
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              2
+            ],
+            [
+              1,
+              4
+            ]
+          ]
+        }
+      }
+    ],
+    "second": [
+      {
+        "preset": "ribbon-breathe",
+        "phase": 0.4
+      }
+    ]
+  },
+  "hidden_layers": [
+    "motion"
+  ]
+}

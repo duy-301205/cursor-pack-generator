@@ -1,0 +1,278 @@
+{
+  "schema_version": 1,
+  "id": "arcade-signal-busy",
+  "role": "busy",
+  "base_revision": "r1",
+  "duration_jiffies": 72,
+  "loop": "repeat",
+  "profile": "dword48",
+  "sampling": {
+    "frames": 12
+  },
+  "functional_layers": [
+    "functional"
+  ],
+  "constraints": {
+    "protected_radius": 2,
+    "allow_hold": true
+  },
+  "decorations": [
+    {
+      "id": "pixel0",
+      "center": [
+        20,
+        12
+      ],
+      "shapes": [
+        {
+          "kind": "polygon",
+          "points": [
+            [
+              18,
+              10
+            ],
+            [
+              22,
+              10
+            ],
+            [
+              22,
+              14
+            ],
+            [
+              18,
+              14
+            ]
+          ],
+          "color": "shade",
+          "width": 1
+        }
+      ]
+    },
+    {
+      "id": "pixel1",
+      "center": [
+        25,
+        12
+      ],
+      "shapes": [
+        {
+          "kind": "polygon",
+          "points": [
+            [
+              23,
+              10
+            ],
+            [
+              27,
+              10
+            ],
+            [
+              27,
+              14
+            ],
+            [
+              23,
+              14
+            ]
+          ],
+          "color": "glint",
+          "width": 1
+        }
+      ]
+    },
+    {
+      "id": "pixel2",
+      "center": [
+        30,
+        12
+      ],
+      "shapes": [
+        {
+          "kind": "polygon",
+          "points": [
+            [
+              28,
+              10
+            ],
+            [
+              32,
+              10
+            ],
+            [
+              32,
+              14
+            ],
+            [
+              28,
+              14
+            ]
+          ],
+          "color": "shade",
+          "width": 1
+        }
+      ]
+    }
+  ],
+  "tracks": {
+    "pixel0": [
+      {
+        "property": "y",
+        "easing": "step",
+        "phase": 0.0,
+        "keyframes": [
+          [
+            0,
+            0
+          ],
+          [
+            0.25,
+            -3
+          ],
+          [
+            0.5,
+            -5
+          ],
+          [
+            0.75,
+            -3
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "property": "opacity",
+        "easing": "step",
+        "phase": 0.0,
+        "keyframes": [
+          [
+            0,
+            0.45
+          ],
+          [
+            0.25,
+            1
+          ],
+          [
+            0.75,
+            0.7
+          ],
+          [
+            1,
+            0.45
+          ]
+        ]
+      }
+    ],
+    "pixel1": [
+      {
+        "property": "y",
+        "easing": "step",
+        "phase": 0.3333333333333333,
+        "keyframes": [
+          [
+            0,
+            0
+          ],
+          [
+            0.25,
+            -3
+          ],
+          [
+            0.5,
+            -5
+          ],
+          [
+            0.75,
+            -3
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "property": "opacity",
+        "easing": "step",
+        "phase": 0.3333333333333333,
+        "keyframes": [
+          [
+            0,
+            0.45
+          ],
+          [
+            0.25,
+            1
+          ],
+          [
+            0.75,
+            0.7
+          ],
+          [
+            1,
+            0.45
+          ]
+        ]
+      }
+    ],
+    "pixel2": [
+      {
+        "property": "y",
+        "easing": "step",
+        "phase": 0.6666666666666666,
+        "keyframes": [
+          [
+            0,
+            0
+          ],
+          [
+            0.25,
+            -3
+          ],
+          [
+            0.5,
+            -5
+          ],
+          [
+            0.75,
+            -3
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "property": "opacity",
+        "easing": "step",
+        "phase": 0.6666666666666666,
+        "keyframes": [
+          [
+            0,
+            0.45
+          ],
+          [
+            0.25,
+            1
+          ],
+          [
+            0.75,
+            0.7
+          ],
+          [
+            1,
+            0.45
+          ]
+        ]
+      }
+    ]
+  },
+  "hidden_layers": [
+    "motion"
+  ]
+}

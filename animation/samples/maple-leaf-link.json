@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "id": "maple-leaf-link",
+  "role": "link",
+  "base_revision": "r1",
+  "duration_jiffies": 72,
+  "loop": "repeat",
+  "profile": "dword48",
+  "sampling": {
+    "frames": 12
+  },
+  "functional_layers": [
+    "functional"
+  ],
+  "constraints": {
+    "protected_radius": 2,
+    "allow_hold": true
+  },
+  "attachments": {
+    "spark": {
+      "parent": "leaf0",
+      "point": [
+        40,
+        8
+      ],
+      "local": [
+        36,
+        13
+      ]
+    }
+  },
+  "decorations": [
+    {
+      "id": "leaf0",
+      "center": [
+        36,
+        13
+      ],
+      "shapes": [
+        {
+          "kind": "polygon",
+          "points": [
+            [
+              32,
+              15
+            ],
+            [
+              35,
+              9
+            ],
+            [
+              41,
+              8
+            ],
+            [
+              40,
+              14
+            ],
+            [
+              36,
+              17
+            ]
+          ],
+          "color": "shade",
+          "width": 1
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              33,
+              16
+            ],
+            [
+              39,
+              10
+            ]
+          ],
+          "color": "glint",
+          "width": 1.2
+        }
+      ]
+    },
+    {
+      "id": "spark",
+      "center": [
+        36,
+        13
+      ],
+      "shapes": [
+        {
+          "kind": "dot",
+          "points": [
+            [
+              36,
+              13
+            ]
+          ],
+          "color": "glint",
+          "width": 1
+        }
+      ]
+    }
+  ],
+  "tracks": {
+    "leaf0": [
+      {
+        "preset": "leaf-drift",
+        "overrides": {
+          "path-follow": {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                -2,
+                1
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "hidden_layers": []
+}

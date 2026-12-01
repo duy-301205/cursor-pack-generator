@@ -1,0 +1,26 @@
+{
+  "role": "busy",
+  "revision": "r1",
+  "candidate": false,
+  "base_scene_sha256": "ca2727719c9ba19c3a6c475dc3ddd59f579029277d41f15dc7cc62eb5f0319a1",
+  "roles": {
+    "busy": {
+      "hotspot": [
+        24,
+        24
+      ],
+      "ani": "midnight-smoke-busy-compatible.ani",
+      "preview": "busy-preview.png"
+    }
+  },
+  "sha256": {
+    "animation-spec.json": "3a766275613336ff186bd16ba7d9d41c6b0b8c4708149da94523a7fd05c751b6",
+    "busy-preview.png": "091ecc10cd628a301cac11f7528a71414bb6ad0e40ce3af265497ea0be761e3f",
+    "frame-set.json": "70705cc79c930fbbdec58c8e636cc1a70044c3b9db428b896c4769625760f551",
+    "frame-sheet.png": "a8945d78d7eab4050626be1fc7a19c6a4df2cd7b0896be82b422953cefeacd8e",
+    "functional-mask.png": "7415045ff64e89671101b8f19b792564772b8d7dd0c5bbc43fdaa98790a49cd3",
+    "midnight-smoke-busy-compatible.ani": "773ae0b65f2776dea8730be98c12a55aacbf9a3449e5c18dfc3f56b44e0f5362",
+    "playback.json": "951f0e19ec18ba311e7a99936bbcc436143bbd3b044e7e19cc1c1e844971f56b",
+    "qc.json": "6096d35e699726bdb91844bd8d2c90d3b09ba01a900d898c11e47c0a3021e914"
+  }
+}

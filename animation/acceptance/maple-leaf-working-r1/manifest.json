@@ -1,0 +1,26 @@
+{
+  "role": "working",
+  "revision": "r1",
+  "candidate": false,
+  "base_scene_sha256": "2c5bad2d3784c35cb62a5c05531332e9981053165df4237d6bd7e8951f72d424",
+  "roles": {
+    "working": {
+      "hotspot": [
+        5,
+        6
+      ],
+      "ani": "maple-leaf-working-compatible.ani",
+      "preview": "working-preview.png"
+    }
+  },
+  "sha256": {
+    "animation-spec.json": "bc74faf7c085b4ceb9e7cbb6a2272cd623e68243ea12aeb348562836c14579f2",
+    "frame-set.json": "48fa29895057a4e3c718cdc541c8d5ea5a565bcaf196aa79f09f9a6a6f9a2320",
+    "frame-sheet.png": "705cd0cc1d8e0d647aaf1ac35a302769e4e6f91bac2f7f28aa2dbf47ed865f5f",
+    "functional-mask.png": "e59ea24c36f364ec867fd6f5bea35fcbe22a9a9600e6476f5825de689b61ff10",
+    "maple-leaf-working-compatible.ani": "231bcb18343bc6899f9cfe6ed49eb705ca147289340a151a5d299448bf94372e",
+    "playback.json": "ae764f7792ae5b32d29b249a7e32cc46998b8c857c3afb5c72d28e32b853168e",
+    "qc.json": "adc3781d5b7b4efaf6b605e1df1cd167651166d17a579d54e873f0cea0cab0e6",
+    "working-preview.png": "278317257860403a2cadcf72a1cecc1f95f9d2606dce6042cad7aaf6653481aa"
+  }
+}

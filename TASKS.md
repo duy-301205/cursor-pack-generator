@@ -38,16 +38,18 @@ Trạng thái: `[ ]` chưa làm, `[~]` đang làm (ghi bằng text IN_PROGRESS n
 
 **Gate P2:** kỹ thuật đã bàn giao, chờ người dùng nghiệm thu nghệ thuật và cho phép Phase 3.
 
-## P3 — Animation & ANI (depends P2 và CG-003)
+## P3 — Universal Animation & ANI (đã được phê duyệt)
 
-- [ ] CG-301: Layer track model, periodic/keyframe interpolation, static functional lock, motion bounds.
-- [ ] CG-302: Orbit, sway, pulse, path-following; smoke và spider constraints; 12 frame loop.
-- [ ] CG-303: Render busy/working/link, kiểm tra static layer, fixed hotspot, seam, frame bounds.
-- [ ] CG-304: ANI encoder theo profile đã duyệt; independent decoder; unit test RIFF, stride, offsets, flags, rate/seq, malformed files.
-- [ ] CG-305: Decode preview frame đầu, so pixel PNG, tạo 3 QC sheets.
-- [ ] CG-306: Kiểm thử validator cũ và Windows smoke test nếu có môi trường; ghi rõ phần chưa thể test.
+- [x] CG-301: Layer track model, periodic/keyframe interpolation, static functional lock, motion bounds.
+- [x] CG-302: Orbit, sway, pulse, path-following; smoke và spider constraints; 12 frame loop.
+- [x] CG-303: Render busy/working/link, kiểm tra static layer, fixed hotspot, seam, frame bounds.
+- [x] CG-304: ANI encoder theo profile đã duyệt; independent decoder; unit test RIFF, stride, offsets, flags, rate/seq, malformed files.
+- [x] CG-305: Decode preview frame đầu, so pixel PNG, tạo 3 QC sheets.
+- [x] CG-306: Kiểm thử validator cũ và Windows smoke test nếu có môi trường; ghi rõ phần chưa thể test.
 
-**Gate P3:** 3 ANI mỗi concept, binary tests pass, preview khớp pixel, visual loop được duyệt; không gọi tương thích nếu chưa test.
+- [x] CG-P3-ACCEPTANCE: 12 ANI chính, test A–J, regression đầy đủ và tài liệu handoff.
+
+**Gate P3:** bộ kỹ thuật bàn giao, chờ nghiệm thu chuyển động ở 48 px và phê duyệt Phase 4. Các gate chưa xác minh xem docs/animation/phase3.md.
 
 ## P4 — Project, Storage, QC, Export, API và Backend E2E (depends P3)
 

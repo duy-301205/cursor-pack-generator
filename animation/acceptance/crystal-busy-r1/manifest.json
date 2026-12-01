@@ -1,0 +1,26 @@
+{
+  "role": "busy",
+  "revision": "r1",
+  "candidate": false,
+  "base_scene_sha256": "13b1381e9b5b4d90add98339401f47e3e843196925e263494faeb8e374486dad",
+  "roles": {
+    "busy": {
+      "hotspot": [
+        24,
+        24
+      ],
+      "ani": "crystal-busy-compatible.ani",
+      "preview": "busy-preview.png"
+    }
+  },
+  "sha256": {
+    "animation-spec.json": "95e10a82a10634b387c3f50d0c2ec260e89447feb72c3cd16c61092f55820934",
+    "busy-preview.png": "5706cfaad5c3815934cdd70c6a50d93832f67c074595a0387b2db7ec4dcec614",
+    "crystal-busy-compatible.ani": "35b42b2dc62402b20b390ca303b582483f1a03dcc72312e984bf6d2880d74973",
+    "frame-set.json": "70705cc79c930fbbdec58c8e636cc1a70044c3b9db428b896c4769625760f551",
+    "frame-sheet.png": "5a1a2e6d93b9ac5cf42b5c685d2a5f959b457c68ce2af677f853cfe19ba3047a",
+    "functional-mask.png": "9d89e51d33975c8033cfa25228c21991882b8d4b962a2265323fff2fd2bc85b5",
+    "playback.json": "951f0e19ec18ba311e7a99936bbcc436143bbd3b044e7e19cc1c1e844971f56b",
+    "qc.json": "8206299a376b20ae08cd144a3a227c3c77ab6382894abe4973aa857fce01de59"
+  }
+}

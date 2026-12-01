@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "midnight-smoke-working",
+  "role": "working",
+  "base_revision": "r1",
+  "duration_jiffies": 72,
+  "loop": "repeat",
+  "profile": "dword48",
+  "sampling": {
+    "frames": 12
+  },
+  "functional_layers": [
+    "functional"
+  ],
+  "constraints": {
+    "protected_radius": 2,
+    "allow_hold": true
+  },
+  "tracks": {
+    "motion": [
+      {
+        "behavior": "authored-plumes",
+        "phase": 0.12,
+        "parameters": {
+          "amplitude": 2.4
+        }
+      }
+    ]
+  }
+}

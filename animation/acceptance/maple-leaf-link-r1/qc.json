@@ -1,0 +1,312 @@
+{
+  "visual_mass_range": [
+    737.95,
+    739.52
+  ],
+  "technical": "passed",
+  "approval": "pending",
+  "role": "link",
+  "revision": "r1",
+  "events": [],
+  "frames": [
+    {
+      "main_bounds": [
+        8,
+        5,
+        41,
+        41
+      ],
+      "alpha_bounds": [
+        5,
+        2,
+        43,
+        44
+      ],
+      "functional_mass": 687.13,
+      "visual_mass": 738.95,
+      "decorative_mass": 51.82,
+      "stroke_proxy": 19.09,
+      "hotspot": [
+        20,
+        6
+      ],
+      "minimum_padding": 2
+    },
+    {
+      "main_bounds": [
+        8,
+        5,
+        41,
+        41
+      ],
+      "alpha_bounds": [
+        5,
+        2,
+        43,
+        44
+      ],
+      "functional_mass": 687.13,
+      "visual_mass": 739.42,
+      "decorative_mass": 52.29,
+      "stroke_proxy": 19.09,
+      "hotspot": [
+        20,
+        6
+      ],
+      "minimum_padding": 2
+    },
+    {
+      "main_bounds": [
+        8,
+        5,
+        41,
+        41
+      ],
+      "alpha_bounds": [
+        5,
+        2,
+        43,
+        44
+      ],
+      "functional_mass": 687.13,
+      "visual_mass": 738.34,
+      "decorative_mass": 51.22,
+      "stroke_proxy": 19.09,
+      "hotspot": [
+        20,
+        6
+      ],
+      "minimum_padding": 2
+    },
+    {
+      "main_bounds": [
+        8,
+        5,
+        41,
+        41
+      ],
+      "alpha_bounds": [
+        5,
+        2,
+        43,
+        44
+      ],
+      "functional_mass": 687.13,
+      "visual_mass": 738.04,
+      "decorative_mass": 50.91,
+      "stroke_proxy": 19.09,
+      "hotspot": [
+        20,
+        6
+      ],
+      "minimum_padding": 2
+    },
+    {
+      "main_bounds": [
+        8,
+        5,
+        41,
+        41
+      ],
+      "alpha_bounds": [
+        5,
+        2,
+        45,
+        44
+      ],
+      "functional_mass": 687.13,
+      "visual_mass": 737.98,
+      "decorative_mass": 50.85,
+      "stroke_proxy": 19.09,
+      "hotspot": [
+        20,
+        6
+      ],
+      "minimum_padding": 2
+    },
+    {
+      "main_bounds": [
+        8,
+        5,
+        41,
+        41
+      ],
+      "alpha_bounds": [
+        5,
+        2,
+        45,
+        44
+      ],
+      "functional_mass": 687.13,
+      "visual_mass": 737.95,
+      "decorative_mass": 50.82,
+      "stroke_proxy": 19.09,
+      "hotspot": [
+        20,
+        6
+      ],
+      "minimum_padding": 2
+    },
+    {
+      "main_bounds": [
+        8,
+        5,
+        41,
+        41
+      ],
+      "alpha_bounds": [
+        5,
+        2,
+        45,
+        44
+      ],
+      "functional_mass": 687.13,
+      "visual_mass": 738.4,
+      "decorative_mass": 51.27,
+      "stroke_proxy": 19.09,
+      "hotspot": [
+        20,
+        6
+      ],
+      "minimum_padding": 2
+    },
+    {
+      "main_bounds": [
+        8,
+        5,
+        41,
+        41
+      ],
+      "alpha_bounds": [
+        5,
+        2,
+        44,
+        44
+      ],
+      "functional_mass": 687.13,
+      "visual_mass": 738.98,
+      "decorative_mass": 51.85,
+      "stroke_proxy": 19.09,
+      "hotspot": [
+        20,
+        6
+      ],
+      "minimum_padding": 2
+    },
+    {
+      "main_bounds": [
+        8,
+        5,
+        41,
+        41
+      ],
+      "alpha_bounds": [
+        5,
+        2,
+        43,
+        44
+      ],
+      "functional_mass": 687.13,
+      "visual_mass": 737.95,
+      "decorative_mass": 50.82,
+      "stroke_proxy": 19.09,
+      "hotspot": [
+        20,
+        6
+      ],
+      "minimum_padding": 2
+    },
+    {
+      "main_bounds": [
+        8,
+        5,
+        41,
+        41
+      ],
+      "alpha_bounds": [
+        5,
+        2,
+        43,
+        44
+      ],
+      "functional_mass": 687.13,
+      "visual_mass": 739.52,
+      "decorative_mass": 52.39,
+      "stroke_proxy": 19.09,
+      "hotspot": [
+        20,
+        6
+      ],
+      "minimum_padding": 2
+    },
+    {
+      "main_bounds": [
+        8,
+        5,
+        41,
+        41
+      ],
+      "alpha_bounds": [
+        5,
+        2,
+        43,
+        44
+      ],
+      "functional_mass": 687.13,
+      "visual_mass": 739.07,
+      "decorative_mass": 51.95,
+      "stroke_proxy": 19.09,
+      "hotspot": [
+        20,
+        6
+      ],
+      "minimum_padding": 2
+    },
+    {
+      "main_bounds": [
+        8,
+        5,
+        41,
+        41
+      ],
+      "alpha_bounds": [
+        5,
+        2,
+        43,
+        44
+      ],
+      "functional_mass": 687.13,
+      "visual_mass": 738.47,
+      "decorative_mass": 51.34,
+      "stroke_proxy": 19.09,
+      "hotspot": [
+        20,
+        6
+      ],
+      "minimum_padding": 2
+    }
+  ],
+  "unique_frames": 12,
+  "loop_pixel_deltas": [
+    19233,
+    26686,
+    28540,
+    37446,
+    34712,
+    18968,
+    27913,
+    39919,
+    39687,
+    24871,
+    34533,
+    26344
+  ],
+  "protected_area": [
+    18,
+    4,
+    23,
+    9
+  ],
+  "visual_review": "pending",
+  "animation_revision": "r1"
+}

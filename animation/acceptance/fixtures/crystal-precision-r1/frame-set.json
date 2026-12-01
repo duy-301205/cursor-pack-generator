@@ -1,0 +1,76 @@
+{
+  "profile": "dword48",
+  "hotspot": [
+    24,
+    24
+  ],
+  "base_revision": "r1",
+  "preview_kind": "rendered_frame_set",
+  "physical_frames": [
+    {
+      "id": 0,
+      "phase": 0.0,
+      "mask": "functional-mask.png"
+    },
+    {
+      "id": 1,
+      "phase": 0.14285714285714285,
+      "mask": "functional-mask.png"
+    },
+    {
+      "id": 2,
+      "phase": 0.2857142857142857,
+      "mask": "functional-mask.png"
+    },
+    {
+      "id": 3,
+      "phase": 0.42857142857142855,
+      "mask": "functional-mask.png"
+    },
+    {
+      "id": 4,
+      "phase": 0.5714285714285714,
+      "mask": "functional-mask.png"
+    },
+    {
+      "id": 5,
+      "phase": 0.7142857142857143,
+      "mask": "functional-mask.png"
+    },
+    {
+      "id": 6,
+      "phase": 0.8571428571428571,
+      "mask": "functional-mask.png"
+    }
+  ],
+  "steps": [
+    [
+      0,
+      6
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      6,
+      6
+    ]
+  ]
+}

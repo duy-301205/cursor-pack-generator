@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "id": "crystal-working",
+  "role": "working",
+  "base_revision": "r1",
+  "duration_jiffies": 39,
+  "loop": "repeat",
+  "profile": "dword48",
+  "sampling": {
+    "frames": 8,
+    "sequence": [
+      2,
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      2
+    ],
+    "rates": [
+      3,
+      4,
+      5,
+      4,
+      5,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "functional_layers": [
+    "functional"
+  ],
+  "constraints": {
+    "protected_radius": 2,
+    "allow_hold": true
+  },
+  "decorations": [
+    {
+      "id": "facet",
+      "center": [
+        36,
+        13
+      ],
+      "shapes": [
+        {
+          "kind": "polygon",
+          "points": [
+            [
+              36,
+              9
+            ],
+            [
+              40,
+              13
+            ],
+            [
+              36,
+              17
+            ],
+            [
+              32,
+              13
+            ]
+          ],
+          "color": "shade",
+          "width": 1
+        },
+        {
+          "kind": "polygon",
+          "points": [
+            [
+              35,
+              10
+            ],
+            [
+              37,
+              12
+            ],
+            [
+              35,
+              14
+            ],
+            [
+              33,
+              12
+            ]
+          ],
+          "color": "glint",
+          "width": 1
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "center": [
+        34,
+        10
+      ],
+      "shapes": [
+        {
+          "kind": "dot",
+          "points": [
+            [
+              34,
+              10
+            ]
+          ],
+          "width": 2,
+          "color": "glint"
+        }
+      ]
+    }
+  ],
+  "tracks": {
+    "facet": [
+      {
+        "behavior": "orbit",
+        "parameters": {
+          "radius_x": 3,
+          "radius_y": 2,
+          "direction": -1
+        },
+        "phase": 0.25,
+        "speed": 2
+      },
+      {
+        "behavior": "pulse",
+        "parameters": {
+          "scale": 0.2,
+          "fade": 0.25
+        }
+      }
+    ]
+  },
+  "hidden_layers": [
+    "motion"
+  ]
+}

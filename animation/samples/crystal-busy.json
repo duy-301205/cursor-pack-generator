@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "crystal-busy",
+  "role": "busy",
+  "base_revision": "r1",
+  "duration_jiffies": 72,
+  "loop": "repeat",
+  "profile": "dword48",
+  "sampling": {
+    "frames": 12
+  },
+  "functional_layers": [
+    "functional"
+  ],
+  "constraints": {
+    "protected_radius": 2,
+    "allow_hold": true
+  },
+  "decorations": [
+    {
+      "id": "facet",
+      "center": [
+        24,
+        12
+      ],
+      "shapes": [
+        {
+          "kind": "polygon",
+          "points": [
+            [
+              24,
+              8
+            ],
+            [
+              28,
+              12
+            ],
+            [
+              24,
+              16
+            ],
+            [
+              20,
+              12
+            ]
+          ],
+          "color": "shade",
+          "width": 1
+        },
+        {
+          "kind": "polygon",
+          "points": [
+            [
+              23,
+              9
+            ],
+            [
+              25,
+              11
+            ],
+            [
+              23,
+              13
+            ],
+            [
+              21,
+              11
+            ]
+          ],
+          "color": "glint",
+          "width": 1
+        }
+      ]
+    }
+  ],
+  "tracks": {
+    "facet": [
+      {
+        "behavior": "orbit",
+        "parameters": {
+          "radius_x": 8,
+          "radius_y": 3
+        }
+      },
+      {
+        "behavior": "oscillate",
+        "parameters": {
+          "degrees": 25,
+          "y": 0
+        }
+      }
+    ]
+  },
+  "hidden_layers": [
+    "motion"
+  ]
+}

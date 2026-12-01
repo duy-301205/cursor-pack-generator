@@ -1,9 +1,9 @@
 # PROGRESS — Nhật ký và handoff
 
 **Ngày khởi tạo:** 2026-12-01  
-**Trạng thái:** PHASE 2 REVIEW  
-**Phase:** P2 được phê duyệt, đã bàn giao chờ nghiệm thu  
-**Task đang chạy:** nghiệm thu Phase 2
+**Trạng thái:** PHASE 3 REVIEW  
+**Phase:** P3 được phê duyệt, đã bàn giao chờ nghiệm thu  
+**Task đang chạy:** nghiệm thu Phase 3
 
 ## 1. Những gì đã hoàn thành
 
@@ -104,3 +104,11 @@ Backend First Development đã được duyệt. Đã đọc bản UX đầy đ�
 - Test schema/scene rerender, mask/style, trục/hotspot, scope/lock, deterministic hashes, invalid SVG và regression Phase 1/1.1 đã chạy. Xem engine/delivery/verification.json.
 - Windows Load, DrawIconEx và Cursor Studio validator chạy trên ba ANI. Automatic Playback, DPI, Full Import và packaging chưa xác minh.
 - Hướng dẫn/capability và test ở docs/engine/phase2.md. ZIP tại engine/delivery/phase2-review.zip. Chờ nghiệm thu trước Phase 3.
+
+## Phase 3 — Universal Animation & ANI
+
+- Phase 2 được duyệt có điều kiện. Phase 3 bổ sung AnimationSpec v1, timeline, motion registry/preset, attachment, constraint, sampling và decoded playback.
+- Bàn giao 12 ANI, 12 decoded previews, frame sheets và fixture. Smoke Working byte-identical với Phase 2. A–J và regression P1/P1.1/P2 chạy đạt.
+- Windows LoadImageW, DrawIconEx theo step và validator harness chạy trên 15 ANI. Windows Automatic Playback, loop timing/DPI, Full Import và Packaging chưa xác minh.
+- ZIP, source, schema, checksum và evidence ở animation/acceptance. Hướng dẫn ở docs/animation/phase3.md và docs/animation/handoff.md.
+- Art approval và Phase 4 chờ người dùng. Không sửa production Cursor Studio hoặc frontend.

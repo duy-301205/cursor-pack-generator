@@ -1,0 +1,26 @@
+{
+  "role": "precision",
+  "revision": "r1",
+  "candidate": false,
+  "base_scene_sha256": "3ecd369b4827a222375ef3eadea26aa4308532537a670340b4711f49b5203ae6",
+  "roles": {
+    "precision": {
+      "hotspot": [
+        24,
+        24
+      ],
+      "ani": "crystal-precision-compatible.ani",
+      "preview": "precision-preview.png"
+    }
+  },
+  "sha256": {
+    "animation-spec.json": "28ce08db88e8581f7723b0948d8823547b4a916fc5fb84c043f50c0a0ad77967",
+    "crystal-precision-compatible.ani": "2af77c3d37feb452230e8d7b38373f4a34ec5c1076ba1c87b45024db9c08a846",
+    "frame-set.json": "21cbf29d29a7ba9a996a74f7475de9549912c05421fbdaf60f44aa87f97fc964",
+    "frame-sheet.png": "4944f6fbbdfc48bbd848be59c09dd7b84354a774e49bed8a1fc1ecc8142ea509",
+    "functional-mask.png": "360298240cdb64e46b60008c127f59393bb31bb1a0544353c0e0c974a3162030",
+    "playback.json": "446ed926decb37f6c21e192dc8a7f5e85a18004e7183291e61f80ba98930729a",
+    "precision-preview.png": "b758df7c7832a4ccebfad94480217de6d68ba3005bcbdba3a472c7271af61a9b",
+    "qc.json": "7fea6e0a4144909860358fc9bfd0b69fdb644eebe5afaef8274122360ae6c152"
+  }
+}

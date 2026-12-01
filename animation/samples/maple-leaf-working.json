@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "maple-leaf-working",
+  "role": "working",
+  "base_revision": "r1",
+  "duration_jiffies": 72,
+  "loop": "repeat",
+  "profile": "dword48",
+  "sampling": {
+    "frames": 12
+  },
+  "functional_layers": [
+    "functional"
+  ],
+  "constraints": {
+    "protected_radius": 2,
+    "allow_hold": true
+  },
+  "decorations": [
+    {
+      "id": "leaf0",
+      "center": [
+        36,
+        13
+      ],
+      "shapes": [
+        {
+          "kind": "polygon",
+          "points": [
+            [
+              32,
+              15
+            ],
+            [
+              35,
+              9
+            ],
+            [
+              41,
+              8
+            ],
+            [
+              40,
+              14
+            ],
+            [
+              36,
+              17
+            ]
+          ],
+          "color": "shade",
+          "width": 1
+        },
+        {
+          "kind": "line",
+          "points": [
+            [
+              33,
+              16
+            ],
+            [
+              39,
+              10
+            ]
+          ],
+          "color": "glint",
+          "width": 1.2
+        }
+      ]
+    }
+  ],
+  "tracks": {
+    "leaf0": [
+      {
+        "preset": "leaf-drift",
+        "overrides": {
+          "path-follow": {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                -2,
+                1
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "hidden_layers": [
+    "motion"
+  ]
+}

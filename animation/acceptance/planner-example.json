@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "id": "working",
+  "role": "working",
+  "base_revision": "r1",
+  "duration_jiffies": 72,
+  "loop": "repeat",
+  "profile": "dword48",
+  "sampling": {
+    "frames": 12
+  },
+  "tracks": {
+    "motion": [
+      {
+        "preset": "faceted-swing"
+      }
+    ]
+  },
+  "functional_layers": [
+    "functional"
+  ],
+  "constraints": {
+    "protected_radius": 2,
+    "allow_hold": true
+  },
+  "planner": {
+    "source": "family-preset-and-layer-tags",
+    "free_text": "metadata-only",
+    "selected_layer": "motion",
+    "preset": "faceted-swing"
+  }
+}
