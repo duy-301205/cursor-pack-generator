@@ -1,4 +1,5 @@
-import { lazy, Suspense } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
+import { useQueryClient } from "@tanstack/react-query";
 import {
   CheckCircle,
   Export,
@@ -13,6 +14,7 @@ import {
   Warning,
   X,
 } from "@phosphor-icons/react";
+import { bootstrapLocalSession, getRuntimeConfig } from "../api/client";
 import { useHealth, useProjectSummary, useProjects, useReady } from "../api/hooks";
 import { useWorkspaceStore, type WorkspaceSection } from "./store/workspaceStore";
 import { ConnectionDialog } from "../components/ConnectionDialog";
@@ -48,6 +50,8 @@ const NAV_ITEMS: { id: WorkspaceSection; label: string; icon: typeof SquaresFour
 ];
 
 export function AppShell() {
+  const qc = useQueryClient();
+  const [, setBootstrapped] = useState(false);
   const {
     activeSection,
     activeProjectId,
@@ -59,6 +63,17 @@ export function AppShell() {
     setConnectionModalOpen,
     dismissNotice,
   } = useWorkspaceStore();
+
+  useEffect(() => {
+    if (!getRuntimeConfig().token) {
+      bootstrapLocalSession().then((ok) => {
+        if (ok) {
+          setBootstrapped(true);
+          qc.invalidateQueries();
+        }
+      });
+    }
+  }, [qc]);
 
   const health = useHealth();
   const ready = useReady();

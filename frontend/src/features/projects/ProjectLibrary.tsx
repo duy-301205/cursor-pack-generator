@@ -8,6 +8,7 @@ import {
   MagnifyingGlass,
   Plus,
   Trash,
+  UploadSimple,
   X,
 } from "@phosphor-icons/react";
 import { apiRequest, formatApiErrorVi, getRuntimeConfig } from "../../api/client";
@@ -176,6 +177,31 @@ export function ProjectLibrary() {
     }
   };
 
+  const handleImportAndRestoreBackup = async (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    try {
+      const fd = new FormData();
+      fd.append("file", file);
+      const imp = await apiRequest<{ id?: string; backup_id?: string }>(
+        "/api/v1/workspace/backups/import",
+        { method: "POST", formData: fd }
+      );
+      const bid = imp.id ?? imp.backup_id;
+      if (!bid) throw new Error("Không nhận được Backup ID từ Backend");
+      const res = await apiRequest<{ slot?: string; restored_slot?: string }>(
+        `/api/v1/workspace/backups/${bid}/restore`,
+        { method: "POST", body: { confirm: true } satisfies Schemas["Confirm"] }
+      );
+      const slot = res.slot ?? res.restored_slot ?? bid;
+      pushNotice("success", `Đã restore backup vào slot ${slot}. Khởi động lại server với --restored-slot ${slot} để mở.`);
+    } catch (err) {
+      pushNotice("error", formatApiErrorVi(err));
+    } finally {
+      e.target.value = "";
+    }
+  };
+
   if (!token) {
     return (
       <div className="h-full flex items-center justify-center p-6">
@@ -221,6 +247,14 @@ export function ProjectLibrary() {
             <DownloadSimple size={14} aria-hidden="true" />
             <span>Backup Workspace</span>
           </button>
+          <label
+            className="h-8 px-3 inline-flex items-center gap-1.5 rounded border text-xs cursor-pointer"
+            style={{ background: "var(--surface-panel)", borderColor: "var(--border-strong)" }}
+          >
+            <UploadSimple size={14} aria-hidden="true" />
+            <span>Restore Backup</span>
+            <input type="file" accept=".zip" onChange={handleImportAndRestoreBackup} className="hidden" />
+          </label>
           <button
             type="button"
             onClick={() => setCreateOpen(true)}

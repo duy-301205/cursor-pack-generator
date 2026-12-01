@@ -4,7 +4,7 @@
 
 ## 1. Tầm nhìn
 
-Xây dựng phần mềm chuyên dụng độc lập để sản xuất Windows Cursor Pack chất lượng cao, ưu tiên chạy local trên Windows. Người vận hành là chủ sở hữu/nhà thiết kế Creative Asset Hub, không phải khách hàng tải cursor. Cursor Studio hiện tại là hệ thống quản lý và phân phối; Generator là công cụ sáng tạo và sản xuất. Không sửa repository, database, server hay cấu hình production của Cursor Studio. Chỉ tham chiếu hợp đồng asset và validator bằng quyền đọc khi được cấp.
+Xây dựng phần mềm chuyên dụng độc lập để sản xuất Windows Cursor Pack chất lượng cao, ưu tiên chạy local trên Windows (triển khai dạng **Local Web Application** một server duy nhất phục vụ cả UI và API cho sử dụng cá nhân; Desktop Packaging/Installer được hoãn/Deferred). Người vận hành là chủ sở hữu/nhà thiết kế Creative Asset Hub, không phải khách hàng tải cursor. Cursor Studio hiện tại là hệ thống quản lý và phân phối; Generator là công cụ sáng tạo và sản xuất. Không sửa repository, database, server hay cấu hình production của Cursor Studio. Chỉ tham chiếu hợp đồng asset và validator bằng quyền đọc khi được cấp.
 
 ## 2. Vấn đề và ưu tiên
 

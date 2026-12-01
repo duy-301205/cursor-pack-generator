@@ -16,15 +16,42 @@ const SESSION_TOKEN_KEY = "cpg_runtime_token";
 
 export function getRuntimeConfig(): RuntimeConfig {
   const injected = window.__CURSOR_RUNTIME__;
+  const sameOriginUrl =
+    typeof window !== "undefined" &&
+    window.location.port !== "5173" &&
+    (window.location.hostname === "127.0.0.1" || window.location.hostname === "localhost")
+      ? window.location.origin
+      : null;
   const baseUrl =
     injected?.baseUrl ||
     sessionStorage.getItem(SESSION_URL_KEY) ||
+    sameOriginUrl ||
     "http://127.0.0.1:8765";
   const token =
     injected?.token ||
     sessionStorage.getItem(SESSION_TOKEN_KEY) ||
     "";
   return { baseUrl: baseUrl.replace(/\/+$/, ""), token };
+}
+
+export async function bootstrapLocalSession(): Promise<boolean> {
+  if (typeof window === "undefined") return false;
+  if (window.location.port === "5173") return false;
+  try {
+    const res = await fetch(`${window.location.origin}/local-auth/bootstrap`, {
+      method: "POST",
+      credentials: "same-origin",
+    });
+    if (!res.ok) return false;
+    const data = (await res.json()) as { token?: string };
+    if (data.token) {
+      setRuntimeConfig({ baseUrl: window.location.origin, token: data.token });
+      return true;
+    }
+  } catch {
+    return false;
+  }
+  return false;
 }
 
 export function setRuntimeConfig(cfg: RuntimeConfig): void {
@@ -77,7 +104,7 @@ export function formatApiErrorVi(err: unknown): string {
     }
   }
   if (err instanceof TypeError) {
-    return "Không thể kết nối tới Backend local. Hãy kiểm tra Uvicorn đã khởi động chưa.";
+    return "Mất kết nối tới Backend local. Hãy chạy lại Start-Cursor-Generator.bat.";
   }
   return err instanceof Error ? err.message : "Đã xảy ra lỗi không xác định.";
 }

@@ -406,7 +406,8 @@ CONFLICT={"revision_conflict","idempotency_conflict","stale_qc","blocking_qc","m
           "missing_animation","approval_required","unacknowledged_warning","asset_in_use","stale_animation",
           "missing_blob","corrupt_blob","restore_exists","job_not_active","job_not_retryable","worker_busy"}
 
-def create_app(workspace,token,origins=()):
+def create_app(workspace,token,origins=(),web_dir=None):
+    web_root=Path(web_dir).resolve() if web_dir else None
     @asynccontextmanager
     async def startup(app):
         with exclusive_workspace(workspace):
@@ -418,7 +419,7 @@ def create_app(workspace,token,origins=()):
                 runtime.close()
     app=FastAPI(title="Cursor Pack Generator Local API",version="1.0.0",
                 lifespan=startup,openapi_url="/api/v1/openapi.json",docs_url=None,redoc_url=None)
-    app.add_middleware(Admission,token=token,origins=origins)
+    app.add_middleware(Admission,token=token,origins=origins,web_enabled=bool(web_root))
     app.include_router(router)
 
     @app.get("/health")
@@ -430,6 +431,24 @@ def create_app(workspace,token,origins=()):
         with request.app.state.runtime.workspace.store.connection() as c:
             version=c.execute("PRAGMA user_version").fetchone()[0]
         return {"ready":request.app.state.runtime.worker.is_alive(),"schema_version":version}
+
+    if web_root and web_root.is_dir():
+        @app.post("/local-auth/bootstrap",include_in_schema=False)
+        def local_auth_bootstrap():
+            return {"token":token,"api_version":"v1"}
+
+        @app.get("/",include_in_schema=False)
+        @app.get("/{full_path:path}",include_in_schema=False)
+        def serve_spa(full_path:str=""):
+            if full_path.startswith("api/") or full_path=="api":
+                raise missing("not_found","Endpoint not found")
+            candidate=(web_root/full_path).resolve() if full_path else (web_root/"index.html")
+            if full_path and candidate.is_relative_to(web_root) and candidate.is_file():
+                return FileResponse(candidate)
+            index_file=web_root/"index.html"
+            if index_file.is_file():
+                return FileResponse(index_file,media_type="text/html")
+            raise missing("not_found","Frontend build not found")
 
     @app.exception_handler(DomainError)
     async def domain(request,error):

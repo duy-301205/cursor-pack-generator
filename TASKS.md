@@ -78,12 +78,14 @@ Trạng thái: `[ ]` chưa làm, `[~]` đang làm (ghi bằng text IN_PROGRESS n
 
 **Gate P5:** Workflow từ concept → 17 PNG → 3 ANI → QC → Full Pack ZIP đã chạy thật qua Browser UI và Backend API v1 (`frontend/acceptance/`). Chờ người dùng nghiệm thu Phase 5 trước khi mở Phase 6.
 
-## P6 — Desktop distribution và release (gate phân phối riêng)
+## P6 — Local Web Deployment & Personal Workspace (chuyển hướng từ Desktop Packaging)
 
-- [ ] CG-601: Spike/implement desktop shell đã duyệt, bundled backend startup/shutdown, loopback security.
-- [ ] CG-602: Windows packaging/installer, local storage paths, log, update strategy không auto deploy.
-- [ ] CG-603: Clean-machine install, offline workflow, import thủ công vào Cursor Studio trên môi trường test được phép.
-- [ ] CG-604: README vận hành, troubleshooting, backup, known limitations; release candidate và acceptance checklist.
+- [x] CG-601 (DEFERRED — Desktop Packaging): Đã cài Rust (`1.100.1` trên `E:\DevTools\Rust`) và PyInstaller (`6.22.3`); Desktop Packaging (Tauri/Windows SDK/Installer) chuyển sang **Deferred** theo quyết định chuyển sang Local Web Application.
+- [x] CG-602: PyInstaller Sidecar (`release/sidecar/cursor-backend/cursor-backend.exe`, `71.41 MB`) đã build & kiểm thử; chế độ mặc định Local Web chạy trực tiếp từ `.venv-pack` để dễ cập nhật.
+- [x] CG-603: Unified Local Server (`backend.serve --web-dir frontend/dist` tại `127.0.0.1:8765`, SPA fallback không đè `/api/`) + Automatic Local Auth (`POST /local-auth/bootstrap` kiểm tra `Sec-Fetch-Site: same-origin` / `Origin`).
+- [x] CG-604: One-click Launchers (`Start-Cursor-Generator.bat`, `Stop-Cursor-Generator.bat`, `Build-Frontend.bat`, `scripts/launcher.py` hỗ trợ Edge/Chrome App Mode, workspace cá nhân `personal-workspace/`) + Restore Backup UI.
+- [x] CG-605: E2E Local Web (`e2e_local_web.mjs`): kiểm tra cross-site `403`, unauth `401`, auto-auth không cần nhập token, SPA reload `/roles`, tạo concept thứ 2 (`pixel`), start/stop sạch.
+- [ ] CG-606 (Compatibility Gates mở): Windows ANI automatic playback, Windows cursor DPI thực tế, và Cursor Studio Full Import (theo dõi riêng).
 
 **Gate P6:** bản cài chạy trên Windows thực, đủ bằng chứng test; nếu môi trường thiếu, ghi blocker và không gọi release hoàn chỉnh.
 

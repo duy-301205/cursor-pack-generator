@@ -20,10 +20,10 @@ def problem(code,message,request_id,details=None,retryable=False,status=400):
                          "retryable":retryable,"request_id":request_id},status)
 
 class Admission:
-    def __init__(self,app,token,origins):
+    def __init__(self,app,token,origins,web_enabled=False):
         if len(token)<24:
             raise ValueError("Use a random session token with at least 24 characters")
-        self.app,self.token,self.origins=app,f"Bearer {token}".encode(),set(origins)
+        self.app,self.raw_token,self.token,self.origins,self.web_enabled=app,token,f"Bearer {token}".encode(),set(origins),web_enabled
 
     async def __call__(self,scope,receive,send):
         if scope["type"]!="http":
@@ -61,7 +61,14 @@ class Admission:
             await respond({"type":"http.response.start","status":204,"headers":[]})
             await respond({"type":"http.response.body","body":b""})
             return
-        if scope["path"]!="/health" and not compare_digest(headers.get(b"authorization",b""),self.token):
+        path=scope["path"]
+        is_public_web=self.web_enabled and scope["method"] in {"GET","HEAD"} and not path.startswith("/api/") and path!="/ready"
+        is_bootstrap=self.web_enabled and scope["method"]=="POST" and path=="/local-auth/bootstrap"
+        if is_bootstrap:
+            sec_site=headers.get(b"sec-fetch-site",b"").decode("latin-1")
+            if sec_site=="cross-site" or (sec_site and sec_site!="same-origin") or (not sec_site and origin not in self.origins):
+                return await reject(403,"untrusted_origin","Same-origin browser context required for bootstrap")
+        elif path!="/health" and not is_public_web and not compare_digest(headers.get(b"authorization",b""),self.token):
             return await reject(401,"invalid_session","Valid local bearer token required")
         if scope["method"] in {"POST","PUT","PATCH","DELETE"}:
             limit=BODY_LIMIT if scope["path"]=="/api/v1/workspace/backups/import" else NORMAL_LIMIT

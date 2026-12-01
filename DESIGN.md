@@ -47,7 +47,7 @@ Chọn scope (role/animation/full pack/source), thư mục lưu, preview cây fi
 - Keyboard: Ctrl+S lưu, Ctrl+Z/Y undo/redo, Space play/pause khi timeline focus, phím mũi tên di chuyển theo context, Escape thoát dialog. Không chặn shortcut OS; không thực thi shortcut editor khi đang nhập text. Shortcut phải hiển thị tooltip/menu.
 - Focus rõ, semantic label, tab order, dialog focus trap, không dùng hover-only cho chức năng chính. Mục tiêu WCAG AA: contrast text thường 4.5:1, controls/focus phân biệt rõ; reduced motion cho UI chrome. Preview animation là nội dung có play/pause riêng.
 - Target control đủ dễ bấm (đề xuất tối thiểu 32px cho desktop controls, tăng cho action chính); bảng có header và tooltip rõ.
-- Desktop mục tiêu 1280×720 trở lên, ưu tiên 1440×900 và 1920×1080; kiểm tra 100/125/150% Windows scaling. Panel có min/max và collapse, timeline scroll ngang; không đặt fixed width gây mất action. Mobile không thuộc MVP.
+- Desktop mục tiêu 1280×720 trở lên, ưu tiên 1440×900 và 1920×1080; kiểm tra 100/125/150% Windows scaling. Panel có min/max và collapse, timeline scroll ngang; không đặt fixed width gây mất action. Mobile không thuộc MVP. *(Cập nhật Phase 6: Chạy qua Local Web trên Chrome/Edge hoặc App Mode `--app=http://127.0.0.1:8765`, giữ nguyên layout desktop studio và nút Restore Backup trong Project Library).*
 - Loading theo job có cancel, retry và lỗi rõ; skeleton chỉ khi hữu ích. Save indicator phân biệt dirty/saving/saved/error. Không dùng fake progress hoặc toast thay thế lỗi cần xử lý.
 - Dùng tiếng Việt có dấu, giữ role ID tiếng Anh; tách string để có thể thêm English locale. Thuật ngữ nhất quán: role, hotspot, layer, frame, pack.
 

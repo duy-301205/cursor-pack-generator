@@ -11,6 +11,7 @@ __pycache__/
 *.py[cod]
 *$py.class
 .venv/
+.venv-pack/
 venv/
 env/
 .pytest_cache/
@@ -19,6 +20,7 @@ env/
 
 # Tauri / Rust (Future Desktop Shell)
 target/
+release/
 
 # Runtime data, SQLite, Exports & Secrets (ARCHITECTURE.md §3 & §9)
 *.db
@@ -36,6 +38,8 @@ exports/
 backend/e2e-test-workspace/
 backend/e2e-browser-workspace/
 backend/local-dev-workspace/
+backend/reproduce-localweb/
+personal-workspace/
 
 # OS & Editor
 .DS_Store

@@ -4,7 +4,7 @@
 
 ## 1. Quyết định nền tảng
 
-Local-first, Windows-first, single-user, repository độc lập. Đề xuất React + TypeScript + Vite cho editor; Python + FastAPI cho orchestration/render; Pillow + NumPy, SVG renderer (CairoSVG/resvg/Skia chọn sau spike), OpenCV nếu có nhu cầu CV; SQLite quản lý metadata và filesystem lưu asset. Konva hoặc Fabric cho canvas, chọn một sau POC layer/hotspot. Desktop shell (Tauri/Electron/pywebview) đánh giá sau khi kiểm chứng đóng gói Python trên Windows; MVP có thể mở UI local trên trình duyệt, không coi đó là desktop hoàn thiện. Không cài đồng thời mọi thư viện. Pin phiên bản sau khảo sát môi trường và license.
+Local-first, Windows-first, single-user, repository độc lập. Đề xuất React + TypeScript + Vite cho editor; Python + FastAPI cho orchestration/render; Pillow + NumPy, SVG renderer (CairoSVG/resvg/Skia chọn sau spike), OpenCV nếu có nhu cầu CV; SQLite quản lý metadata và filesystem lưu asset. Konva hoặc Fabric cho canvas, chọn một sau POC layer/hotspot. **Quyết định Phase 6 (2026-12-01):** Chuyển sang **Unified Local Web Application** (`backend.serve --web-dir frontend/dist` tại `http://127.0.0.1:8765`, tự động xác thực cùng origin qua `POST /local-auth/bootstrap`, khởi động một chạm bằng `Start-Cursor-Generator.bat`); hoãn (Deferred) Desktop Packaging (Tauri/Windows SDK/Installer). Không cài đồng thời mọi thư viện. Pin phiên bản sau khảo sát môi trường và license.
 
 ## 2. Boundary và luồng
 

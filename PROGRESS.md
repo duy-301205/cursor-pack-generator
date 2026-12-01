@@ -145,3 +145,26 @@ Backend First Development đã được duyệt. Đã đọc bản UX đầy đ�
 - Đã sửa `animationSpecBuilder.ts` (khớp `AnimationSpec v1`), `artifacts.ts` (resolve `<slug>-<role>-48.png` và `.ani`), `ExportCenter.tsx` (truyền `report: latestQcReport.id` & `cover: {}`), `RoleStudio.tsx` (`project.version` cho lock/select revision, làm tròn `scale`), và code-split `vite.config.ts` + `AppShell.tsx` (`923.04 kB` → `244.76 kB` entry).
 - Kết quả test: `npm run build` PASS (0 lỗi); `vitest run` PASS 4 suites / 10 tests; `e2e_cdp.mjs` PASS toàn bộ luồng tạo project → plan → 17 PNG → 3 ANI (`busy`, `working`, `link`) → QC → tải & verify `frontend/acceptance/crystal-phase5-full-pack.zip` (`226,675 bytes`, 29 files, 0 CUR).
 - Bằng chứng & báo cáo chi tiết: `frontend/acceptance/PHASE5_ACCEPTANCE_REPORT.md`, `frontend/acceptance/FEATURE_COVERAGE_MATRIX.md`, và 11 screenshots trong `frontend/acceptance/screenshots/`.
+
+### 2026-12-01 — CG-601 — Rà soát Phase 5 & Kiểm tra môi trường Packaging Phase 6
+- Trạng thái: BLOCKED (Chờ phê duyệt cài toolchain hệ thống hoặc chọn Desktop Shell thay thế).
+- Đã kiểm tra môi trường thực tế: Windows 10 build 19045 AMD64, Python 3.13.7, Node 22.17.1, WebView2 Runtime 158.0.4370.45 (có sẵn), VS 2019 BuildTools `VC.Tools.x86.x64` (có sẵn), ổ `C:\` trống `11.47 GB`, ổ `E:\` trống `14.91 GB`.
+- Thành phần thiếu: Windows 10 SDK (`Include`/`Lib`), Rust (`rustc`/`cargo`), `PyInstaller`, Tauri CLI.
+- Chi tiết rà soát Phase 5 & đề xuất phương án A (Tauri v2 + Windows 10 SDK + Rust + PyInstaller) vs phương án B (`pywebview`/Electron + PyInstaller) ghi tại `docs/spikes/PHASE6_ENVIRONMENT_AND_PACKAGING_ASSESSMENT.md`.
+
+### 2026-12-01 — CG-601 / CG-602 — Cài đặt Rust + PyInstaller trên ổ E & Chờ Windows 10 SDK
+- Đã cài đặt thành công trên ổ `E:\`:
+  - `rustup 1.29.3`, `rustc 1.100.1`, `cargo 1.100.1` (`stable-x86_64-pc-windows-msvc`, profile `minimal`) tại `E:\DevTools\Rust\`.
+  - `.venv-pack` (`Python 3.13.7`) + `PyInstaller 6.22.3` + `FastAPI 0.115.6` + `Uvicorn 0.32.1` + `Pillow 11.3.0` + `NumPy 2.5.5` + `Pydantic 2.10.3`.
+- Đã build & test `release/sidecar/cursor-backend/cursor-backend.exe` (`onedir`, `71.41 MB`) từ CWD ngoài repo (`E:\DevTools\PyInstaller\test-cwd`): `ready=True` (`6234 ms`), `/api/v1/capabilities` OK, generate `pointer` `succeeded` (`1/1`).
+- Dung lượng còn trống sau cài đặt & build sidecar: `C:\` = `11.15 GB`, `E:\` = `14.05 GB`.
+- Blocker hiện tại: Build Rust tối thiểu với MSVC 2019 (`14.29.30133`) báo `LINK : fatal error LNK1181: cannot open input file 'kernel32.lib'` do thiếu **Windows 10 SDK**. Chờ người dùng xác nhận UAC/Admin cài Windows 10 SDK để tiếp tục Tauri v2 (`CG-601` → `CG-607`).
+
+### 2026-12-01 — Phase 6 (Local Web Deployment & Personal Workspace)
+- Trạng thái: **DONE** cho Local Web Application; Desktop Packaging (Windows SDK/Tauri/Installer) đánh dấu **DEFERRED** (giữ nguyên Rust & Sidecar đã tạo).
+- Triển khai Unified Local Server (`backend/api.py`, `backend/http_runtime.py`, `backend/serve.py` với `--web-dir frontend/dist`), Automatic Local Auth (`POST /local-auth/bootstrap` kiểm tra `Sec-Fetch-Site: same-origin` / `Origin`), và one-click launchers (`Start-Cursor-Generator.bat`, `Stop-Cursor-Generator.bat`, `Build-Frontend.bat`, `scripts/launcher.py`).
+- Bổ sung UI Restore Backup trong `ProjectLibrary.tsx`.
+- Kết quả kiểm thử:
+  - `npm run build` (`frontend/dist` entry `246.34 kB`) & `vitest run` (`10/10` pass).
+  - `e2e_local_web.mjs` với `launcher.py start --no-browser` & `stop`: `cross-site bootstrap = 403`, `unauth API = 401`, Auto-auth vào thẳng `Project Library`, SPA reload `/roles`, tạo project `Pixel Local Web` (`pixel` family). Screenshot: `frontend/acceptance/screenshots/12-local-web-auto-auth.png`.
+- Gate tài sản vẫn giữ mở: Windows ANI Automatic Playback, Windows cursor DPI thực tế, Cursor Studio Full Import.

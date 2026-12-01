@@ -6,7 +6,7 @@
 
 ## 2. Boundary dự án
 
-- Đây là repository mới, phần mềm độc lập, local-first Windows. Không sửa Cursor Studio cũ, database, production, migration, server hay deploy. Chỉ đọc validator/hợp đồng cũ khi được phép. Không tự tạo API publish.
+- - Đây là repository mới, phần mềm độc lập, local-first Windows (Local Web Application trên `127.0.0.1`). Không sửa Cursor Studio cũ, database, production, migration, server hay deploy. Chỉ đọc validator/hợp đồng cũ khi được phép. Không tự tạo API publish. Không vô hiệu hóa local auth/origin/host security khi dùng chế độ Local Web.
 - Không cài dependency, chạy lệnh destructive, tải model lớn, gọi AI API tính phí hay gửi asset ra ngoài khi chưa được phép. Không hard-code secrets, đường dẫn máy cá nhân, token hoặc commit dữ liệu riêng.
 - Không mở local server ra LAN/Internet mặc định. Validate input, sanitize SVG, giới hạn kích thước giải nén, chống traversal, bảo vệ local workspace.
 
