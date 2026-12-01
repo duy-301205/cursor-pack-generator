@@ -13,6 +13,20 @@ export function ExportCenter() {
   const [preflight, setPreflight] = useState<Record<string, unknown> | null>(null);
   const [downloadingId, setDownloadingId] = useState<string | null>(null);
 
+  const qcListQuery = useQuery({
+    queryKey: ["qc-list", activeProjectId],
+    queryFn: () =>
+      apiRequest<{ items?: Array<Schemas["ReportView"]> } | Array<Schemas["ReportView"]>>(
+        `/api/v1/projects/${activeProjectId}/qc`
+      ),
+    enabled: Boolean(activeProjectId),
+  });
+
+  const qcReports = Array.isArray(qcListQuery.data)
+    ? qcListQuery.data
+    : (qcListQuery.data?.items ?? []);
+  const latestQcReport = qcReports[0] ?? null;
+
   const exportsQuery = useQuery({
     queryKey: ["exports", activeProjectId],
     queryFn: () =>
@@ -36,6 +50,8 @@ export function ExportCenter() {
 
   const buildPayload = (): Schemas["Export"] => ({
     scope,
+    cover: {},
+    report: latestQcReport && !latestQcReport.stale ? latestQcReport.id : undefined,
     roles: scope === "single" || scope === "animation" ? [selectedRoleId as Schemas["Draft"]["role"]] : undefined,
   });
 

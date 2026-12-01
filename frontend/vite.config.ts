@@ -9,4 +9,21 @@ export default defineConfig({
     port: 5173,
     strictPort: true,
   },
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks: {
+          "vendor-react": ["react", "react-dom", "@tanstack/react-query", "zustand"],
+          "vendor-konva": ["konva", "react-konva"],
+          "vendor-ui": [
+            "@phosphor-icons/react",
+            "@radix-ui/react-dialog",
+            "@radix-ui/react-tabs",
+            "@radix-ui/react-tooltip",
+            "react-resizable-panels",
+          ],
+        },
+      },
+    },
+  },
 });

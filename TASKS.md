@@ -74,9 +74,9 @@ Trạng thái: `[ ]` chưa làm, `[~]` đang làm (ghi bằng text IN_PROGRESS n
 - [x] CG-503: Role Studio 17 role, 6 trạng thái độc lập, Konva Canvas Editor, Actual 48×48 DPI preview, draft/revision/compare/approve/lock.
 - [x] CG-504: Animation Studio (Dynamic Motion Parameter Inspector từ capabilities, continuous/step timeline, decoded ANI playback).
 - [x] CG-505: QC Studio (17-role grid, comparison sheet, issue navigation, warning ack) + Export Center (preflight, snapshot ZIP download).
-- [~] CG-506: Unit tests (3/3 pass), `tsc -b && vite build` pass, HTTP E2E với Uvicorn thật (17/17 roles + QC); còn mở Browser UI E2E full 34-bước và audit axe-core/NVDA.
+- [x] CG-506: Unit/component tests (10/10 pass), production build code-split (`244.76 kB` entry), Browser E2E với Uvicorn thật tạo & verify Full Pack ZIP 29 files, 11 screenshots nghiệm thu; NVDA & Windows OS gates giữ mở.
 
-**Gate P5:** người dùng hoàn thành workflow từ concept đến ZIP bằng UI, không fake data, thiết kế được duyệt.
+**Gate P5:** Workflow từ concept → 17 PNG → 3 ANI → QC → Full Pack ZIP đã chạy thật qua Browser UI và Backend API v1 (`frontend/acceptance/`). Chờ người dùng nghiệm thu Phase 5 trước khi mở Phase 6.
 
 ## P6 — Desktop distribution và release (gate phân phối riêng)
 

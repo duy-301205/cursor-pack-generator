@@ -27,7 +27,8 @@ import {
   XCircle,
 } from "@phosphor-icons/react";
 import { apiRequest, formatApiErrorVi, newIdempotencyKey } from "../../api/client";
-import { useAuthBlobUrl, useRoles } from "../../api/hooks";
+import { getRolePngArtifactUrl } from "../../api/artifacts";
+import { useAuthBlobUrl, useProject, useRoles } from "../../api/hooks";
 import type { Schemas } from "../../api/api.generated";
 import { ALL_17_ROLES, ROLE_LABELS_VI, type RoleId } from "../../app/locale/vi";
 import { useWorkspaceStore } from "../../app/store/workspaceStore";
@@ -80,7 +81,7 @@ function parseSceneToLocal(scene: Record<string, unknown> | null, hotspot: [numb
     hotspotY: Math.round(anchor[1] ?? 4),
     offsetX: 0,
     offsetY: 0,
-    scale: Number(scene?.scale ?? 1),
+    scale: Number(Number(scene?.scale ?? 1).toFixed(2)),
     rotation: 0,
     nodes,
   };
@@ -102,6 +103,7 @@ export function RoleStudio() {
     pushNotice,
   } = useWorkspaceStore();
 
+  const projectQuery = useProject(activeProjectId);
   const rolesQuery = useRoles(activeProjectId);
   const roles = rolesQuery.data ?? [];
   const roleMap = useMemo(() => new Map(roles.map((r) => [r.role as RoleId, r])), [roles]);
@@ -254,11 +256,7 @@ export function RoleStudio() {
     }
   });
 
-  const artifactUrl =
-    backendDraftPreviewUrl ??
-    selectedRole?.artifacts?.png ??
-    selectedRole?.artifacts?.preview ??
-    null;
+  const artifactUrl = backendDraftPreviewUrl ?? getRolePngArtifactUrl(selectedRole);
 
   const { blobUrl: canvasImgUrl } = useAuthBlobUrl(artifactUrl, inspectRevId ?? undefined);
   const [konvaImg, setKonvaImg] = useState<HTMLImageElement | null>(null);
@@ -314,9 +312,10 @@ export function RoleStudio() {
     try {
       await apiRequest(`/api/v1/projects/${activeProjectId}/roles/${selectedRole.role}/lock`, {
         method: "PUT",
-        body: { version: 1, locked: !selectedRole.locked } satisfies Schemas["Lock"],
+        body: { version: projectQuery.data?.version ?? 1, locked: !selectedRole.locked } satisfies Schemas["Lock"],
       });
       await qc.invalidateQueries({ queryKey: ["roles", activeProjectId] });
+      await qc.invalidateQueries({ queryKey: ["project", activeProjectId] });
       pushNotice("info", selectedRole.locked ? `Đã mở khóa ${selectedRole.role}.` : `Đã khóa ${selectedRole.role}.`);
     } catch (err) {
       pushNotice("error", formatApiErrorVi(err));
@@ -434,10 +433,11 @@ export function RoleStudio() {
     try {
       await apiRequest(`/api/v1/projects/${activeProjectId}/revisions/${revId}/select`, {
         method: "POST",
-        body: { version: 1 } satisfies Schemas["Versioned"],
+        body: { version: projectQuery.data?.version ?? 1 } satisfies Schemas["Versioned"],
       });
       setSelectedRevisionId(revId);
       await qc.invalidateQueries({ queryKey: ["roles", activeProjectId] });
+      await qc.invalidateQueries({ queryKey: ["project", activeProjectId] });
       pushNotice("success", `Đã chọn revision ${revId.slice(0, 6)} làm bản hiện hành.`);
     } catch (err) {
       pushNotice("error", formatApiErrorVi(err));
@@ -590,7 +590,7 @@ export function RoleStudio() {
                     />
                     <div className="w-7 h-7 rounded border shrink-0 bg-checkerboard flex items-center justify-center overflow-hidden" style={{ borderColor: "var(--border-subtle)" }}>
                       <AuthImage
-                        src={r?.artifacts?.png ?? r?.artifacts?.preview}
+                        src={getRolePngArtifactUrl(r)}
                         alt={roleId}
                         width={24}
                         height={24}

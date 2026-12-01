@@ -4,6 +4,7 @@ import * as Tabs from "@radix-ui/react-tabs";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { ArrowRight, CheckCircle, ShieldCheck, Warning, XCircle } from "@phosphor-icons/react";
 import { apiRequest, formatApiErrorVi, newIdempotencyKey } from "../../api/client";
+import { getRolePngArtifactUrl } from "../../api/artifacts";
 import { useRoles } from "../../api/hooks";
 import type { Schemas } from "../../api/api.generated";
 import { ALL_17_ROLES, type RoleId } from "../../app/locale/vi";
@@ -211,7 +212,7 @@ export function QCStudio() {
                     style={{ borderColor: "var(--border-strong)", backgroundColor: bgColor }}
                   >
                     <AuthImage
-                      src={r?.artifacts?.png ?? r?.artifacts?.preview}
+                      src={getRolePngArtifactUrl(r)}
                       alt={rid}
                       width={48}
                       height={48}

@@ -34,6 +34,7 @@ logs/
 tmp/
 exports/
 backend/e2e-test-workspace/
+backend/e2e-browser-workspace/
 backend/local-dev-workspace/
 
 # OS & Editor

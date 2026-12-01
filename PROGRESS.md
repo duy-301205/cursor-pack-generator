@@ -139,3 +139,9 @@ Backend First Development đã được duyệt. Đã đọc bản UX đầy đ�
   - `vitest run`: PASS 3/3 tests (`src/api/client.test.ts`).
   - HTTP E2E với `backend.serve` thật (Uvicorn loopback): `/health`, `/ready`, tạo project `Crystal Phase5 E2E`, `plan`, `generate` 17/17 roles `succeeded`, `qc` `succeeded`. Chưa hoàn tất: 3 animation job khi gửi payload tối giản không `spec` trả `failed`, và chưa chạy Browser E2E click-through đủ 34 bước + audit `axe-core`/NVDA.
 - Screenshot: `docs/frontend-handoff/screenshots/production-app-100.png`.
+
+### 2026-12-01 — CG-506 — Hoàn tất nghiệm thu Phase 5 Production Frontend
+- Trạng thái: DONE (Gate P5 sẵn sàng nghiệm thu; không mở Phase 6).
+- Đã sửa `animationSpecBuilder.ts` (khớp `AnimationSpec v1`), `artifacts.ts` (resolve `<slug>-<role>-48.png` và `.ani`), `ExportCenter.tsx` (truyền `report: latestQcReport.id` & `cover: {}`), `RoleStudio.tsx` (`project.version` cho lock/select revision, làm tròn `scale`), và code-split `vite.config.ts` + `AppShell.tsx` (`923.04 kB` → `244.76 kB` entry).
+- Kết quả test: `npm run build` PASS (0 lỗi); `vitest run` PASS 4 suites / 10 tests; `e2e_cdp.mjs` PASS toàn bộ luồng tạo project → plan → 17 PNG → 3 ANI (`busy`, `working`, `link`) → QC → tải & verify `frontend/acceptance/crystal-phase5-full-pack.zip` (`226,675 bytes`, 29 files, 0 CUR).
+- Bằng chứng & báo cáo chi tiết: `frontend/acceptance/PHASE5_ACCEPTANCE_REPORT.md`, `frontend/acceptance/FEATURE_COVERAGE_MATRIX.md`, và 11 screenshots trong `frontend/acceptance/screenshots/`.

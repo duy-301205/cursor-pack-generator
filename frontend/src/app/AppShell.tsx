@@ -1,3 +1,4 @@
+import { lazy, Suspense } from "react";
 import {
   CheckCircle,
   Export,
@@ -17,12 +18,25 @@ import { useWorkspaceStore, type WorkspaceSection } from "./store/workspaceStore
 import { ConnectionDialog } from "../components/ConnectionDialog";
 import { JobBanner } from "../components/JobBanner";
 import { ProjectLibrary } from "../features/projects/ProjectLibrary";
-import { ConceptStudio } from "../features/concept/ConceptStudio";
-import { RoleStudio } from "../features/roles/RoleStudio";
-import { AnimationStudio } from "../features/animation/AnimationStudio";
-import { QCStudio } from "../features/qc/QCStudio";
-import { ExportCenter } from "../features/export/ExportCenter";
-import { SettingsView } from "../features/settings/SettingsView";
+
+const ConceptStudio = lazy(() =>
+  import("../features/concept/ConceptStudio").then((m) => ({ default: m.ConceptStudio }))
+);
+const RoleStudio = lazy(() =>
+  import("../features/roles/RoleStudio").then((m) => ({ default: m.RoleStudio }))
+);
+const AnimationStudio = lazy(() =>
+  import("../features/animation/AnimationStudio").then((m) => ({ default: m.AnimationStudio }))
+);
+const QCStudio = lazy(() =>
+  import("../features/qc/QCStudio").then((m) => ({ default: m.QCStudio }))
+);
+const ExportCenter = lazy(() =>
+  import("../features/export/ExportCenter").then((m) => ({ default: m.ExportCenter }))
+);
+const SettingsView = lazy(() =>
+  import("../features/settings/SettingsView").then((m) => ({ default: m.SettingsView }))
+);
 
 const NAV_ITEMS: { id: WorkspaceSection; label: string; icon: typeof SquaresFour }[] = [
   { id: "projects", label: "Dự án", icon: FolderOpen },
@@ -192,13 +206,21 @@ export function AppShell() {
         </nav>
 
         <main className="flex-1 min-w-0 min-h-0">
-          {activeSection === "projects" && <ProjectLibrary />}
-          {activeSection === "concept" && <ConceptStudio />}
-          {activeSection === "roles" && <RoleStudio />}
-          {activeSection === "animation" && <AnimationStudio />}
-          {activeSection === "qc" && <QCStudio />}
-          {activeSection === "export" && <ExportCenter />}
-          {activeSection === "settings" && <SettingsView />}
+          <Suspense
+            fallback={
+              <div className="h-full flex items-center justify-center text-xs" style={{ color: "var(--text-secondary)" }}>
+                Đang tải workspace...
+              </div>
+            }
+          >
+            {activeSection === "projects" && <ProjectLibrary />}
+            {activeSection === "concept" && <ConceptStudio />}
+            {activeSection === "roles" && <RoleStudio />}
+            {activeSection === "animation" && <AnimationStudio />}
+            {activeSection === "qc" && <QCStudio />}
+            {activeSection === "export" && <ExportCenter />}
+            {activeSection === "settings" && <SettingsView />}
+          </Suspense>
         </main>
       </div>
 
