@@ -256,20 +256,52 @@ export function ConceptStudio() {
                 ["Ink", paletteInk, setPaletteInk],
               ] as const
             ).map(([label, val, setter]) => (
-              <label key={label} className="flex items-center gap-2 text-xs p-1.5 rounded border" style={{ background: "var(--surface-elevated)", borderColor: "var(--border-subtle)" }}>
+              <div
+                key={label}
+                className="flex items-center gap-2 text-xs p-1.5 rounded border"
+                style={{ background: "var(--surface-elevated)", borderColor: "var(--border-subtle)" }}
+              >
                 <input
                   type="color"
-                  value={val}
+                  aria-label={`Chọn màu ${label}`}
+                  value={/^#[0-9a-fA-F]{6}$/.test(val) ? val : "#000000"}
                   onChange={(e) => setter(e.target.value)}
-                  className="w-6 h-6 rounded cursor-pointer bg-transparent border-0"
+                  className="w-7 h-7 rounded cursor-pointer bg-transparent border-0 shrink-0"
                 />
-                <div className="min-w-0">
+                <div className="min-w-0 flex-1">
                   <div className="text-[11px]">{label}</div>
-                  <div className="font-mono-tech text-[10px]" style={{ color: "var(--text-secondary)" }}>
-                    {val}
-                  </div>
+                  <input
+                    type="text"
+                    aria-label={`Mã màu hex ${label}`}
+                    value={val}
+                    onChange={(e) => {
+                      const raw = e.target.value.trim();
+                      if (/^[0-9a-fA-F]{6}$/.test(raw)) {
+                        setter(`#${raw}`);
+                      } else {
+                        setter(raw);
+                      }
+                    }}
+                    onBlur={() => {
+                      const raw = val.trim().replace(/^#/, "");
+                      if (/^[0-9a-fA-F]{3}$/.test(raw)) {
+                        const expanded = raw.split("").map((c) => c + c).join("");
+                        setter(`#${expanded}`);
+                      } else if (/^[0-9a-fA-F]{6}$/.test(raw)) {
+                        setter(`#${raw}`);
+                      }
+                    }}
+                    placeholder="#000000"
+                    maxLength={7}
+                    className="w-full h-5 px-1 rounded border font-mono-tech text-[11px]"
+                    style={{
+                      background: "var(--surface-panel)",
+                      borderColor: "var(--border-strong)",
+                      color: "var(--text-primary)",
+                    }}
+                  />
                 </div>
-              </label>
+              </div>
             ))}
           </div>
         </div>
