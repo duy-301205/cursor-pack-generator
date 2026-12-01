@@ -67,14 +67,14 @@ Trạng thái: `[ ]` chưa làm, `[~]` đang làm (ghi bằng text IN_PROGRESS n
 
 **Gate P4:** offline Application E2E, recovery, QC và ZIP đã kiểm. Phase 4 đã được phê duyệt có điều kiện. CG-407/CG-408 đã có bộ bằng chứng HTTP và tài liệu, chờ người dùng nghiệm thu Backend. Frontend production vẫn chờ.
 
-## P5 — Studio UI (sau nghiệm thu backend và handoff)
+## P5 — Studio UI (đang triển khai theo Backend Handoff)
 
-- [ ] CG-501: Duyệt output ui-ux-pro-max; design tokens và component states, AppShell, panels, locale.
-- [ ] CG-502: Project Library + Concept Studio + editable 17-role plan.
-- [ ] CG-503: Role Studio grid, actual-size preview, canvas, layer inspector, revisions, lock, compare.
-- [ ] CG-504: Animation Studio timeline, controls, keyframe, decoded playback, frame inspector.
-- [ ] CG-505: QC Studio issue navigation + visual approval, Export Center real jobs/files.
-- [ ] CG-506: Keyboard/accessibility, contrast, layout/scaling, empty/loading/error states; E2E workflows.
+- [x] CG-501: Duyệt output ui-ux-pro-max; design tokens, local fonts, API client từ `api.generated.ts`, AppShell, panels, locale `vi`.
+- [x] CG-502: Project Library (CRUD, search, sort, backup) + Concept Studio (assets, palette, capabilities, rule-based planner, 17-role plan).
+- [x] CG-503: Role Studio 17 role, 6 trạng thái độc lập, Konva Canvas Editor, Actual 48×48 DPI preview, draft/revision/compare/approve/lock.
+- [x] CG-504: Animation Studio (Dynamic Motion Parameter Inspector từ capabilities, continuous/step timeline, decoded ANI playback).
+- [x] CG-505: QC Studio (17-role grid, comparison sheet, issue navigation, warning ack) + Export Center (preflight, snapshot ZIP download).
+- [~] CG-506: Unit tests (3/3 pass), `tsc -b && vite build` pass, HTTP E2E với Uvicorn thật (17/17 roles + QC); còn mở Browser UI E2E full 34-bước và audit axe-core/NVDA.
 
 **Gate P5:** người dùng hoàn thành workflow từ concept đến ZIP bằng UI, không fake data, thiết kế được duyệt.
 

@@ -1,9 +1,9 @@
 # PROGRESS — Nhật ký và handoff
 
 **Ngày khởi tạo:** 2026-12-01  
-**Trạng thái:** BACKEND HTTP REVIEW  
-**Phase:** Backend API & HTTP E2E chờ nghiệm thu  
-**Task đang chạy:** nghiệm thu Backend API
+**Trạng thái:** PHASE 5 FRONTEND IMPLEMENTATION (CG-501..CG-505 BUILT, CG-506 IN PROGRESS)  
+**Phase:** P5 — Production Frontend Studio  
+**Task đang chạy:** CG-506 (Browser E2E & Accessibility audit)
 
 ## 1. Những gì đã hoàn thành
 
@@ -128,3 +128,14 @@ Backend First Development đã được duyệt. Đã đọc bản UX đầy đ�
 - HTTP failure paths, crash thật sau ZIP verify, hồi quy Phase 1–4 và restore migration v1→v2 đã có evidence.
 - Live OpenAPI 51 paths, TypeScript generated kiểm strict. Handoff docs/frontend-handoff; artifacts backend/api-final.
 - Automatic Playback, Windows loop/DPI, Full Import và Desktop Packaging chưa xác minh. Chờ nghiệm thu trước khi mở P5.
+
+## 2026-12-01 — Phase 5 Frontend Studio (CG-501..CG-506)
+
+- Trạng thái: CG-501..CG-505 đã triển khai và build pass; CG-506 IN_PROGRESS.
+- Đã xây dựng `frontend/` tái sử dụng kiến trúc spike (`React 19 + TypeScript strict + Vite + Tailwind v4 + Radix UI + react-resizable-panels + Phosphor Icons + react-konva + Zustand + TanStack Query`), sử dụng `docs/frontend-handoff/api.generated.ts` và bundle local `@fontsource/inter` + `@fontsource/jetbrains-mono` (hỗ trợ tiếng Việt offline).
+- Triển khai đủ 6 workspace + Settings (`ProjectLibrary`, `ConceptStudio`, `RoleStudio`, `AnimationStudio` với Dynamic Motion Parameter Inspector & Decoded ANI Playback, `QCStudio`, `ExportCenter`) và `ConnectionDialog` + `JobBanner` polling thật.
+- Kết quả kiểm thử thực tế:
+  - `tsc -b && vite build`: PASS (0 lỗi TS, bundle `dist/assets/index-DnOyNe5D.js` + local WOFF2 fonts).
+  - `vitest run`: PASS 3/3 tests (`src/api/client.test.ts`).
+  - HTTP E2E với `backend.serve` thật (Uvicorn loopback): `/health`, `/ready`, tạo project `Crystal Phase5 E2E`, `plan`, `generate` 17/17 roles `succeeded`, `qc` `succeeded`. Chưa hoàn tất: 3 animation job khi gửi payload tối giản không `spec` trả `failed`, và chưa chạy Browser E2E click-through đủ 34 bước + audit `axe-core`/NVDA.
+- Screenshot: `docs/frontend-handoff/screenshots/production-app-100.png`.
