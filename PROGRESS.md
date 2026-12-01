@@ -1,9 +1,9 @@
 # PROGRESS — Nhật ký và handoff
 
 **Ngày khởi tạo:** 2026-12-01  
-**Trạng thái:** PHASE 3 REVIEW  
-**Phase:** P3 được phê duyệt, đã bàn giao chờ nghiệm thu  
-**Task đang chạy:** nghiệm thu Phase 3
+**Trạng thái:** PHASE 4 REVIEW  
+**Phase:** P4 được phê duyệt, đã bàn giao chờ nghiệm thu  
+**Task đang chạy:** nghiệm thu Phase 4
 
 ## 1. Những gì đã hoàn thành
 
@@ -112,3 +112,11 @@ Backend First Development đã được duyệt. Đã đọc bản UX đầy đ�
 - Windows LoadImageW, DrawIconEx theo step và validator harness chạy trên 15 ANI. Windows Automatic Playback, loop timing/DPI, Full Import và Packaging chưa xác minh.
 - ZIP, source, schema, checksum và evidence ở animation/acceptance. Hướng dẫn ở docs/animation/phase3.md và docs/animation/handoff.md.
 - Art approval và Phase 4 chờ người dùng. Không sửa production Cursor Studio hoặc frontend.
+
+## Phase 4 — Application Backend
+
+- Phase 3 duyệt có điều kiện. Bổ sung SQLite, SHA-256 object store, projects, drafts/revisions/approval/lock, local jobs, QC, export và backup.
+- Application E2E tạo Crystal full 29-file ZIP, kiểm subset Arcade, mở và chỉnh sửa workspace sau restore. Visual approvals của fixture không phải nghiệm thu người dùng.
+- Failure paths/recovery và regression Phase 1–3 đã chạy. Ba ANI trong Full ZIP qua Windows load/DrawIconEx và Cursor Studio validator harness.
+- Windows Automatic Playback/loop timing, DPI, Full Import và Packaging chưa xác minh. HTTP production không thuộc gate hiện tại.
+- Kết quả tại backend/acceptance, lệnh và giới hạn ở docs/backend/phase4.md, handoff docs/backend/handoff.md.

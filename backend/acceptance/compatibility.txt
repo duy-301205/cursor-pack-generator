@@ -1,0 +1,9 @@
+crystal-busy-compatible.ani: LoadImageW and hotspot (24, 24) pass
+crystal-link-compatible.ani: LoadImageW and hotspot (19, 6) pass
+crystal-working-compatible.ani: LoadImageW and hotspot (5, 6) pass
+E:\cursor-pack-generator\backend\compatibility-check\crystal-busy-compatible.ani: 12 steps x 2 backgrounds; max RGB delta 1
+E:\cursor-pack-generator\backend\compatibility-check\crystal-link-compatible.ani: 12 steps x 2 backgrounds; max RGB delta 1
+E:\cursor-pack-generator\backend\compatibility-check\crystal-working-compatible.ani: 12 steps x 2 backgrounds; max RGB delta 1
+crystal-busy-compatible.ani Cursor Studio validator and first playback frame pass
+crystal-link-compatible.ani Cursor Studio validator and first playback frame pass
+crystal-working-compatible.ani Cursor Studio validator and first playback frame pass

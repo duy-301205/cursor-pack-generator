@@ -51,21 +51,21 @@ Trạng thái: `[ ]` chưa làm, `[~]` đang làm (ghi bằng text IN_PROGRESS n
 
 **Gate P3:** bộ kỹ thuật bàn giao, chờ nghiệm thu chuyển động ở 48 px và phê duyệt Phase 4. Các gate chưa xác minh xem docs/animation/phase3.md.
 
-## P4 — Project, Storage, QC, Export, API và Backend E2E (depends P3)
+## P4 — Project, Storage, QC và Export (đã phê duyệt)
 
-- [ ] CG-401: SQLite metadata + filesystem immutable asset; save/load/duplicate, backup/restore, schema migration.
-- [ ] CG-208: Revisions/lock và regenerate riêng; test no overwrite, seed/cache, stale job.
-- [ ] CG-402: Local jobs/cancel/retry, concurrency giới hạn, atomic write, crash recovery, cache.
-- [ ] CG-403: QC technical rules và visual warnings, dependency invalidation, approval snapshot.
-- [ ] CG-404: Cover 512×512 từ asset thật, transparent/minimal option; comparison 17 role.
-- [ ] CG-405: Manifest schema/hash, export single/subset/full/source, ZIP staging và verify reopen; không CUR riêng.
-- [ ] CG-406: E2E CLI tạo pack, save/reload/export; thử lỗi file, permission, interrupted job.
+- [x] CG-401: SQLite metadata + filesystem immutable asset; save/load/duplicate, backup/restore, schema migration.
+- [x] CG-208: Revisions/lock và regenerate riêng; test no overwrite, seed/cache, stale job.
+- [x] CG-402: Local jobs/cancel/retry, concurrency giới hạn, atomic write, crash recovery, cache.
+- [x] CG-403: QC technical rules và visual warnings, dependency invalidation, approval snapshot.
+- [x] CG-404: Cover 512×512 từ asset thật, transparent/minimal option; comparison 17 role.
+- [x] CG-405: Manifest schema/hash, export single/subset/full/source, ZIP staging và verify reopen; không CUR riêng.
+- [x] CG-406: E2E CLI tạo pack, save/reload/export; thử lỗi file, permission, interrupted job.
 
 - [ ] CG-407: Versioned API, OpenAPI, JSON Schema, ví dụ và error semantics.
 - [ ] CG-408: E2E qua API thật và CLI, nghiệm thu backend.
-- [ ] CG-409: Handoff Antigravity gồm hướng dẫn local, data model, workflow, state/error guide, project mẫu và artifact thật.
+- [x] CG-409: Handoff Antigravity gồm hướng dẫn local, data model, workflow, state/error guide, project mẫu và artifact thật.
 
-**Gate P4:** offline E2E, project recovery, QC chặn export, ZIP xác minh và API đã kiểm chứng. Người dùng nghiệm thu trước frontend production.
+**Gate P4:** offline Application E2E, recovery, QC và ZIP đã kiểm. Người dùng nghiệm thu trước Backend API & HTTP E2E (CG-407/CG-408). Frontend production vẫn chờ.
 
 ## P5 — Studio UI (sau nghiệm thu backend và handoff)
 

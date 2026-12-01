@@ -1,0 +1,148 @@
+{
+  "main_ani": 12,
+  "main_decoded_previews": 12,
+  "phase2_locked_files": 289,
+  "A": "preset substitution",
+  "B": "amplitude/phase/speed/direction",
+  "C": "different target layer",
+  "D": "two composed behaviors",
+  "E": "8 physical frames / 9 steps / 39 jiffies / first physical 2",
+  "F": "Phase 2 custom raster functional Link",
+  "G": "relative attachment + path override",
+  "H": "unrelated file hashes unchanged",
+  "I": "locked rejected, separate candidate accepted",
+  "J": "serialized spec produced identical ANI",
+  "smoke_ani_byte_identical": true,
+  "negative_tests": [
+    "functional lock",
+    "out of bounds",
+    "malformed RIFF",
+    "planner missing layer"
+  ],
+  "visual_approval": "pending",
+  "phase2_and_earlier": {
+    "full_packs": [
+      "crystal",
+      "maple-leaf",
+      "midnight-smoke",
+      "arcade-signal"
+    ],
+    "primary_png": 68,
+    "schema_checks": 4,
+    "determinism": "all four payload maps identical across fresh runs",
+    "static_geometry_and_axis_checks": true,
+    "group_mask_and_style_checks": true,
+    "locked_role_and_revision_path": true,
+    "unsupported_family_and_asset_checks": true,
+    "smoke_working_ani_matches_phase11": true,
+    "old_phase_regression": {
+      "phase1_payloads": 94,
+      "phase1_locked": 218,
+      "phase11_locked": 96,
+      "phase11_manifests_reproduced": 3,
+      "A_to_E": {
+        "primary_png_count": 21,
+        "extra_png_count": 4,
+        "primary_ani_count": 4,
+        "elapsed_seconds": 11.89,
+        "A": {
+          "style_knobs": [
+            "palette",
+            "outline",
+            "highlight",
+            "motif_scale"
+          ],
+          "bounds": [
+            [
+              5,
+              3,
+              43,
+              43
+            ],
+            [
+              5,
+              3,
+              43,
+              44
+            ]
+          ]
+        },
+        "B": {
+          "replacement": "star.png",
+          "position": [
+            28,
+            29
+          ],
+          "scale": 1.2,
+          "rotation": 31
+        },
+        "C": {
+          "variant": "slender",
+          "effect": false,
+          "hotspot": [
+            6,
+            7
+          ]
+        },
+        "D": {
+          "preset": "orbit",
+          "amplitude": 2.7,
+          "phase": 0.25,
+          "steps": [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              9,
+              4
+            ]
+          ]
+        },
+        "E": {
+          "concept": "moonstone",
+          "geometry_changed": [
+            "pointer",
+            "text"
+          ]
+        },
+        "reproducibility": "PNG/ANI/preview byte equality for Crystal Busy",
+        "visual_review": "pending"
+      },
+      "override_schema_verified": true
+    },
+    "visual_approval": "pending"
+  }
+}

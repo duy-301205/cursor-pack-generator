@@ -1,0 +1,27 @@
+{
+  "project": "7062a6080c4043f0adee2f248868d139",
+  "full_export": "crystal-17-roles-complete.zip",
+  "scope_tests": 5,
+  "main_roles": 17,
+  "animations": 3,
+  "draft_reopen_process": true,
+  "revision_lock_candidate": true,
+  "job_cancel_queued_and_running": true,
+  "stale_job": true,
+  "stale_qc": true,
+  "approval_and_warning_gates": true,
+  "actual_missing_blob": true,
+  "storage_write_failed": true,
+  "interrupted_process_and_export": true,
+  "cancel_after_zip_verification": true,
+  "invalid_svg_rejected": true,
+  "backup_reopened_and_missing_object_rejected": true,
+  "migration_rollback": true,
+  "multi_style": [
+    "crystal",
+    "pixel"
+  ],
+  "art_review": "not performed; approvals are integration fixtures",
+  "edit_after_restore": true,
+  "confirmed_orphan_cleanup": true
+}
