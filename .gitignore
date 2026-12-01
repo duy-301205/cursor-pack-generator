@@ -1,0 +1,43 @@
+# Dependencies & Build (Frontend / Node)
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vite/
+*.tsbuildinfo
+
+# Python (Backend / Engine / Spikes)
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Tauri / Rust (Future Desktop Shell)
+target/
+
+# Runtime data, SQLite, Exports & Secrets (ARCHITECTURE.md §3 & §9)
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+.env
+.env.*
+!.env.example
+logs/
+*.log
+tmp/
+exports/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
