@@ -1,0 +1,13 @@
+{
+  "backend-api-source.zip": "341d86c44e0bb4e6719c918d37fd98b7c5919691f9c8a6653b9961a7544a108d",
+  "compatibility.txt": "7f5ca5feb812e03a1bd7208760b852e0074130f0ff1f770df938744ce8184100",
+  "contract-verification.json": "c384bd4b542afa06ceaedcb8b0cd62f361a3f75248217b1f09c6800e3cfa09d9",
+  "crystal-17-roles-complete.zip": "ee65b2797c9e91be76e2b66538aca5ab51cdaf73a513bba917ccf62473138912",
+  "examples.json": "a2703e61f28bb165b3d5e7e3f9b3cdee966346acd7ea637c0de25e2c0fbe83b2",
+  "http-recovery.json": "2708b4cb075d104708238aa8266269e76e0cf0bdeb7f89395bd1bcf6359fdb3e",
+  "http-sample-backup.zip": "bb59dd6db0f7a6155ded31db4a44426a4ad8debb057adaf0e058ba8148d9f5a3",
+  "http-verification.json": "b77ecef424fba7424d729f65d5b2dd45c6d7984f26959a4821962a898df6ab6b",
+  "openapi.json": "b761900907ba35e88bbaca0c9a11c051a6b318909c1a7a0d61405bf2331a3c24",
+  "phase1-3-regression.json": "cb2528cfb5f74b2cd4dc88c530cee44cb550b1507bd676cd290067e44683b620",
+  "phase4-regression.json": "13c0fca2c9748f85b3bb1cfe05268ff045ef6d7a40f7641ddbd659ea4eb7c378"
+}

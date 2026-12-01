@@ -1,0 +1,7 @@
+{
+  "live_openapi_match": true,
+  "openapi_paths": 51,
+  "typescript_generated_matches": true,
+  "typescript_strict_check": true,
+  "phase4_backup_schema_v1_restored_as_v2": true
+}

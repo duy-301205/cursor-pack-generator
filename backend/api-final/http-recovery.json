@@ -1,0 +1,7 @@
+{
+  "worker_exit": 73,
+  "crash_checkpoint": "verified_zip",
+  "restart_transport": "TCP loopback",
+  "failed_with": "interrupted_job",
+  "export_history_unchanged": true
+}

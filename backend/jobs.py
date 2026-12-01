@@ -1,5 +1,6 @@
 """Transactional job state, immutable engine inputs and scoped publication."""
 from pathlib import Path
+from hashlib import sha256
 import sqlite3
 from tempfile import TemporaryDirectory
 from copy import deepcopy
@@ -55,11 +56,18 @@ class Application(Projects,Quality,Export,Backup):
             spec,plans=RulePlanner().compile(concept,path,tuple(roles or ROLES))
         return {"design_spec":spec,"role_plans":plans}
 
-    def enqueue(self,project,kind,roles=(),payload=None,candidate=False,draft=None):
+    def enqueue(self,project,kind,roles=(),payload=None,candidate=False,draft=None,idem=None,expected_draft=None):
         if kind not in ("generate","animate","qc","export"):
             raise DomainError("unknown_job","Unsupported job type")
         with self.store.connection(write=True) as c:
             row=self.project(c,project,True)
+            fingerprint=sha256(dump([kind,roles,payload,candidate,draft,expected_draft]).encode()).hexdigest()
+            if idem:
+                entry=c.execute("SELECT * FROM job_keys WHERE project=? AND key=?",(project,idem)).fetchone()
+                if entry:
+                    if entry["fingerprint"]!=fingerprint:
+                        raise DomainError("idempotency_conflict","Key was used for a different request")
+                    return entry["job"]
             roles=tuple(roles or ROLES)
             if len(roles)!=len(set(roles)) or set(roles)-ROLES.keys():
                 raise DomainError("unknown_role","Invalid role selection")
@@ -67,6 +75,8 @@ class Application(Projects,Quality,Export,Backup):
                 draft_row=c.execute("SELECT * FROM drafts WHERE project=? AND id=?",(project,draft)).fetchone()
                 if not draft_row:
                     raise DomainError("unknown_draft","Draft not found")
+                if expected_draft is not None and draft_row["version"]!=expected_draft:
+                    raise DomainError("revision_conflict","Draft version changed",{"current_version":draft_row["version"]},True)
                 roles=(draft_row["role"],)
                 required="animate" if draft_row["kind"]=="animation" else "generate"
                 if kind!=required or self.role(c,project,roles[0])["current"]!=draft_row["base"]:
@@ -96,6 +106,8 @@ class Application(Projects,Quality,Export,Backup):
                          VALUES(?,?,?,'queued',?,'queued',0,?,?)""",
                       (job,project,kind,dump(snap),len(roles) if kind=="generate" else 1,now()))
             self.event(c,job,"queued")
+            if idem:
+                c.execute("INSERT INTO job_keys VALUES(?,?,?,?)",(project,idem,fingerprint,job))
         return job
 
     def job(self,job):

@@ -1,0 +1,60 @@
+{
+  "create": {
+    "name": "Crystal HTTP",
+    "concept": {
+      "schema_version": 2,
+      "slug": "crystal",
+      "name": "Crystal",
+      "family": "crystal",
+      "description": "metadata only"
+    }
+  },
+  "generate": {
+    "roles": [
+      "pointer",
+      "link"
+    ],
+    "candidate": false
+  },
+  "draft": {
+    "role": "pointer",
+    "kind": "role",
+    "data": {
+      "override": {
+        "variant": "slender"
+      }
+    }
+  },
+  "save": {
+    "version": 1,
+    "data": {
+      "override": {
+        "variant": "broad"
+      }
+    }
+  },
+  "animation": {
+    "spec": {
+      "schema_version": 1,
+      "id": "working",
+      "role": "working",
+      "base_revision": "r1",
+      "duration_jiffies": 72,
+      "tracks": {
+        "motion": [
+          {
+            "preset": "faceted-swing"
+          }
+        ]
+      }
+    },
+    "candidate": true
+  },
+  "partial_export": {
+    "scope": "single",
+    "roles": [
+      "pointer"
+    ],
+    "report": "replace-with-fresh-report-id"
+  }
+}

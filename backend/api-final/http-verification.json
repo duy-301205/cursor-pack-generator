@@ -1,0 +1,20 @@
+{
+  "real_transport": "TCP loopback + uvicorn",
+  "full_pack": "crystal-17-roles-complete.zip",
+  "roles": 17,
+  "animations": 3,
+  "draft_preview_commit": true,
+  "lock_candidate": true,
+  "local_auth_origin_host": true,
+  "artifact_and_job_cross_project_denied": true,
+  "upload_and_archive_validation": true,
+  "duplicate_job_deduplicated": true,
+  "queued_cancellation_and_stale_result": true,
+  "warning_and_approval_gates": true,
+  "restart_and_restore_then_edit": true,
+  "second_family_and_svg": true,
+  "http_nonuniform_playback": true,
+  "actual_missing_blob_and_write_failure": true,
+  "project_id": "4ca4e01a2c2e42af906ba6674bb0c05a",
+  "visual_approval": "http-test-fixture only"
+}

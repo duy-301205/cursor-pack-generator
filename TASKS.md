@@ -61,11 +61,11 @@ Trạng thái: `[ ]` chưa làm, `[~]` đang làm (ghi bằng text IN_PROGRESS n
 - [x] CG-405: Manifest schema/hash, export single/subset/full/source, ZIP staging và verify reopen; không CUR riêng.
 - [x] CG-406: E2E CLI tạo pack, save/reload/export; thử lỗi file, permission, interrupted job.
 
-- [ ] CG-407: Versioned API, OpenAPI, JSON Schema, ví dụ và error semantics.
-- [ ] CG-408: E2E qua API thật và CLI, nghiệm thu backend.
+- [x] CG-407: Versioned API, OpenAPI, JSON Schema, ví dụ và error semantics.
+- [x] CG-408: E2E qua API thật và CLI, nghiệm thu backend.
 - [x] CG-409: Handoff Antigravity gồm hướng dẫn local, data model, workflow, state/error guide, project mẫu và artifact thật.
 
-**Gate P4:** offline Application E2E, recovery, QC và ZIP đã kiểm. Người dùng nghiệm thu trước Backend API & HTTP E2E (CG-407/CG-408). Frontend production vẫn chờ.
+**Gate P4:** offline Application E2E, recovery, QC và ZIP đã kiểm. Phase 4 đã được phê duyệt có điều kiện. CG-407/CG-408 đã có bộ bằng chứng HTTP và tài liệu, chờ người dùng nghiệm thu Backend. Frontend production vẫn chờ.
 
 ## P5 — Studio UI (sau nghiệm thu backend và handoff)
 

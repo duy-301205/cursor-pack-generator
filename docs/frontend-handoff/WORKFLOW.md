@@ -1,0 +1,24 @@
+# API workflow và tiêu chí tích hợp
+
+Các đường dẫn dưới đây đều nằm dưới /api/v1. Dùng bearer token cho JSON và binary. ID project, asset, revision, draft, report, job, export và backup là opaque. Project thumbnails, artifacts và decoded frames có thể fetch theo URL trả về. Approval trong sample workspace chỉ thuộc actor http-test-fixture.
+
+| Workspace | Contract dùng trong UI |
+|---|---|
+| Project Library | /projects, /projects/{p}/summary, /thumbnail, /duplicate; PATCH versioned và DELETE confirm; list offset/limit. Summary có role/animation completion, lock/approval, QC và export. |
+| Concept Studio | PATCH project concept với version; /assets multipart, kind và key; /asset-references/{key} để đổi slot; /plan sinh DesignSpec/RolePlan; /capabilities liệt kê families, variants, strategies, style, motion, fallback. Free text giữ metadata. PNG motif analysis trả color/alpha evidence trong plan. |
+| Role Studio | /roles, /roles/{role}/revisions, /revisions/{id}/scene; /generate nhận scope/override/candidate. /revisions/{id}/compare/{other}, /select và /approval; /roles/{role}/lock. Không gộp các state. current/animation revision, lock, draft_dirty, last job, QC và export riêng. |
+| Animation Studio | /capabilities animation.behaviors/presets; /roles/{role}/animation hoặc animation draft. /revisions/{revision}/playback và authenticated frame URL. Dùng steps thay vì giả định 12 physical frame. Spec/frame-set/sheet/preview đều trả URL riêng. |
+| QC Studio | POST /qc theo role scope, poll job, GET /qc/{report}. Issues có rule/version, severity, role/revision, evidence URL, frame/layer nếu engine đo, và eligible flag. POST /qc/{report}/issues/{id}/ack với lý do. /comparison trả sheet. |
+| Export Center | POST /exports/preflight; /exports tạo snapshot và job; GET /exports/{id} trả manifest và verification; /download trả ZIP thật. /workspace/backups tạo backup SQLite/kho object, /validation và /restore kiểm scope. |
+
+## Editing, jobs và errors
+
+- Draft create nhận {role, kind, data}. Role data dùng scene v2 hoặc {override: ...}. Animation data dùng {spec: AnimationSpec}. PUT /drafts/{id} replace snapshot với expected version. Preview trả candidate và giữ draft. Commit xuất bản khi còn current, rồi xóa draft. Candidate được trả trong job.result.revisions. Snapshot read-only gồm role ID, functional semantics, provenance/IDs do backend cấp. Bounds, raster path thuộc assets trong project, shape, mask và hotspot qua engine validation. Undo/redo UI giữ local snapshots; tải lại draft nếu 409 revision_conflict. Interactive preview có thể dùng Konva, official pixel lấy từ backend.
+- Jobs poll GET /projects/{p}/jobs/{id}, khoảng 250–500ms khi active. Dùng done/total và stage thật, progress null khi không thể đo. Terminal states succeeded/failed/canceled. Cancel ở checkpoint. retry tạo snapshot mới. Idempotency-Key dùng cho enqueue và draft preview/commit. Cùng key/cùng payload trả job cũ; khác payload 409. Đổi scope/version hoặc thao tác mới phải dùng key khác. Candidate stale giữ current cũ và lý do trong result.
+- Error handling: 401 invalid_session; 403 untrusted_origin/untrusted_host; 404 not_found và scoped unknown IDs; 409 revision_conflict, idempotency_conflict, stale_qc, missing_blob, warning/approval gates; 423 role_locked; 413 payload_too_large; 422 invalid_request/invalid_asset/unsafe_path; 503 storage_failure. Không hiển thị raw filesystem path hoặc traceback. Sử dụng request_id để liên hệ log.
+- Xuất full ZIP cần đủ 17 role và 3 ANI, QC tươi, warning đã xác nhận nếu có, và visual approvals đúng artifact. Partial scopes có điều kiện riêng. Snapshot đang chờ xử lý giữ nguyên mọi lựa chọn; UI không hiển thị success trước terminal result và xác minh ZIP.
+- Restore tạo workspace mới. /workspace/integrity báo object thiếu thay vì tự xóa. Startup recovery ghi interrupted jobs; draft giữ nguyên. Bảo mật workbook path không phụ thuộc frontend.
+- Phần chưa có hoặc giới hạn: HTTP không render freeform AI, frontend DPI overlay là việc của Antigravity; role lock có bool và version, chưa có trường lock_reason do người dùng; một số nested engine payload dùng JSON Schema riêng; chưa có auth account, SSE hoặc WebSocket. Slot restore cần runtime restart do launcher quản lý. QC role scope xem cả static/animation hiện hành của role. HTTP contract hiện chỉ có aggregate QC theo role scope.
+- Windows Automatic Playback, loop timing, cursor DPI, Cursor Studio Full Import và Desktop Packaging chưa được kiểm. Không áp cursor toàn hệ thống. LoadImageW/DrawIconEx theo step và validator là bằng chứng riêng, không thay các gate trên.
+
+Ví dụ input dùng trực tiếp: engine/samples/crystal.json (không assets), animation/samples/crystal-working.json, JSON schemas và backend/api-final/examples.json (response thực). Với sample concept khai báo file local, upload asset rồi dùng asset ID; API không nhận path gốc của engine. Unit/migration/worker failure độc lập vẫn chạy qua backend.verify.

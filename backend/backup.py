@@ -5,6 +5,7 @@ import os
 from pathlib import Path
 import sqlite3
 from tempfile import TemporaryDirectory
+from time import sleep
 from zipfile import ZIP_DEFLATED,ZipFile
 
 from engine.workflow import staging_directory
@@ -79,6 +80,15 @@ def restore(path,destination):
         store=Store(stage)
         if store.integrity()["issues"]:
             raise DomainError("invalid_backup","Backup missing referenced assets")
-        stage.rename(destination)
+        for attempt in range(6):
+            if destination.exists():
+                raise DomainError("restore_exists","Restore destination already exists")
+            try:
+                stage.rename(destination)
+                break
+            except PermissionError:
+                if attempt==5:
+                    raise
+                sleep(.05*(attempt+1))
     return destination
 

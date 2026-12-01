@@ -90,7 +90,12 @@ class Store:
                 for statement in SCHEMA:
                     conn.execute(statement)
                 conn.execute("PRAGMA user_version=1")
-            elif version!=1:
+                version=1
+            if version==1:
+                conn.execute("CREATE TABLE job_keys(project TEXT REFERENCES projects(id), key TEXT, fingerprint TEXT NOT NULL, job TEXT NOT NULL REFERENCES jobs(id), PRIMARY KEY(project,key))")
+                conn.execute("CREATE TABLE project_options(project TEXT REFERENCES projects(id), key TEXT, data TEXT NOT NULL, PRIMARY KEY(project,key))")
+                conn.execute("PRAGMA user_version=2")
+            elif version!=2:
                 raise DomainError("unsupported_schema","Workspace database version unsupported",{"version":version})
 
     @contextmanager

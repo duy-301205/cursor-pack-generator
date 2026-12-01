@@ -1,9 +1,9 @@
 # PROGRESS — Nhật ký và handoff
 
 **Ngày khởi tạo:** 2026-12-01  
-**Trạng thái:** PHASE 4 REVIEW  
-**Phase:** P4 được phê duyệt, đã bàn giao chờ nghiệm thu  
-**Task đang chạy:** nghiệm thu Phase 4
+**Trạng thái:** BACKEND HTTP REVIEW  
+**Phase:** Backend API & HTTP E2E chờ nghiệm thu  
+**Task đang chạy:** nghiệm thu Backend API
 
 ## 1. Những gì đã hoàn thành
 
@@ -120,3 +120,11 @@ Backend First Development đã được duyệt. Đã đọc bản UX đầy đ�
 - Failure paths/recovery và regression Phase 1–3 đã chạy. Ba ANI trong Full ZIP qua Windows load/DrawIconEx và Cursor Studio validator harness.
 - Windows Automatic Playback/loop timing, DPI, Full Import và Packaging chưa xác minh. HTTP production không thuộc gate hiện tại.
 - Kết quả tại backend/acceptance, lệnh và giới hạn ở docs/backend/phase4.md, handoff docs/backend/handoff.md.
+
+## Backend API & HTTP E2E
+
+- FastAPI local v1 và worker thực, sáu nhóm workspace, bearer/origin/host, scoped artifacts, idempotency và schema SQLite v2.
+- TCP loopback E2E Crystal Full Pack, Arcade SVG/preset, draft/approval/lock, QC, download, restart/restore và chỉnh sửa sau restore.
+- HTTP failure paths, crash thật sau ZIP verify, hồi quy Phase 1–4 và restore migration v1→v2 đã có evidence.
+- Live OpenAPI 51 paths, TypeScript generated kiểm strict. Handoff docs/frontend-handoff; artifacts backend/api-final.
+- Automatic Playback, Windows loop/DPI, Full Import và Desktop Packaging chưa xác minh. Chờ nghiệm thu trước khi mở P5.
