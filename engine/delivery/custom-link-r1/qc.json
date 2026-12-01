@@ -1,0 +1,39 @@
+{
+  "technical": "passed",
+  "visual_approval": "pending",
+  "roles": {
+    "link": {
+      "main_bounds": [
+        12,
+        9,
+        38,
+        38
+      ],
+      "alpha_bounds": [
+        9,
+        6,
+        41,
+        41
+      ],
+      "functional_mass": 440.24,
+      "visual_mass": 440.24,
+      "decorative_mass": 0,
+      "stroke_proxy": 15.18,
+      "hotspot": [
+        20,
+        9
+      ],
+      "minimum_padding": 6,
+      "files": {
+        "png": "custom-link-link-48.png",
+        "mask": "link-functional-mask.png",
+        "hotspot": [
+          20,
+          9
+        ],
+        "strategy": "custom",
+        "family": "flowing"
+      }
+    }
+  }
+}

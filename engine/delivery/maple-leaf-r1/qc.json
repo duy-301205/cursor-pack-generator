@@ -1,0 +1,573 @@
+{
+  "technical": "passed",
+  "visual_approval": "pending",
+  "roles": {
+    "pointer": {
+      "main_bounds": [
+        6,
+        4,
+        37,
+        42
+      ],
+      "alpha_bounds": [
+        4,
+        2,
+        39,
+        44
+      ],
+      "functional_mass": 592.89,
+      "visual_mass": 592.89,
+      "decorative_mass": 0,
+      "stroke_proxy": 15.6,
+      "hotspot": [
+        8,
+        6
+      ],
+      "minimum_padding": 2,
+      "files": {
+        "png": "maple-leaf-pointer-48.png",
+        "mask": "pointer-functional-mask.png",
+        "hotspot": [
+          8,
+          6
+        ],
+        "strategy": "procedural",
+        "family": "leaf"
+      }
+    },
+    "help": {
+      "main_bounds": [
+        6,
+        4,
+        33,
+        37
+      ],
+      "alpha_bounds": [
+        3,
+        1,
+        46,
+        40
+      ],
+      "functional_mass": 490.4,
+      "visual_mass": 608.78,
+      "decorative_mass": 118.38,
+      "stroke_proxy": 14.86,
+      "hotspot": [
+        7,
+        5
+      ],
+      "minimum_padding": 1,
+      "files": {
+        "png": "maple-leaf-help-48.png",
+        "mask": "help-functional-mask.png",
+        "hotspot": [
+          7,
+          5
+        ],
+        "strategy": "procedural",
+        "family": "leaf"
+      }
+    },
+    "working": {
+      "main_bounds": [
+        4,
+        5,
+        33,
+        41
+      ],
+      "alpha_bounds": [
+        1,
+        2,
+        45,
+        43
+      ],
+      "functional_mass": 555.94,
+      "visual_mass": 616.52,
+      "decorative_mass": 60.58,
+      "stroke_proxy": 15.44,
+      "hotspot": [
+        5,
+        6
+      ],
+      "minimum_padding": 1,
+      "files": {
+        "png": "maple-leaf-working-48.png",
+        "mask": "working-functional-mask.png",
+        "hotspot": [
+          5,
+          6
+        ],
+        "strategy": "procedural",
+        "family": "leaf",
+        "ani": "maple-leaf-working-prototype.ani",
+        "preview": "working-preview.png",
+        "animation_status": "prototype"
+      }
+    },
+    "busy": {
+      "main_bounds": [
+        19,
+        19,
+        29,
+        29
+      ],
+      "alpha_bounds": [
+        4,
+        4,
+        44,
+        44
+      ],
+      "functional_mass": 90.02,
+      "visual_mass": 219.85,
+      "decorative_mass": 129.84,
+      "stroke_proxy": 9.0,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 4,
+      "files": {
+        "png": "maple-leaf-busy-48.png",
+        "mask": "busy-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "leaf",
+        "ani": "maple-leaf-busy-prototype.ani",
+        "preview": "busy-preview.png",
+        "animation_status": "prototype"
+      }
+    },
+    "precision": {
+      "main_bounds": [
+        5,
+        5,
+        43,
+        43
+      ],
+      "alpha_bounds": [
+        3,
+        3,
+        45,
+        45
+      ],
+      "functional_mass": 276.75,
+      "visual_mass": 276.75,
+      "decorative_mass": 0,
+      "stroke_proxy": 7.28,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 3,
+      "files": {
+        "png": "maple-leaf-precision-48.png",
+        "mask": "precision-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "leaf"
+      }
+    },
+    "text": {
+      "main_bounds": [
+        11,
+        5,
+        37,
+        43
+      ],
+      "alpha_bounds": [
+        9,
+        3,
+        39,
+        45
+      ],
+      "functional_mass": 503.06,
+      "visual_mass": 503.06,
+      "decorative_mass": 0,
+      "stroke_proxy": 13.24,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 3,
+      "files": {
+        "png": "maple-leaf-text-48.png",
+        "mask": "text-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "leaf"
+      }
+    },
+    "handwriting": {
+      "main_bounds": [
+        8,
+        5,
+        43,
+        41
+      ],
+      "alpha_bounds": [
+        6,
+        3,
+        45,
+        44
+      ],
+      "functional_mass": 576.76,
+      "visual_mass": 576.76,
+      "decorative_mass": 0,
+      "stroke_proxy": 16.02,
+      "hotspot": [
+        10,
+        39
+      ],
+      "minimum_padding": 3,
+      "files": {
+        "png": "maple-leaf-handwriting-48.png",
+        "mask": "handwriting-functional-mask.png",
+        "hotspot": [
+          10,
+          39
+        ],
+        "strategy": "procedural",
+        "family": "leaf"
+      }
+    },
+    "unavailable": {
+      "main_bounds": [
+        6,
+        6,
+        42,
+        42
+      ],
+      "alpha_bounds": [
+        3,
+        3,
+        45,
+        45
+      ],
+      "functional_mass": 815.5,
+      "visual_mass": 815.5,
+      "decorative_mass": 0,
+      "stroke_proxy": 22.65,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 3,
+      "files": {
+        "png": "maple-leaf-unavailable-48.png",
+        "mask": "unavailable-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "leaf"
+      }
+    },
+    "resize_vertical": {
+      "main_bounds": [
+        14,
+        6,
+        34,
+        42
+      ],
+      "alpha_bounds": [
+        11,
+        3,
+        37,
+        45
+      ],
+      "functional_mass": 493.1,
+      "visual_mass": 493.1,
+      "decorative_mass": 0,
+      "stroke_proxy": 13.7,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 3,
+      "files": {
+        "png": "maple-leaf-resize_vertical-48.png",
+        "mask": "resize_vertical-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "leaf"
+      }
+    },
+    "resize_horizontal": {
+      "main_bounds": [
+        6,
+        14,
+        42,
+        34
+      ],
+      "alpha_bounds": [
+        3,
+        11,
+        45,
+        37
+      ],
+      "functional_mass": 491.8,
+      "visual_mass": 491.8,
+      "decorative_mass": 0,
+      "stroke_proxy": 13.66,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 3,
+      "files": {
+        "png": "maple-leaf-resize_horizontal-48.png",
+        "mask": "resize_horizontal-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "leaf"
+      }
+    },
+    "resize_diagonal_nwse": {
+      "main_bounds": [
+        9,
+        9,
+        39,
+        39
+      ],
+      "alpha_bounds": [
+        7,
+        7,
+        41,
+        41
+      ],
+      "functional_mass": 513.01,
+      "visual_mass": 513.01,
+      "decorative_mass": 0,
+      "stroke_proxy": 17.1,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 7,
+      "files": {
+        "png": "maple-leaf-resize_diagonal_nwse-48.png",
+        "mask": "resize_diagonal_nwse-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "leaf"
+      }
+    },
+    "resize_diagonal_nesw": {
+      "main_bounds": [
+        9,
+        9,
+        39,
+        39
+      ],
+      "alpha_bounds": [
+        7,
+        7,
+        41,
+        41
+      ],
+      "functional_mass": 513.01,
+      "visual_mass": 513.01,
+      "decorative_mass": 0,
+      "stroke_proxy": 17.1,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 7,
+      "files": {
+        "png": "maple-leaf-resize_diagonal_nesw-48.png",
+        "mask": "resize_diagonal_nesw-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "leaf"
+      }
+    },
+    "move": {
+      "main_bounds": [
+        6,
+        6,
+        42,
+        42
+      ],
+      "alpha_bounds": [
+        3,
+        3,
+        45,
+        45
+      ],
+      "functional_mass": 657.76,
+      "visual_mass": 657.76,
+      "decorative_mass": 0,
+      "stroke_proxy": 18.27,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 3,
+      "files": {
+        "png": "maple-leaf-move-48.png",
+        "mask": "move-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "leaf"
+      }
+    },
+    "alternate": {
+      "main_bounds": [
+        10,
+        4,
+        38,
+        42
+      ],
+      "alpha_bounds": [
+        7,
+        2,
+        41,
+        44
+      ],
+      "functional_mass": 545.33,
+      "visual_mass": 545.33,
+      "decorative_mass": 0,
+      "stroke_proxy": 14.35,
+      "hotspot": [
+        24,
+        6
+      ],
+      "minimum_padding": 2,
+      "files": {
+        "png": "maple-leaf-alternate-48.png",
+        "mask": "alternate-functional-mask.png",
+        "hotspot": [
+          24,
+          6
+        ],
+        "strategy": "procedural",
+        "family": "leaf"
+      }
+    },
+    "link": {
+      "main_bounds": [
+        8,
+        5,
+        41,
+        41
+      ],
+      "alpha_bounds": [
+        5,
+        2,
+        43,
+        44
+      ],
+      "functional_mass": 687.13,
+      "visual_mass": 687.13,
+      "decorative_mass": 0,
+      "stroke_proxy": 19.09,
+      "hotspot": [
+        20,
+        6
+      ],
+      "minimum_padding": 2,
+      "files": {
+        "png": "maple-leaf-link-48.png",
+        "mask": "link-functional-mask.png",
+        "hotspot": [
+          20,
+          6
+        ],
+        "strategy": "procedural",
+        "family": "leaf"
+      }
+    },
+    "location": {
+      "main_bounds": [
+        6,
+        5,
+        30,
+        36
+      ],
+      "alpha_bounds": [
+        3,
+        2,
+        46,
+        44
+      ],
+      "functional_mass": 435.76,
+      "visual_mass": 587.83,
+      "decorative_mass": 152.07,
+      "stroke_proxy": 14.06,
+      "hotspot": [
+        15,
+        6
+      ],
+      "minimum_padding": 2,
+      "files": {
+        "png": "maple-leaf-location-48.png",
+        "mask": "location-functional-mask.png",
+        "hotspot": [
+          15,
+          6
+        ],
+        "strategy": "procedural",
+        "family": "leaf"
+      }
+    },
+    "person": {
+      "main_bounds": [
+        6,
+        5,
+        30,
+        36
+      ],
+      "alpha_bounds": [
+        3,
+        2,
+        47,
+        41
+      ],
+      "functional_mass": 435.76,
+      "visual_mass": 586.81,
+      "decorative_mass": 151.05,
+      "stroke_proxy": 14.06,
+      "hotspot": [
+        15,
+        6
+      ],
+      "minimum_padding": 1,
+      "files": {
+        "png": "maple-leaf-person-48.png",
+        "mask": "person-functional-mask.png",
+        "hotspot": [
+          15,
+          6
+        ],
+        "strategy": "procedural",
+        "family": "leaf"
+      }
+    }
+  }
+}

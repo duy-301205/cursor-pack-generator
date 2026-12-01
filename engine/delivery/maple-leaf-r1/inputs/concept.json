@@ -1,0 +1,12 @@
+{
+  "schema_version": 2,
+  "slug": "maple-leaf",
+  "name": "maple-leaf",
+  "preferences": {
+    "style": "natural",
+    "detail": "medium",
+    "animation": "subtle"
+  },
+  "family": "leaf",
+  "description": "Copper leaf, crossed veins and a visible sprout effect."
+}

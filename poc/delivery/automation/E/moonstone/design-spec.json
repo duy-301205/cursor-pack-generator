@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "slug": "moonstone",
+  "name": "Moonstone",
+  "shape_family": "crystal",
+  "material": "brushed moonstone",
+  "seed": 91,
+  "style": {
+    "palette": {
+      "body": "#a4beed",
+      "shade": "#337da4",
+      "glint": "#e7fbff",
+      "ink": "#192d48"
+    },
+    "outline": 1.15,
+    "highlight": 0.92,
+    "motif_scale": 1
+  },
+  "animation_preferences": {
+    "profile": "48px-12x6"
+  },
+  "role_planner": "prototype-v1"
+}

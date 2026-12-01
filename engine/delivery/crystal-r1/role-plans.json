@@ -1,0 +1,1172 @@
+{
+  "pointer": {
+    "schema_version": 2,
+    "id": "pointer",
+    "family": "crystal",
+    "strategy": "procedural",
+    "variant": "default",
+    "style": {
+      "outline": 1.1,
+      "stroke_width": 1,
+      "highlight": 0.9,
+      "detail_density": 0.6,
+      "visual_weight": 1,
+      "pixel_art": false,
+      "corner_style": "family",
+      "fill": null,
+      "gradient": null,
+      "shadow": null,
+      "texture": null,
+      "material": "faceted",
+      "shape_language": "crystal",
+      "palette": {
+        "body": "#70d9f2",
+        "shade": "#337da4",
+        "glint": "#e7fbff",
+        "ink": "#192d48"
+      }
+    },
+    "components": [
+      "arrow"
+    ],
+    "anchor_semantics": "tip",
+    "anchor_override": null,
+    "hotspot_rule": "near functional coverage",
+    "motion": {},
+    "motif": null,
+    "functional_asset": null,
+    "layers": {},
+    "groups": {},
+    "constraints": {
+      "id": "pointer",
+      "purpose": "Normal select",
+      "geometry": "arrow",
+      "components": [
+        "arrow"
+      ],
+      "anchor": "tip",
+      "axis": null,
+      "animated": false,
+      "visual_span": 37,
+      "strategies": [
+        "procedural",
+        "hybrid",
+        "custom"
+      ],
+      "decorative_rule": "preserve functional silhouette and hotspot clearance",
+      "functional_mask_rule": "include semantic select shape; track decorative coverage separately",
+      "geometry_rule": "preserve semantic components at 48 px",
+      "validation": [
+        "safe-padding",
+        "functional-mask",
+        "semantic-hotspot"
+      ]
+    },
+    "decorative_components": [],
+    "source": "rule_inferred"
+  },
+  "help": {
+    "schema_version": 2,
+    "id": "help",
+    "family": "crystal",
+    "strategy": "procedural",
+    "variant": "default",
+    "style": {
+      "outline": 1.1,
+      "stroke_width": 1,
+      "highlight": 0.9,
+      "detail_density": 0.6,
+      "visual_weight": 1,
+      "pixel_art": false,
+      "corner_style": "family",
+      "fill": null,
+      "gradient": null,
+      "shadow": null,
+      "texture": null,
+      "material": "faceted",
+      "shape_language": "crystal",
+      "palette": {
+        "body": "#70d9f2",
+        "shade": "#337da4",
+        "glint": "#e7fbff",
+        "ink": "#192d48"
+      }
+    },
+    "components": [
+      "arrow",
+      "question"
+    ],
+    "anchor_semantics": "tip",
+    "anchor_override": null,
+    "hotspot_rule": "near functional coverage",
+    "motion": {},
+    "motif": null,
+    "functional_asset": null,
+    "layers": {},
+    "groups": {},
+    "constraints": {
+      "id": "help",
+      "purpose": "Help select",
+      "geometry": "arrow",
+      "components": [
+        "arrow",
+        "question"
+      ],
+      "anchor": "tip",
+      "axis": null,
+      "animated": false,
+      "visual_span": 35,
+      "strategies": [
+        "procedural",
+        "hybrid",
+        "custom"
+      ],
+      "decorative_rule": "preserve functional silhouette and hotspot clearance",
+      "functional_mask_rule": "include semantic select shape; track decorative coverage separately",
+      "geometry_rule": "preserve semantic components at 48 px",
+      "validation": [
+        "safe-padding",
+        "functional-mask",
+        "semantic-hotspot"
+      ]
+    },
+    "decorative_components": [
+      "badge"
+    ],
+    "source": "rule_inferred"
+  },
+  "working": {
+    "schema_version": 2,
+    "id": "working",
+    "family": "crystal",
+    "strategy": "procedural",
+    "variant": "default",
+    "style": {
+      "outline": 1.1,
+      "stroke_width": 1,
+      "highlight": 0.9,
+      "detail_density": 0.6,
+      "visual_weight": 1,
+      "pixel_art": false,
+      "corner_style": "family",
+      "fill": null,
+      "gradient": null,
+      "shadow": null,
+      "texture": null,
+      "material": "faceted",
+      "shape_language": "crystal",
+      "palette": {
+        "body": "#70d9f2",
+        "shade": "#337da4",
+        "glint": "#e7fbff",
+        "ink": "#192d48"
+      }
+    },
+    "components": [
+      "arrow",
+      "waiting_effect"
+    ],
+    "anchor_semantics": "tip",
+    "anchor_override": null,
+    "hotspot_rule": "near functional coverage",
+    "motion": {
+      "preset": "flow",
+      "amplitude": 1.7
+    },
+    "motif": null,
+    "functional_asset": null,
+    "layers": {},
+    "groups": {},
+    "constraints": {
+      "id": "working",
+      "purpose": "Background progress",
+      "geometry": "arrow",
+      "components": [
+        "arrow",
+        "waiting_effect"
+      ],
+      "anchor": "tip",
+      "axis": null,
+      "animated": true,
+      "visual_span": 35,
+      "strategies": [
+        "procedural",
+        "hybrid",
+        "custom"
+      ],
+      "decorative_rule": "preserve functional silhouette and hotspot clearance",
+      "functional_mask_rule": "include semantic select shape; track decorative coverage separately",
+      "geometry_rule": "preserve semantic components at 48 px",
+      "validation": [
+        "safe-padding",
+        "functional-mask",
+        "semantic-hotspot"
+      ]
+    },
+    "decorative_components": [
+      "motion"
+    ],
+    "source": "rule_inferred"
+  },
+  "busy": {
+    "schema_version": 2,
+    "id": "busy",
+    "family": "crystal",
+    "strategy": "procedural",
+    "variant": "default",
+    "style": {
+      "outline": 1.1,
+      "stroke_width": 1,
+      "highlight": 0.9,
+      "detail_density": 0.6,
+      "visual_weight": 1,
+      "pixel_art": false,
+      "corner_style": "family",
+      "fill": null,
+      "gradient": null,
+      "shadow": null,
+      "texture": null,
+      "material": "faceted",
+      "shape_language": "crystal",
+      "palette": {
+        "body": "#70d9f2",
+        "shade": "#337da4",
+        "glint": "#e7fbff",
+        "ink": "#192d48"
+      }
+    },
+    "components": [
+      "wait_core",
+      "waiting_effect"
+    ],
+    "anchor_semantics": "center",
+    "anchor_override": null,
+    "hotspot_rule": "allow empty semantic center",
+    "motion": {
+      "preset": "flow",
+      "amplitude": 1.7
+    },
+    "motif": null,
+    "functional_asset": null,
+    "layers": {},
+    "groups": {},
+    "constraints": {
+      "id": "busy",
+      "purpose": "Wait",
+      "geometry": "wait",
+      "components": [
+        "wait_core",
+        "waiting_effect"
+      ],
+      "anchor": "center",
+      "axis": null,
+      "animated": true,
+      "visual_span": 36,
+      "strategies": [
+        "procedural",
+        "hybrid",
+        "custom"
+      ],
+      "decorative_rule": "preserve functional silhouette and hotspot clearance",
+      "functional_mask_rule": "include semantic select shape; track decorative coverage separately",
+      "geometry_rule": "preserve semantic components at 48 px",
+      "validation": [
+        "safe-padding",
+        "functional-mask",
+        "semantic-hotspot"
+      ]
+    },
+    "decorative_components": [
+      "motion"
+    ],
+    "source": "rule_inferred"
+  },
+  "precision": {
+    "schema_version": 2,
+    "id": "precision",
+    "family": "crystal",
+    "strategy": "procedural",
+    "variant": "default",
+    "style": {
+      "outline": 1.1,
+      "stroke_width": 1,
+      "highlight": 0.9,
+      "detail_density": 0.6,
+      "visual_weight": 1,
+      "pixel_art": false,
+      "corner_style": "family",
+      "fill": null,
+      "gradient": null,
+      "shadow": null,
+      "texture": null,
+      "material": "faceted",
+      "shape_language": "crystal",
+      "palette": {
+        "body": "#70d9f2",
+        "shade": "#337da4",
+        "glint": "#e7fbff",
+        "ink": "#192d48"
+      }
+    },
+    "components": [
+      "four_branches"
+    ],
+    "anchor_semantics": "center",
+    "anchor_override": null,
+    "hotspot_rule": "allow empty semantic center",
+    "motion": {},
+    "motif": null,
+    "functional_asset": null,
+    "layers": {},
+    "groups": {},
+    "constraints": {
+      "id": "precision",
+      "purpose": "Precise select",
+      "geometry": "reticle",
+      "components": [
+        "four_branches"
+      ],
+      "anchor": "center",
+      "axis": null,
+      "animated": false,
+      "visual_span": 37,
+      "strategies": [
+        "procedural",
+        "hybrid",
+        "custom"
+      ],
+      "decorative_rule": "preserve functional silhouette and hotspot clearance",
+      "functional_mask_rule": "include semantic select shape; track decorative coverage separately",
+      "geometry_rule": "preserve semantic components at 48 px",
+      "validation": [
+        "safe-padding",
+        "functional-mask",
+        "semantic-hotspot"
+      ]
+    },
+    "decorative_components": [],
+    "source": "rule_inferred"
+  },
+  "text": {
+    "schema_version": 2,
+    "id": "text",
+    "family": "crystal",
+    "strategy": "procedural",
+    "variant": "default",
+    "style": {
+      "outline": 1.1,
+      "stroke_width": 1,
+      "highlight": 0.9,
+      "detail_density": 0.6,
+      "visual_weight": 1,
+      "pixel_art": false,
+      "corner_style": "family",
+      "fill": null,
+      "gradient": null,
+      "shadow": null,
+      "texture": null,
+      "material": "faceted",
+      "shape_language": "crystal",
+      "palette": {
+        "body": "#70d9f2",
+        "shade": "#337da4",
+        "glint": "#e7fbff",
+        "ink": "#192d48"
+      }
+    },
+    "components": [
+      "stem",
+      "caps"
+    ],
+    "anchor_semantics": "center",
+    "anchor_override": null,
+    "hotspot_rule": "allow empty semantic center",
+    "motion": {},
+    "motif": null,
+    "functional_asset": null,
+    "layers": {},
+    "groups": {},
+    "constraints": {
+      "id": "text",
+      "purpose": "Text insert",
+      "geometry": "ibeam",
+      "components": [
+        "stem",
+        "caps"
+      ],
+      "anchor": "center",
+      "axis": null,
+      "animated": false,
+      "visual_span": 37,
+      "strategies": [
+        "procedural",
+        "hybrid",
+        "custom"
+      ],
+      "decorative_rule": "preserve functional silhouette and hotspot clearance",
+      "functional_mask_rule": "include semantic select shape; track decorative coverage separately",
+      "geometry_rule": "preserve semantic components at 48 px",
+      "validation": [
+        "safe-padding",
+        "functional-mask",
+        "semantic-hotspot"
+      ]
+    },
+    "decorative_components": [],
+    "source": "rule_inferred"
+  },
+  "handwriting": {
+    "schema_version": 2,
+    "id": "handwriting",
+    "family": "crystal",
+    "strategy": "procedural",
+    "variant": "default",
+    "style": {
+      "outline": 1.1,
+      "stroke_width": 1,
+      "highlight": 0.9,
+      "detail_density": 0.6,
+      "visual_weight": 1,
+      "pixel_art": false,
+      "corner_style": "family",
+      "fill": null,
+      "gradient": null,
+      "shadow": null,
+      "texture": null,
+      "material": "faceted",
+      "shape_language": "crystal",
+      "palette": {
+        "body": "#70d9f2",
+        "shade": "#337da4",
+        "glint": "#e7fbff",
+        "ink": "#192d48"
+      }
+    },
+    "components": [
+      "barrel",
+      "nib"
+    ],
+    "anchor_semantics": "tip",
+    "anchor_override": null,
+    "hotspot_rule": "near functional coverage",
+    "motion": {},
+    "motif": null,
+    "functional_asset": null,
+    "layers": {},
+    "groups": {},
+    "constraints": {
+      "id": "handwriting",
+      "purpose": "Write",
+      "geometry": "pen",
+      "components": [
+        "barrel",
+        "nib"
+      ],
+      "anchor": "tip",
+      "axis": null,
+      "animated": false,
+      "visual_span": 37,
+      "strategies": [
+        "procedural",
+        "hybrid",
+        "custom"
+      ],
+      "decorative_rule": "preserve functional silhouette and hotspot clearance",
+      "functional_mask_rule": "include semantic select shape; track decorative coverage separately",
+      "geometry_rule": "preserve semantic components at 48 px",
+      "validation": [
+        "safe-padding",
+        "functional-mask",
+        "semantic-hotspot"
+      ]
+    },
+    "decorative_components": [],
+    "source": "rule_inferred"
+  },
+  "unavailable": {
+    "schema_version": 2,
+    "id": "unavailable",
+    "family": "crystal",
+    "strategy": "procedural",
+    "variant": "default",
+    "style": {
+      "outline": 1.1,
+      "stroke_width": 1,
+      "highlight": 0.9,
+      "detail_density": 0.6,
+      "visual_weight": 1,
+      "pixel_art": false,
+      "corner_style": "family",
+      "fill": null,
+      "gradient": null,
+      "shadow": null,
+      "texture": null,
+      "material": "faceted",
+      "shape_language": "crystal",
+      "palette": {
+        "body": "#70d9f2",
+        "shade": "#337da4",
+        "glint": "#e7fbff",
+        "ink": "#192d48"
+      }
+    },
+    "components": [
+      "ring",
+      "slash"
+    ],
+    "anchor_semantics": "center",
+    "anchor_override": null,
+    "hotspot_rule": "allow empty semantic center",
+    "motion": {},
+    "motif": null,
+    "functional_asset": null,
+    "layers": {},
+    "groups": {},
+    "constraints": {
+      "id": "unavailable",
+      "purpose": "Operation denied",
+      "geometry": "prohibition",
+      "components": [
+        "ring",
+        "slash"
+      ],
+      "anchor": "center",
+      "axis": null,
+      "animated": false,
+      "visual_span": 37,
+      "strategies": [
+        "procedural",
+        "hybrid",
+        "custom"
+      ],
+      "decorative_rule": "preserve functional silhouette and hotspot clearance",
+      "functional_mask_rule": "include semantic select shape; track decorative coverage separately",
+      "geometry_rule": "preserve semantic components at 48 px",
+      "validation": [
+        "safe-padding",
+        "functional-mask",
+        "semantic-hotspot"
+      ]
+    },
+    "decorative_components": [],
+    "source": "rule_inferred"
+  },
+  "resize_vertical": {
+    "schema_version": 2,
+    "id": "resize_vertical",
+    "family": "crystal",
+    "strategy": "procedural",
+    "variant": "default",
+    "style": {
+      "outline": 1.1,
+      "stroke_width": 1,
+      "highlight": 0.9,
+      "detail_density": 0.6,
+      "visual_weight": 1,
+      "pixel_art": false,
+      "corner_style": "family",
+      "fill": null,
+      "gradient": null,
+      "shadow": null,
+      "texture": null,
+      "material": "faceted",
+      "shape_language": "crystal",
+      "palette": {
+        "body": "#70d9f2",
+        "shade": "#337da4",
+        "glint": "#e7fbff",
+        "ink": "#192d48"
+      }
+    },
+    "components": [
+      "shaft",
+      "arrowheads"
+    ],
+    "anchor_semantics": "center",
+    "anchor_override": null,
+    "hotspot_rule": "allow empty semantic center",
+    "motion": {},
+    "motif": null,
+    "functional_asset": null,
+    "layers": {},
+    "groups": {},
+    "constraints": {
+      "id": "resize_vertical",
+      "purpose": "Resize vertically",
+      "geometry": "resize",
+      "components": [
+        "shaft",
+        "arrowheads"
+      ],
+      "anchor": "center",
+      "axis": "vertical",
+      "animated": false,
+      "visual_span": 37,
+      "strategies": [
+        "procedural",
+        "hybrid",
+        "custom"
+      ],
+      "decorative_rule": "preserve functional silhouette and hotspot clearance",
+      "functional_mask_rule": "include semantic select shape; track decorative coverage separately",
+      "geometry_rule": "preserve semantic components at 48 px",
+      "validation": [
+        "safe-padding",
+        "functional-mask",
+        "semantic-hotspot"
+      ]
+    },
+    "decorative_components": [],
+    "source": "rule_inferred"
+  },
+  "resize_horizontal": {
+    "schema_version": 2,
+    "id": "resize_horizontal",
+    "family": "crystal",
+    "strategy": "procedural",
+    "variant": "default",
+    "style": {
+      "outline": 1.1,
+      "stroke_width": 1,
+      "highlight": 0.9,
+      "detail_density": 0.6,
+      "visual_weight": 1,
+      "pixel_art": false,
+      "corner_style": "family",
+      "fill": null,
+      "gradient": null,
+      "shadow": null,
+      "texture": null,
+      "material": "faceted",
+      "shape_language": "crystal",
+      "palette": {
+        "body": "#70d9f2",
+        "shade": "#337da4",
+        "glint": "#e7fbff",
+        "ink": "#192d48"
+      }
+    },
+    "components": [
+      "shaft",
+      "arrowheads"
+    ],
+    "anchor_semantics": "center",
+    "anchor_override": null,
+    "hotspot_rule": "allow empty semantic center",
+    "motion": {},
+    "motif": null,
+    "functional_asset": null,
+    "layers": {},
+    "groups": {},
+    "constraints": {
+      "id": "resize_horizontal",
+      "purpose": "Resize horizontally",
+      "geometry": "resize",
+      "components": [
+        "shaft",
+        "arrowheads"
+      ],
+      "anchor": "center",
+      "axis": "horizontal",
+      "animated": false,
+      "visual_span": 37,
+      "strategies": [
+        "procedural",
+        "hybrid",
+        "custom"
+      ],
+      "decorative_rule": "preserve functional silhouette and hotspot clearance",
+      "functional_mask_rule": "include semantic select shape; track decorative coverage separately",
+      "geometry_rule": "preserve semantic components at 48 px",
+      "validation": [
+        "safe-padding",
+        "functional-mask",
+        "semantic-hotspot"
+      ]
+    },
+    "decorative_components": [],
+    "source": "rule_inferred"
+  },
+  "resize_diagonal_nwse": {
+    "schema_version": 2,
+    "id": "resize_diagonal_nwse",
+    "family": "crystal",
+    "strategy": "procedural",
+    "variant": "default",
+    "style": {
+      "outline": 1.1,
+      "stroke_width": 1,
+      "highlight": 0.9,
+      "detail_density": 0.6,
+      "visual_weight": 1,
+      "pixel_art": false,
+      "corner_style": "family",
+      "fill": null,
+      "gradient": null,
+      "shadow": null,
+      "texture": null,
+      "material": "faceted",
+      "shape_language": "crystal",
+      "palette": {
+        "body": "#70d9f2",
+        "shade": "#337da4",
+        "glint": "#e7fbff",
+        "ink": "#192d48"
+      }
+    },
+    "components": [
+      "shaft",
+      "arrowheads"
+    ],
+    "anchor_semantics": "center",
+    "anchor_override": null,
+    "hotspot_rule": "allow empty semantic center",
+    "motion": {},
+    "motif": null,
+    "functional_asset": null,
+    "layers": {},
+    "groups": {},
+    "constraints": {
+      "id": "resize_diagonal_nwse",
+      "purpose": "Resize NW to SE",
+      "geometry": "resize",
+      "components": [
+        "shaft",
+        "arrowheads"
+      ],
+      "anchor": "center",
+      "axis": "nwse",
+      "animated": false,
+      "visual_span": 37,
+      "strategies": [
+        "procedural",
+        "hybrid",
+        "custom"
+      ],
+      "decorative_rule": "preserve functional silhouette and hotspot clearance",
+      "functional_mask_rule": "include semantic select shape; track decorative coverage separately",
+      "geometry_rule": "preserve semantic components at 48 px",
+      "validation": [
+        "safe-padding",
+        "functional-mask",
+        "semantic-hotspot"
+      ]
+    },
+    "decorative_components": [],
+    "source": "rule_inferred"
+  },
+  "resize_diagonal_nesw": {
+    "schema_version": 2,
+    "id": "resize_diagonal_nesw",
+    "family": "crystal",
+    "strategy": "procedural",
+    "variant": "default",
+    "style": {
+      "outline": 1.1,
+      "stroke_width": 1,
+      "highlight": 0.9,
+      "detail_density": 0.6,
+      "visual_weight": 1,
+      "pixel_art": false,
+      "corner_style": "family",
+      "fill": null,
+      "gradient": null,
+      "shadow": null,
+      "texture": null,
+      "material": "faceted",
+      "shape_language": "crystal",
+      "palette": {
+        "body": "#70d9f2",
+        "shade": "#337da4",
+        "glint": "#e7fbff",
+        "ink": "#192d48"
+      }
+    },
+    "components": [
+      "shaft",
+      "arrowheads"
+    ],
+    "anchor_semantics": "center",
+    "anchor_override": null,
+    "hotspot_rule": "allow empty semantic center",
+    "motion": {},
+    "motif": null,
+    "functional_asset": null,
+    "layers": {},
+    "groups": {},
+    "constraints": {
+      "id": "resize_diagonal_nesw",
+      "purpose": "Resize NE to SW",
+      "geometry": "resize",
+      "components": [
+        "shaft",
+        "arrowheads"
+      ],
+      "anchor": "center",
+      "axis": "nesw",
+      "animated": false,
+      "visual_span": 37,
+      "strategies": [
+        "procedural",
+        "hybrid",
+        "custom"
+      ],
+      "decorative_rule": "preserve functional silhouette and hotspot clearance",
+      "functional_mask_rule": "include semantic select shape; track decorative coverage separately",
+      "geometry_rule": "preserve semantic components at 48 px",
+      "validation": [
+        "safe-padding",
+        "functional-mask",
+        "semantic-hotspot"
+      ]
+    },
+    "decorative_components": [],
+    "source": "rule_inferred"
+  },
+  "move": {
+    "schema_version": 2,
+    "id": "move",
+    "family": "crystal",
+    "strategy": "procedural",
+    "variant": "default",
+    "style": {
+      "outline": 1.1,
+      "stroke_width": 1,
+      "highlight": 0.9,
+      "detail_density": 0.6,
+      "visual_weight": 1,
+      "pixel_art": false,
+      "corner_style": "family",
+      "fill": null,
+      "gradient": null,
+      "shadow": null,
+      "texture": null,
+      "material": "faceted",
+      "shape_language": "crystal",
+      "palette": {
+        "body": "#70d9f2",
+        "shade": "#337da4",
+        "glint": "#e7fbff",
+        "ink": "#192d48"
+      }
+    },
+    "components": [
+      "cross",
+      "four_arrowheads"
+    ],
+    "anchor_semantics": "center",
+    "anchor_override": null,
+    "hotspot_rule": "allow empty semantic center",
+    "motion": {},
+    "motif": null,
+    "functional_asset": null,
+    "layers": {},
+    "groups": {},
+    "constraints": {
+      "id": "move",
+      "purpose": "Move in four directions",
+      "geometry": "move",
+      "components": [
+        "cross",
+        "four_arrowheads"
+      ],
+      "anchor": "center",
+      "axis": null,
+      "animated": false,
+      "visual_span": 37,
+      "strategies": [
+        "procedural",
+        "hybrid",
+        "custom"
+      ],
+      "decorative_rule": "preserve functional silhouette and hotspot clearance",
+      "functional_mask_rule": "include semantic select shape; track decorative coverage separately",
+      "geometry_rule": "preserve semantic components at 48 px",
+      "validation": [
+        "safe-padding",
+        "functional-mask",
+        "semantic-hotspot"
+      ]
+    },
+    "decorative_components": [],
+    "source": "rule_inferred"
+  },
+  "alternate": {
+    "schema_version": 2,
+    "id": "alternate",
+    "family": "crystal",
+    "strategy": "procedural",
+    "variant": "default",
+    "style": {
+      "outline": 1.1,
+      "stroke_width": 1,
+      "highlight": 0.9,
+      "detail_density": 0.6,
+      "visual_weight": 1,
+      "pixel_art": false,
+      "corner_style": "family",
+      "fill": null,
+      "gradient": null,
+      "shadow": null,
+      "texture": null,
+      "material": "faceted",
+      "shape_language": "crystal",
+      "palette": {
+        "body": "#70d9f2",
+        "shade": "#337da4",
+        "glint": "#e7fbff",
+        "ink": "#192d48"
+      }
+    },
+    "components": [
+      "up_arrow"
+    ],
+    "anchor_semantics": "tip",
+    "anchor_override": null,
+    "hotspot_rule": "near functional coverage",
+    "motion": {},
+    "motif": null,
+    "functional_asset": null,
+    "layers": {},
+    "groups": {},
+    "constraints": {
+      "id": "alternate",
+      "purpose": "Alternate select",
+      "geometry": "up",
+      "components": [
+        "up_arrow"
+      ],
+      "anchor": "tip",
+      "axis": null,
+      "animated": false,
+      "visual_span": 37,
+      "strategies": [
+        "procedural",
+        "hybrid",
+        "custom"
+      ],
+      "decorative_rule": "preserve functional silhouette and hotspot clearance",
+      "functional_mask_rule": "include semantic select shape; track decorative coverage separately",
+      "geometry_rule": "preserve semantic components at 48 px",
+      "validation": [
+        "safe-padding",
+        "functional-mask",
+        "semantic-hotspot"
+      ]
+    },
+    "decorative_components": [],
+    "source": "rule_inferred"
+  },
+  "link": {
+    "schema_version": 2,
+    "id": "link",
+    "family": "crystal",
+    "strategy": "procedural",
+    "variant": "default",
+    "style": {
+      "outline": 1.1,
+      "stroke_width": 1,
+      "highlight": 0.9,
+      "detail_density": 0.6,
+      "visual_weight": 1,
+      "pixel_art": false,
+      "corner_style": "family",
+      "fill": null,
+      "gradient": null,
+      "shadow": null,
+      "texture": null,
+      "material": "faceted",
+      "shape_language": "crystal",
+      "palette": {
+        "body": "#70d9f2",
+        "shade": "#337da4",
+        "glint": "#e7fbff",
+        "ink": "#192d48"
+      }
+    },
+    "components": [
+      "hand",
+      "index"
+    ],
+    "anchor_semantics": "tip",
+    "anchor_override": null,
+    "hotspot_rule": "near functional coverage",
+    "motion": {},
+    "motif": null,
+    "functional_asset": null,
+    "layers": {},
+    "groups": {},
+    "constraints": {
+      "id": "link",
+      "purpose": "Follow link",
+      "geometry": "hand",
+      "components": [
+        "hand",
+        "index"
+      ],
+      "anchor": "tip",
+      "axis": null,
+      "animated": true,
+      "visual_span": 37,
+      "strategies": [
+        "procedural",
+        "hybrid",
+        "custom"
+      ],
+      "decorative_rule": "preserve functional silhouette and hotspot clearance",
+      "functional_mask_rule": "include semantic select shape; track decorative coverage separately",
+      "geometry_rule": "preserve semantic components at 48 px",
+      "validation": [
+        "safe-padding",
+        "functional-mask",
+        "semantic-hotspot"
+      ]
+    },
+    "decorative_components": [],
+    "source": "rule_inferred"
+  },
+  "location": {
+    "schema_version": 2,
+    "id": "location",
+    "family": "crystal",
+    "strategy": "procedural",
+    "variant": "default",
+    "style": {
+      "outline": 1.1,
+      "stroke_width": 1,
+      "highlight": 0.9,
+      "detail_density": 0.6,
+      "visual_weight": 1,
+      "pixel_art": false,
+      "corner_style": "family",
+      "fill": null,
+      "gradient": null,
+      "shadow": null,
+      "texture": null,
+      "material": "faceted",
+      "shape_language": "crystal",
+      "palette": {
+        "body": "#70d9f2",
+        "shade": "#337da4",
+        "glint": "#e7fbff",
+        "ink": "#192d48"
+      }
+    },
+    "components": [
+      "hand",
+      "index",
+      "pin"
+    ],
+    "anchor_semantics": "tip",
+    "anchor_override": null,
+    "hotspot_rule": "near functional coverage",
+    "motion": {},
+    "motif": null,
+    "functional_asset": null,
+    "layers": {},
+    "groups": {},
+    "constraints": {
+      "id": "location",
+      "purpose": "Select location",
+      "geometry": "hand",
+      "components": [
+        "hand",
+        "index",
+        "pin"
+      ],
+      "anchor": "tip",
+      "axis": null,
+      "animated": false,
+      "visual_span": 35,
+      "strategies": [
+        "procedural",
+        "hybrid",
+        "custom"
+      ],
+      "decorative_rule": "preserve functional silhouette and hotspot clearance",
+      "functional_mask_rule": "include semantic select shape; track decorative coverage separately",
+      "geometry_rule": "preserve semantic components at 48 px",
+      "validation": [
+        "safe-padding",
+        "functional-mask",
+        "semantic-hotspot"
+      ]
+    },
+    "decorative_components": [
+      "badge"
+    ],
+    "source": "rule_inferred"
+  },
+  "person": {
+    "schema_version": 2,
+    "id": "person",
+    "family": "crystal",
+    "strategy": "procedural",
+    "variant": "default",
+    "style": {
+      "outline": 1.1,
+      "stroke_width": 1,
+      "highlight": 0.9,
+      "detail_density": 0.6,
+      "visual_weight": 1,
+      "pixel_art": false,
+      "corner_style": "family",
+      "fill": null,
+      "gradient": null,
+      "shadow": null,
+      "texture": null,
+      "material": "faceted",
+      "shape_language": "crystal",
+      "palette": {
+        "body": "#70d9f2",
+        "shade": "#337da4",
+        "glint": "#e7fbff",
+        "ink": "#192d48"
+      }
+    },
+    "components": [
+      "hand",
+      "index",
+      "person_badge"
+    ],
+    "anchor_semantics": "tip",
+    "anchor_override": null,
+    "hotspot_rule": "near functional coverage",
+    "motion": {},
+    "motif": null,
+    "functional_asset": null,
+    "layers": {},
+    "groups": {},
+    "constraints": {
+      "id": "person",
+      "purpose": "Select person",
+      "geometry": "hand",
+      "components": [
+        "hand",
+        "index",
+        "person_badge"
+      ],
+      "anchor": "tip",
+      "axis": null,
+      "animated": false,
+      "visual_span": 35,
+      "strategies": [
+        "procedural",
+        "hybrid",
+        "custom"
+      ],
+      "decorative_rule": "preserve functional silhouette and hotspot clearance",
+      "functional_mask_rule": "include semantic select shape; track decorative coverage separately",
+      "geometry_rule": "preserve semantic components at 48 px",
+      "validation": [
+        "safe-padding",
+        "functional-mask",
+        "semantic-hotspot"
+      ]
+    },
+    "decorative_components": [
+      "badge"
+    ],
+    "source": "rule_inferred"
+  }
+}

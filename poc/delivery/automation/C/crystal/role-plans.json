@@ -1,0 +1,24 @@
+[
+  {
+    "role": "working",
+    "family": "crystal",
+    "functional_geometry": "working",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "crystal working",
+    "variant": "slender",
+    "anchor": [
+      6,
+      7
+    ],
+    "layers": {
+      "effect": false
+    },
+    "motif": null,
+    "animation": null,
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  }
+]

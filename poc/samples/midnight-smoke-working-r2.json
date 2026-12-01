@@ -1,0 +1,10 @@
+{
+  "working": {
+    "animation": {
+      "preset": "flow",
+      "effect": "anchored-plumes",
+      "amplitude": 2.4,
+      "phase": 0.12
+    }
+  }
+}

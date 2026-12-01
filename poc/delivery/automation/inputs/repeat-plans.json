@@ -1,0 +1,8 @@
+{
+  "busy": {
+    "animation": {
+      "preset": "orbit",
+      "amplitude": 1.5
+    }
+  }
+}

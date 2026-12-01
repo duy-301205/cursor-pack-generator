@@ -1,0 +1,127 @@
+{
+  "role": "handwriting",
+  "nodes": [
+    {
+      "layer": {
+        "id": "functional",
+        "functional": true,
+        "shapes": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                8,
+                40
+              ],
+              [
+                14,
+                28
+              ],
+              [
+                32,
+                8
+              ],
+              [
+                36,
+                8
+              ],
+              [
+                40,
+                12
+              ],
+              [
+                40,
+                16
+              ],
+              [
+                22,
+                34
+              ]
+            ],
+            "color": "body",
+            "width": 1
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                8,
+                40
+              ],
+              [
+                16,
+                28
+              ],
+              [
+                22,
+                34
+              ]
+            ],
+            "color": "glint",
+            "width": 1
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                20,
+                28
+              ],
+              [
+                36,
+                12
+              ],
+              [
+                38,
+                12
+              ]
+            ],
+            "color": "shade",
+            "width": 2
+          },
+          {
+            "kind": "dot",
+            "points": [
+              [
+                16,
+                36
+              ]
+            ],
+            "color": "ink",
+            "width": 1.1
+          }
+        ],
+        "raster": null,
+        "center": [
+          24,
+          24
+        ],
+        "scale": 1,
+        "rotation": 0,
+        "offset": [
+          0,
+          0
+        ],
+        "opacity": 1,
+        "protect_functional": true
+      },
+      "parent": null,
+      "visible": true,
+      "style": {},
+      "attachments": {
+        "select": [
+          8,
+          40
+        ]
+      },
+      "mask": null
+    }
+  ],
+  "anchor": [
+    8,
+    40
+  ],
+  "semantics": "tip",
+  "scale": 1,
+  "schema_version": 2
+}

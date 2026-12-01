@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "slug": "crystal",
+  "name": "Crystal",
+  "shape_family": "crystal",
+  "material": "faceted quartz",
+  "seed": 7,
+  "style": {
+    "palette": {
+      "body": "#efb8f5",
+      "shade": "#337da4",
+      "glint": "#e7fbff",
+      "ink": "#192d48"
+    },
+    "outline": 1.65,
+    "highlight": 0.54,
+    "motif_scale": 0.72
+  },
+  "animation_preferences": {
+    "profile": "48px-12x6"
+  }
+}

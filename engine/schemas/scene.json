@@ -1,0 +1,279 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Phase 2 scene",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 2
+    },
+    "role": {
+      "enum": [
+        "pointer",
+        "help",
+        "working",
+        "busy",
+        "precision",
+        "text",
+        "handwriting",
+        "unavailable",
+        "resize_vertical",
+        "resize_horizontal",
+        "resize_diagonal_nwse",
+        "resize_diagonal_nesw",
+        "move",
+        "alternate",
+        "link",
+        "location",
+        "person"
+      ]
+    },
+    "semantics": {
+      "enum": [
+        "tip",
+        "center"
+      ]
+    },
+    "anchor": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "scale": {
+      "type": "number"
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "layer": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "functional": {
+                "type": "boolean"
+              },
+              "shapes": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "kind": {
+                      "enum": [
+                        "polygon",
+                        "line",
+                        "dot"
+                      ]
+                    },
+                    "points": {
+                      "type": "array",
+                      "items": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        },
+                        "minItems": 2,
+                        "maxItems": 2
+                      }
+                    },
+                    "color": {
+                      "type": "string"
+                    },
+                    "width": {
+                      "type": "number"
+                    }
+                  },
+                  "required": [
+                    "kind",
+                    "points",
+                    "color",
+                    "width"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "raster": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "center": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 2,
+                "maxItems": 2
+              },
+              "scale": {
+                "type": "number"
+              },
+              "rotation": {
+                "type": "number"
+              },
+              "offset": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 2,
+                "maxItems": 2
+              },
+              "opacity": {
+                "type": "number"
+              },
+              "protect_functional": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "id",
+              "functional",
+              "shapes",
+              "raster",
+              "center",
+              "scale",
+              "rotation",
+              "offset",
+              "opacity",
+              "protect_functional"
+            ],
+            "additionalProperties": false
+          },
+          "parent": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "visible": {
+            "type": "boolean"
+          },
+          "style": {
+            "type": "object",
+            "properties": {
+              "palette": {
+                "type": "object",
+                "properties": {
+                  "body": {
+                    "type": "string"
+                  },
+                  "shade": {
+                    "type": "string"
+                  },
+                  "glint": {
+                    "type": "string"
+                  },
+                  "ink": {
+                    "type": "string"
+                  }
+                },
+                "required": [],
+                "additionalProperties": false
+              },
+              "outline": {
+                "type": "number"
+              },
+              "stroke_width": {
+                "type": "number"
+              },
+              "highlight": {
+                "type": "number"
+              },
+              "detail_density": {
+                "type": "number"
+              },
+              "visual_weight": {
+                "type": "number"
+              },
+              "pixel_art": {
+                "type": "boolean"
+              },
+              "corner_style": {
+                "enum": [
+                  "family",
+                  "angular",
+                  "soft"
+                ]
+              },
+              "fill": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "gradient": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "minItems": 2,
+                    "maxItems": 2
+                  }
+                ]
+              },
+              "shadow": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "texture": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "material": {
+                "type": "string"
+              },
+              "shape_language": {
+                "type": "string"
+              }
+            },
+            "required": [],
+            "additionalProperties": false
+          },
+          "attachments": {
+            "type": "object"
+          },
+          "mask": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "layer",
+          "parent",
+          "visible",
+          "style",
+          "attachments",
+          "mask"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "role",
+    "semantics",
+    "anchor",
+    "scale",
+    "nodes"
+  ],
+  "additionalProperties": false
+}

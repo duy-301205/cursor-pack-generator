@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "scope": "phase1_poc",
+  "slug": "midnight-smoke",
+  "roles": {
+    "pointer": {
+      "hotspot": [
+        8,
+        6
+      ],
+      "png": "midnight-smoke-pointer-48.png",
+      "normalization_scale": 0.9342105263157895,
+      "source": "configured-generation"
+    },
+    "precision": {
+      "hotspot": [
+        24,
+        24
+      ],
+      "png": "midnight-smoke-precision-48.png",
+      "normalization_scale": 1.0277777777777777,
+      "source": "configured-generation"
+    },
+    "text": {
+      "hotspot": [
+        24,
+        24
+      ],
+      "png": "midnight-smoke-text-48.png",
+      "normalization_scale": 0.9342105263157895,
+      "source": "configured-generation"
+    },
+    "link": {
+      "hotspot": [
+        19,
+        6
+      ],
+      "png": "midnight-smoke-link-48.png",
+      "normalization_scale": 0.9342105263157895,
+      "source": "configured-generation",
+      "ani": "midnight-smoke-link-compatible.ani",
+      "preview": "link-preview.png",
+      "frames": 12,
+      "jiffies": 6
+    },
+    "resize_horizontal": {
+      "hotspot": [
+        24,
+        24
+      ],
+      "png": "midnight-smoke-resize_horizontal-48.png",
+      "normalization_scale": 0.9861111111111112,
+      "source": "configured-generation"
+    },
+    "busy": {
+      "hotspot": [
+        24,
+        24
+      ],
+      "png": "midnight-smoke-busy-48.png",
+      "normalization_scale": 1.0,
+      "source": "configured-generation",
+      "ani": "midnight-smoke-busy-compatible.ani",
+      "preview": "busy-preview.png",
+      "frames": 12,
+      "jiffies": 6
+    },
+    "working": {
+      "hotspot": [
+        5,
+        6
+      ],
+      "png": "midnight-smoke-working-48.png",
+      "normalization_scale": 1.0,
+      "source": "configured-generation",
+      "ani": "midnight-smoke-working-compatible.ani",
+      "preview": "working-preview.png",
+      "frames": 12,
+      "jiffies": 6
+    }
+  },
+  "sha256": {
+    "busy-frames.png": "0c232f3d1d7c503679b18dc8c06e92765e27cb69642f5ec21e2a96bbb85f6b16",
+    "busy-functional-mask.png": "7415045ff64e89671101b8f19b792564772b8d7dd0c5bbc43fdaa98790a49cd3",
+    "busy-preview.png": "ae9ede96e12bb89465178bb0b8fa127e82fed0578f7b3fb61caabaf20cdaee7b",
+    "comparison-48.png": "6151d5ff0ef265fa224fd5325e639aa9fa629c43557f38cab1c42eda8df31af1",
+    "comparison-4x.png": "78a321a32de3d2f769ec1c59734f225eef87a3fdc568c898a3a6955e5d2261c1",
+    "design-spec.json": "0405be9e259d6fa173067839f5e9cb1ae8ee1e98f637d338e95e3d82a25f5992",
+    "hotspots-4x.png": "39d387c1b284651eb6dc7900794a1d3772c4c31bc19bc231a09f7dd1c00cf8bd",
+    "link-frames.png": "4843820a18ee06337238af9e8062fea8c77493bb4f7be0e6399bac54f6144d65",
+    "link-functional-mask.png": "595842976fe14ad44a56fe7d5af274458c339ceb302eae7f1756d3db3a91ee37",
+    "link-preview.png": "c2ca505597f779ee1c0b1bd154a933d0c4dd34ffc4ceafa6d82e23b3d1d950a4",
+    "midnight-smoke-busy-48.png": "ae9ede96e12bb89465178bb0b8fa127e82fed0578f7b3fb61caabaf20cdaee7b",
+    "midnight-smoke-busy-compatible.ani": "3b9e227ea9a9234e40daf8e29b030450c8f8d101a1aa1654c2bc876de6ba9425",
+    "midnight-smoke-link-48.png": "c2ca505597f779ee1c0b1bd154a933d0c4dd34ffc4ceafa6d82e23b3d1d950a4",
+    "midnight-smoke-link-compatible.ani": "4d56d96a3a0407cc0d1801a87cc7d72a86f7cda38ae8cf36d939f144652510b0",
+    "midnight-smoke-pointer-48.png": "3524dbdcc449ea8a85d3a78124c2b785d432073bc3f137daee9a19d8e819845b",
+    "midnight-smoke-precision-48.png": "9400aae0b725b9a7ee94cc9910714b56dadfc27c486076117b924a72d83ba845",
+    "midnight-smoke-resize_horizontal-48.png": "6ce9f247b1cae8c3c7ec54e729296123c3fcf11388180bace0751c8ab55f4956",
+    "midnight-smoke-text-48.png": "7abe0812d6da30733630285c838dbabfeb7b006600317bcbcfa01371740be2ca",
+    "midnight-smoke-working-48.png": "d62bee29371faeace4ba966fd2a2325d2f10ec0bf29002c68aee06ba508890b6",
+    "midnight-smoke-working-compatible.ani": "e9125e8f6b00ad75180156b754a084717b6acd93e5a91014a2bc48b6fe32cf05",
+    "pointer-functional-mask.png": "b1a2649b3ab520deef10df566bc01ce187947b91415cdff476ae01ae197c75ae",
+    "precision-functional-mask.png": "aacdf64dcc53814b697f026c8816cd20ad8b61884b2343f0d00405fef1312947",
+    "qc.json": "ed1c914f2e7cc5aa6f09229a37faa13939c35f131dba774216092894e03f9f96",
+    "resize_horizontal-functional-mask.png": "c9a5c01a3b1cc068b28824fd071a00f9f5cd61bece0891475971c0b0ed1d80a0",
+    "role-overrides.json": "f2180aa3420018e15c1546828563d8690629762ba2bc3aa8f1cdc011a9014dd9",
+    "role-plans.json": "f6c761ec2a2542bbb0633e2edfdc81cd7c0afbc326d918a7d6a2f186b7f0589c",
+    "silhouettes-48.png": "1107fcab474961b7a4882029b15b535d82c82f804f47f402e3ae60a314509e5c",
+    "text-functional-mask.png": "90f047f815e8174562e71016cdbf1d0b2f2d13afbe6bd2e5c6e15ca1b0c13dbf",
+    "working-frames.png": "392c5385cc50424348cb7c4b233b35239da9652deb1590bd9abed20b20490e2c",
+    "working-functional-mask.png": "4fee44e29bbfdc454af25c343976377d9f9c52e6137a6448f0335ecdfe8f7215",
+    "working-preview.png": "d62bee29371faeace4ba966fd2a2325d2f10ec0bf29002c68aee06ba508890b6"
+  }
+}

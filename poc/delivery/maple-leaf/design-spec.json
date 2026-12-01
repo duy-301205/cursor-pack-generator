@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "slug": "maple-leaf",
+  "name": "Maple Leaf",
+  "shape_family": "leaf",
+  "material": "pressed copper leaf",
+  "seed": 19,
+  "style": {
+    "palette": {
+      "body": "#ee854a",
+      "shade": "#a43f33",
+      "glint": "#ffe0a0",
+      "ink": "#412333"
+    },
+    "outline": 1.05,
+    "highlight": 0.92,
+    "motif_scale": 1
+  },
+  "animation_preferences": {
+    "profile": "48px-12x6"
+  },
+  "role_planner": "prototype-v1"
+}

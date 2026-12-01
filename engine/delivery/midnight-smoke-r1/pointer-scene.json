@@ -1,0 +1,125 @@
+{
+  "role": "pointer",
+  "nodes": [
+    {
+      "layer": {
+        "id": "functional",
+        "functional": true,
+        "shapes": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                7,
+                5
+              ],
+              [
+                25,
+                14
+              ],
+              [
+                35,
+                21
+              ],
+              [
+                28,
+                25
+              ],
+              [
+                21,
+                25
+              ],
+              [
+                24,
+                30
+              ],
+              [
+                32,
+                37
+              ],
+              [
+                32,
+                40
+              ],
+              [
+                26,
+                41
+              ],
+              [
+                20,
+                35
+              ],
+              [
+                16,
+                28
+              ],
+              [
+                12,
+                33
+              ],
+              [
+                11,
+                24
+              ]
+            ],
+            "color": "body",
+            "width": 1
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                10,
+                9
+              ],
+              [
+                16,
+                17
+              ],
+              [
+                24,
+                20
+              ],
+              [
+                31,
+                21
+              ]
+            ],
+            "color": "glint",
+            "width": 1.4
+          }
+        ],
+        "raster": null,
+        "center": [
+          24,
+          24
+        ],
+        "scale": 1,
+        "rotation": 0,
+        "offset": [
+          0,
+          0
+        ],
+        "opacity": 1,
+        "protect_functional": true
+      },
+      "parent": null,
+      "visible": true,
+      "style": {},
+      "attachments": {
+        "select": [
+          7,
+          5
+        ]
+      },
+      "mask": null
+    }
+  ],
+  "anchor": [
+    7,
+    5
+  ],
+  "semantics": "tip",
+  "scale": 0.9639473684210527,
+  "schema_version": 2
+}

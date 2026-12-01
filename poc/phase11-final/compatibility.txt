@@ -1,0 +1,6 @@
+midnight-smoke-working-compatible.ani: LoadImageW and hotspot (5, 6) pass
+emerald-vine-working-compatible.ani: LoadImageW and hotspot (5, 6) pass
+E:\cursor-pack-generator\poc\phase11-final\revision\midnight-smoke\midnight-smoke-working-compatible.ani: 12 steps x 2 backgrounds; max RGB delta 1
+E:\cursor-pack-generator\poc\phase11-final\generalization\emerald-vine\emerald-vine-working-compatible.ani: 12 steps x 2 backgrounds; max RGB delta 1
+midnight-smoke-working-compatible.ani Cursor Studio validator and first playback frame pass
+emerald-vine-working-compatible.ani Cursor Studio validator and first playback frame pass

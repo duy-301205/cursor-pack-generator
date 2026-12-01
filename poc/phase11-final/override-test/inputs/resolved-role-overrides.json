@@ -1,0 +1,32 @@
+{
+  "pointer": {
+    "variant": "slender",
+    "layers": {}
+  },
+  "precision": {
+    "variant": "default",
+    "layers": {}
+  },
+  "link": {
+    "variant": "default",
+    "layers": {},
+    "motif": {
+      "file": "assets/vine-bud.png",
+      "position": [
+        28,
+        32
+      ],
+      "scale": 0.7272727272727273,
+      "rotation": -15,
+      "inlay": true
+    }
+  },
+  "working": {
+    "variant": "default",
+    "layers": {},
+    "animation": {
+      "preset": "sway",
+      "amplitude": 1.25
+    }
+  }
+}

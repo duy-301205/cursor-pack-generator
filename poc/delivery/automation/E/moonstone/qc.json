@@ -1,0 +1,46 @@
+{
+  "technical": "passed",
+  "art_review": "pending",
+  "roles": {
+    "pointer": {
+      "alpha_bounds": [
+        5,
+        3,
+        38,
+        43
+      ],
+      "functional_bounds": [
+        7,
+        5,
+        36,
+        41
+      ],
+      "visual_mass": 576.22,
+      "functional_mass": 576.22,
+      "hotspot": [
+        9,
+        7
+      ]
+    },
+    "text": {
+      "alpha_bounds": [
+        11,
+        4,
+        37,
+        44
+      ],
+      "functional_bounds": [
+        13,
+        6,
+        35,
+        42
+      ],
+      "visual_mass": 441.93,
+      "functional_mass": 441.93,
+      "hotspot": [
+        24,
+        24
+      ]
+    }
+  }
+}

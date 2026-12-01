@@ -1,0 +1,121 @@
+{
+  "role": "resize_diagonal_nwse",
+  "nodes": [
+    {
+      "layer": {
+        "id": "functional",
+        "functional": true,
+        "shapes": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                10,
+                10
+              ],
+              [
+                26,
+                12
+              ],
+              [
+                22,
+                16
+              ],
+              [
+                32,
+                26
+              ],
+              [
+                36,
+                22
+              ],
+              [
+                38,
+                38
+              ],
+              [
+                22,
+                36
+              ],
+              [
+                26,
+                32
+              ],
+              [
+                16,
+                22
+              ],
+              [
+                12,
+                26
+              ]
+            ],
+            "color": "body",
+            "width": 1
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                14,
+                14
+              ],
+              [
+                20,
+                14
+              ],
+              [
+                18,
+                16
+              ],
+              [
+                32,
+                30
+              ],
+              [
+                34,
+                28
+              ],
+              [
+                34,
+                34
+              ]
+            ],
+            "color": "glint",
+            "width": 1
+          }
+        ],
+        "raster": null,
+        "center": [
+          24,
+          24
+        ],
+        "scale": 1,
+        "rotation": 0,
+        "offset": [
+          0,
+          0
+        ],
+        "opacity": 1,
+        "protect_functional": true
+      },
+      "parent": null,
+      "visible": true,
+      "style": {},
+      "attachments": {
+        "select": [
+          24,
+          24
+        ]
+      },
+      "mask": null
+    }
+  ],
+  "anchor": [
+    24,
+    24
+  ],
+  "semantics": "center",
+  "scale": 1,
+  "schema_version": 2
+}

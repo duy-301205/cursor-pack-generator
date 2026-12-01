@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "scope": "phase1_poc",
+  "slug": "moonstone",
+  "roles": {
+    "pointer": {
+      "hotspot": [
+        9,
+        7
+      ],
+      "png": "moonstone-pointer-48.png",
+      "normalization_scale": 0.9102564102564102,
+      "source": "configured-generation"
+    },
+    "text": {
+      "hotspot": [
+        24,
+        24
+      ],
+      "png": "moonstone-text-48.png",
+      "normalization_scale": 0.9102564102564102,
+      "source": "configured-generation"
+    }
+  },
+  "sha256": {
+    "comparison-48.png": "0d01a603df62a20f9ab3edd632f90a5d6dbc3de9c95a52deb329df0518cef62a",
+    "comparison-4x.png": "1749c6d131524bfec52f28e64c03b57c11e05c3ab8cd27179c0518e446436374",
+    "design-spec.json": "e470930883ade8d7923fcf4352ae273678cdd7e6c9223ed4a5ade8d2e0165ecb",
+    "hotspots-4x.png": "c94f5b99dca11cee8bfa54f2276aad90049c308bc68131af3eef8a9bd261be8c",
+    "moonstone-pointer-48.png": "4fa45d61726b4c550b08c843e26d0882c7e845b2e8c3172fb9bdaca279de59bd",
+    "moonstone-text-48.png": "e791d15b76687175f8d043def828229d1afadf184d9ad957e8eda3c3749d9f44",
+    "pointer-functional-mask.png": "aef4f3ff5a6832e14fd4bf0707e5d45cd1abb9ba18b176d072e4f4152ac241dc",
+    "qc.json": "751660c190da9d4935d29582d45bd1f992acad00a05fa33503c0cd73c1b27d94",
+    "role-overrides.json": "1bcfffc6feac4025aab631a74fd96b5efe60b0aaa6ca502c4c296bfe6ae0ecdc",
+    "role-plans.json": "9b4ac8a7d354f6bea08dc7b39e5fec87abef639ef4eb136caf56c470b5d1f45a",
+    "silhouettes-48.png": "19089a5ecbbc31c6ac0682fd38d87fc8b0452baaa636acdd3b8ae470beaa66e1",
+    "text-functional-mask.png": "befb402e10035078a7c090ceb9a27add2a7b39623b6785364ca1d21b2f4a69ea"
+  }
+}

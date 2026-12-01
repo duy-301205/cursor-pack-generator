@@ -1,0 +1,12 @@
+crystal-busy-compatible.ani: LoadImageW and hotspot (24, 24) pass
+midnight-smoke-busy-compatible.ani: LoadImageW and hotspot (24, 24) pass
+midnight-smoke-link-compatible.ani: LoadImageW and hotspot (19, 6) pass
+midnight-smoke-working-compatible.ani: LoadImageW and hotspot (5, 6) pass
+crystal-busy-compatible.ani Cursor Studio validator and first playback frame pass
+midnight-smoke-busy-compatible.ani Cursor Studio validator and first playback frame pass
+midnight-smoke-link-compatible.ani Cursor Studio validator and first playback frame pass
+midnight-smoke-working-compatible.ani Cursor Studio validator and first playback frame pass
+E:\cursor-pack-generator\poc\delivery\crystal\crystal-busy-compatible.ani: 12 steps x 2 backgrounds; max RGB delta 1
+E:\cursor-pack-generator\poc\delivery\midnight-smoke\midnight-smoke-busy-compatible.ani: 12 steps x 2 backgrounds; max RGB delta 1
+E:\cursor-pack-generator\poc\delivery\midnight-smoke\midnight-smoke-link-compatible.ani: 12 steps x 2 backgrounds; max RGB delta 1
+E:\cursor-pack-generator\poc\delivery\midnight-smoke\midnight-smoke-working-compatible.ani: 12 steps x 2 backgrounds; max RGB delta 1

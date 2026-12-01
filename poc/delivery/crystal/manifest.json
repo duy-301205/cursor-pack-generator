@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "scope": "phase1_poc",
+  "slug": "crystal",
+  "roles": {
+    "pointer": {
+      "hotspot": [
+        9,
+        7
+      ],
+      "png": "crystal-pointer-48.png",
+      "normalization_scale": 0.9102564102564102,
+      "source": "configured-generation"
+    },
+    "precision": {
+      "hotspot": [
+        24,
+        24
+      ],
+      "png": "crystal-precision-48.png",
+      "normalization_scale": 1.0,
+      "source": "configured-generation"
+    },
+    "text": {
+      "hotspot": [
+        24,
+        24
+      ],
+      "png": "crystal-text-48.png",
+      "normalization_scale": 0.9102564102564102,
+      "source": "configured-generation"
+    },
+    "link": {
+      "hotspot": [
+        19,
+        7
+      ],
+      "png": "crystal-link-48.png",
+      "normalization_scale": 0.9102564102564102,
+      "source": "configured-generation"
+    },
+    "resize_horizontal": {
+      "hotspot": [
+        24,
+        24
+      ],
+      "png": "crystal-resize_horizontal-48.png",
+      "normalization_scale": 0.8658536585365854,
+      "source": "configured-generation"
+    },
+    "busy": {
+      "hotspot": [
+        24,
+        24
+      ],
+      "png": "crystal-busy-48.png",
+      "normalization_scale": 1.0,
+      "source": "configured-generation",
+      "ani": "crystal-busy-compatible.ani",
+      "preview": "busy-preview.png",
+      "frames": 12,
+      "jiffies": 6
+    },
+    "working": {
+      "hotspot": [
+        5,
+        6
+      ],
+      "png": "crystal-working-48.png",
+      "normalization_scale": 1.0,
+      "source": "configured-generation"
+    }
+  },
+  "sha256": {
+    "busy-frames.png": "1ab097c7366535dca05eea89ae909b18ebd1e746ac93b3c1bda244f103580eb0",
+    "busy-functional-mask.png": "e9d91c498d845ada0e6726545f6c5a64564895c886679133261d5cae779db552",
+    "busy-preview.png": "338787adadcfb04671af2927c7ccf596b214c28bd9ff38cb5e767788d62d782b",
+    "comparison-48.png": "3b9aeb95f5fc351dfab0152a7407aad6f61577fdb5cfbc211140fc8fc7dc1570",
+    "comparison-4x.png": "29b95e60674641d088e6498fbcf2557aa62be003e5d79ba836f8a289fce87865",
+    "crystal-busy-48.png": "338787adadcfb04671af2927c7ccf596b214c28bd9ff38cb5e767788d62d782b",
+    "crystal-busy-compatible.ani": "28c85298b850e09e25bc5a5e8f257f245d4440b5a083349fa627be0e7e4aae11",
+    "crystal-link-48.png": "cccf7e47b40bcf20fa62fee4345f4d29ae8d198f16b9f7acdbba59e5dc905e7a",
+    "crystal-pointer-48.png": "45bd59e75c0f662311ba5e0a3321c7cadd0c4118bd2db2d0542adc7cfbd13cae",
+    "crystal-precision-48.png": "d8fe86d3a8c69ede4fefae154ec54d8b1033cdfb141d08dfbe7882be71f290e2",
+    "crystal-resize_horizontal-48.png": "5c850fd4d6a159feae4601a80b550054bb652886fc51080052eb284e22275d99",
+    "crystal-text-48.png": "c3ff7f029e232f7625e55e1142bdb8635eb5d981c70c5e2e6c11a3e37a765bd4",
+    "crystal-working-48.png": "77f0d727190335ec2e9e97bd65b5f8f75a738cb102befe83994d5b9df9c179c4",
+    "design-spec.json": "df2c8b0b9f0b8aef4048ca57e811d18d9d5dd6dcc8c1a02b1ae9f317adfec41d",
+    "hotspots-4x.png": "1f61a6d3603a212a276469af1a0bc69dc54494f68ce0b065fbf002a2bf08e41c",
+    "link-functional-mask.png": "f4829e1110f7dbdb47707b0ba1b9a9b0a6691b3325ffe4938440a1be2de84210",
+    "pointer-functional-mask.png": "1cecbebf51ca02744c91902a8ea1eeaa31d9d9c4cc8a8a0a4f8ac01ab1cefecb",
+    "precision-functional-mask.png": "73ee9a64985c2994ec13ea0edec9756df4e5d606e608080609d6cc5649123e9e",
+    "qc.json": "f8771049824621e2f0841e0ec4cc9d402280885cde8269a4bf5a47c0208c9dca",
+    "resize_horizontal-functional-mask.png": "58d8c205734d1efaa465e8bfe875135af17216fff112f2ae021bd2fb25cae9f2",
+    "role-overrides.json": "945a15a58e1f79df58e2c5fd971c09b11dc5a8be32efadc75ef8e0a03e4ee64d",
+    "role-plans.json": "80343fc6d6a4d85bd46ee231b39c6376fe12e48d35ee524af4d141be4ad958ba",
+    "silhouettes-48.png": "e26dfecdba0c582e0f44b1677c909fd295c18a6d099dcca4753687e17b74aab5",
+    "text-functional-mask.png": "36ad1232691ec1195bb523ba8cb4e6f5a8e8ba1aea1824bedcd406852547803e",
+    "working-functional-mask.png": "35cdb7a8ebe1b7299d78ba6a3a9f3dc9ffa93ad7ca9b7acec27ab8d71b175bc2"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "working": {
+    "animation": {
+      "preset": "orbit",
+      "speed": 1.5,
+      "phase": 0.25,
+      "amplitude": 2.7,
+      "frames": 10
+    }
+  }
+}

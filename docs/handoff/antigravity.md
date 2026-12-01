@@ -1,6 +1,6 @@
 # Handoff Antigravity
 
-Nguồn gồm bản phê duyệt 2026-12-01 và FRONTEND_TO_CODEX_SPIKE_HANDOFF.md, đã đọc ngày 2026-12-01. Cần bổ sung báo cáo Product Design & UX Research đầy đủ vào docs/assessments khi nhận được. Antigravity sở hữu design system, frontend và shell UX. Codex giữ engine, codec, QC, export và điều phối API.
+Nguồn gồm bản phê duyệt 2026-12-01 và FRONTEND_TO_CODEX_SPIKE_HANDOFF.md, đã đọc ngày 2026-12-01. Đã đọc báo cáo đầy đủ tại docs/design/PHASE0_UI_UX_ASSESSMENT.md. Frontend production chờ backend được nghiệm thu và handoff theo Backend First Development. Antigravity sở hữu design system, frontend và shell UX. Codex giữ engine, codec, QC, export và điều phối API.
 
 API production chờ thống nhất các điểm sau.
 

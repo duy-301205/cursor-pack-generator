@@ -1,0 +1,243 @@
+{
+  "role": "busy",
+  "nodes": [
+    {
+      "layer": {
+        "id": "motion",
+        "functional": false,
+        "shapes": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                41.5,
+                24.0
+              ],
+              [
+                36.5,
+                27.0
+              ],
+              [
+                31.5,
+                24.0
+              ],
+              [
+                36.5,
+                21.0
+              ]
+            ],
+            "color": "shade",
+            "width": 1
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                33.5,
+                24.0
+              ],
+              [
+                40.5,
+                24.0
+              ]
+            ],
+            "color": "glint",
+            "width": 1.15
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                24.0,
+                41.5
+              ],
+              [
+                21.0,
+                36.5
+              ],
+              [
+                24.0,
+                31.5
+              ],
+              [
+                27.0,
+                36.5
+              ]
+            ],
+            "color": "shade",
+            "width": 1
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                24.0,
+                33.5
+              ],
+              [
+                24.0,
+                40.5
+              ]
+            ],
+            "color": "glint",
+            "width": 1.15
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                6.5,
+                24.0
+              ],
+              [
+                11.5,
+                21.0
+              ],
+              [
+                16.5,
+                24.0
+              ],
+              [
+                11.5,
+                27.0
+              ]
+            ],
+            "color": "shade",
+            "width": 1
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                14.5,
+                24.0
+              ],
+              [
+                7.5,
+                24.0
+              ]
+            ],
+            "color": "glint",
+            "width": 1.15
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                23.999999999999996,
+                6.5
+              ],
+              [
+                26.999999999999996,
+                11.5
+              ],
+              [
+                23.999999999999996,
+                16.5
+              ],
+              [
+                20.999999999999996,
+                11.5
+              ]
+            ],
+            "color": "shade",
+            "width": 1
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                23.999999999999996,
+                14.5
+              ],
+              [
+                23.999999999999996,
+                7.5
+              ]
+            ],
+            "color": "glint",
+            "width": 1.15
+          }
+        ],
+        "raster": null,
+        "center": [
+          24,
+          24
+        ],
+        "scale": 1,
+        "rotation": 0,
+        "offset": [
+          0,
+          0
+        ],
+        "opacity": 1,
+        "protect_functional": true
+      },
+      "parent": null,
+      "visible": true,
+      "style": {},
+      "attachments": {},
+      "mask": null
+    },
+    {
+      "layer": {
+        "id": "functional",
+        "functional": true,
+        "shapes": [
+          {
+            "kind": "dot",
+            "points": [
+              [
+                24,
+                24
+              ]
+            ],
+            "color": "body",
+            "width": 4
+          },
+          {
+            "kind": "dot",
+            "points": [
+              [
+                23,
+                23
+              ]
+            ],
+            "color": "glint",
+            "width": 1.6
+          }
+        ],
+        "raster": null,
+        "center": [
+          24,
+          24
+        ],
+        "scale": 1,
+        "rotation": 0,
+        "offset": [
+          0,
+          0
+        ],
+        "opacity": 1,
+        "protect_functional": true
+      },
+      "parent": null,
+      "visible": true,
+      "style": {},
+      "attachments": {
+        "select": [
+          24,
+          24
+        ]
+      },
+      "mask": null
+    }
+  ],
+  "anchor": [
+    24,
+    24
+  ],
+  "semantics": "center",
+  "scale": 1,
+  "schema_version": 2
+}

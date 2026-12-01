@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "scope": "phase1_poc",
+  "slug": "midnight-smoke",
+  "roles": {
+    "working": {
+      "hotspot": [
+        5,
+        6
+      ],
+      "png": "midnight-smoke-working-48.png",
+      "normalization_scale": 1.0,
+      "source": "configured-generation",
+      "ani": "midnight-smoke-working-compatible.ani",
+      "preview": "working-preview.png",
+      "frames": 12,
+      "jiffies": 6
+    }
+  },
+  "sha256": {
+    "comparison-48.png": "2b7184e0fbfd05f939c1b69f7beaa023b246aa4d865946c320ae1804e4e2fbcb",
+    "comparison-4x.png": "a123cc1151e3d5463fb6960526b51215bb976130b7c4ebe177b58e3079bf6192",
+    "design-spec.json": "0405be9e259d6fa173067839f5e9cb1ae8ee1e98f637d338e95e3d82a25f5992",
+    "hotspots-4x.png": "2f4f754332e2925424312b5e8155f5140791b56c4570c32527edef2b3ee93a44",
+    "midnight-smoke-working-48.png": "8c7b1e6cd4b93a4912aef5e503fb841bdc316d08637f20f9a3ef0a9e89c4c913",
+    "midnight-smoke-working-compatible.ani": "74a678ab316907d4e6a45f6c65165cb3107cece4bc690967efe07a8a82a850d1",
+    "qc.json": "f2fdcb14a2a671b87a4ba1e865fe82df2234323212ef21bb0b5af27fa63f0f54",
+    "role-overrides.json": "71456acdc4dda6dce30b49a3b2f3a7b5d19cdd3ef06722e2e9917de01e6d80ba",
+    "role-plans.json": "b744f3fef62c32b0eec176f2ad8bb7c95dc97646b801289a2f5f069f5490462d",
+    "silhouettes-48.png": "002f7f0f7588563973c8942536be40aa83957556ff298b75e102e09161d31d73",
+    "working-frames.png": "59e751e6df9c704bd7cd48cb3a489bb3d617061d36ee9d8dab02987955849c8d",
+    "working-functional-mask.png": "4fee44e29bbfdc454af25c343976377d9f9c52e6137a6448f0335ecdfe8f7215",
+    "working-preview.png": "8c7b1e6cd4b93a4912aef5e503fb841bdc316d08637f20f9a3ef0a9e89c4c913"
+  }
+}

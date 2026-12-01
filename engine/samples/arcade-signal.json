@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "slug": "arcade-signal",
+  "name": "arcade-signal",
+  "preferences": {
+    "style": "natural",
+    "detail": "medium",
+    "animation": "subtle"
+  },
+  "family": "pixel",
+  "description": "Amber arcade indicators, square facets and stepped silhouettes.",
+  "assets": {
+    "chip": {
+      "file": "assets/chip.svg",
+      "kind": "decorative",
+      "source": "authored phase2 fixture"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 2,
+  "slug": "maple-leaf",
+  "name": "maple-leaf",
+  "preferences": {
+    "style": "natural",
+    "detail": "medium",
+    "animation": "subtle"
+  },
+  "family": "leaf",
+  "description": "Copper leaf, crossed veins and a visible sprout effect.",
+  "style": {
+    "fill": "#ec925b",
+    "gradient": [
+      "#fdb875",
+      "#ae4d34"
+    ],
+    "shadow": 0.15,
+    "outline": 1.1
+  },
+  "roles": {
+    "pointer": {
+      "variant": "slender",
+      "anchor": [
+        8,
+        6
+      ],
+      "style": {
+        "outline": 1.3
+      },
+      "layers": {
+        "functional": {
+          "style": {
+            "highlight": 0.65
+          }
+        }
+      }
+    }
+  }
+}

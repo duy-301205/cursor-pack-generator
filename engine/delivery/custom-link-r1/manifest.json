@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "scope": "phase2",
+  "revision": "r1",
+  "slug": "custom-link",
+  "roles": {
+    "link": {
+      "png": "custom-link-link-48.png",
+      "mask": "link-functional-mask.png",
+      "hotspot": [
+        20,
+        9
+      ],
+      "strategy": "custom",
+      "family": "flowing"
+    }
+  },
+  "requested": [
+    "link"
+  ],
+  "skipped_locked": [],
+  "visual_approval": "pending",
+  "sha256": {
+    "comparison-48.png": "5ec322920ea66c3fc6998ac24c2f1ae3ab459d65d8139a5bdab71af941a0de15",
+    "comparison-4x.png": "817d921a9aa58c8ac657165e3229c58b9706afc3f24cccd7ce4f48b40e47bb7b",
+    "custom-link-link-48.png": "babfcc9fb9184541e8c9addcf7dae9ac7f099fd7de53edcd3dac0df5c8ef6622",
+    "design-spec.json": "b1e37754eb9ea095e6ed9995ca2f4f158458038a0c3105fe57cfe9c785c111fd",
+    "hotspots-4x.png": "e54f287726aa065d5f3f44fd1ac0ced751db153e58e30c66d5db292ddfce72a9",
+    "inputs/assets/soot-hand.png": "8d20130638edc908260f4d7bc12bb8d2ccf10ef2aad9f9e869e38ff6750b0962",
+    "inputs/concept.json": "e303a3db79f47050429860f28131c5c50c8acd6fdf16e3cf4afe94210ee9d716",
+    "link-functional-mask.png": "49efe5d9f0a3a480b0f5a95c121a70e0a07bd1c7c2046479cf437048d157a6ae",
+    "link-scene.json": "f0ad9ae382da2e060e0d318a8024fdccbc18e330f97353a6ded5bbd5ddbf387f",
+    "qc.json": "30e0fe53397f70920771239f6461d41ecf8b4c4bd3c2ca8b2caac9f3b469db78",
+    "role-plans.json": "f54b8ca8328b31cc4a85ce265daa4f1d4b0cfea364b730dc73f91988a3c8de0c",
+    "silhouette-48.png": "de191482437c76f843c6624d87948d6bb8525f0156ceb3b3c5d8872339b990bb"
+  }
+}

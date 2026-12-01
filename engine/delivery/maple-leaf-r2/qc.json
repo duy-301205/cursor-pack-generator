@@ -1,0 +1,39 @@
+{
+  "technical": "passed",
+  "visual_approval": "pending",
+  "roles": {
+    "pointer": {
+      "main_bounds": [
+        7,
+        5,
+        32,
+        41
+      ],
+      "alpha_bounds": [
+        4,
+        2,
+        35,
+        44
+      ],
+      "functional_mass": 526.19,
+      "visual_mass": 526.19,
+      "decorative_mass": 0,
+      "stroke_proxy": 14.62,
+      "hotspot": [
+        9,
+        7
+      ],
+      "minimum_padding": 2,
+      "files": {
+        "png": "maple-leaf-pointer-48.png",
+        "mask": "pointer-functional-mask.png",
+        "hotspot": [
+          9,
+          7
+        ],
+        "strategy": "procedural",
+        "family": "leaf"
+      }
+    }
+  }
+}

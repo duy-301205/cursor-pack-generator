@@ -1,0 +1,27 @@
+[
+  {
+    "role": "working",
+    "family": "flowing",
+    "functional_geometry": "working",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "flowing working",
+    "variant": "default",
+    "anchor": [
+      5,
+      6
+    ],
+    "layers": {},
+    "motif": null,
+    "animation": {
+      "preset": "flow",
+      "effect": "anchored-plumes",
+      "amplitude": 2.4,
+      "phase": 0.12
+    },
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  }
+]

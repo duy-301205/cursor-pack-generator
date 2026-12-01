@@ -1,0 +1,62 @@
+{
+  "alternate": {
+    "id": 32516,
+    "native_size": [
+      32,
+      32
+    ],
+    "hotspot": [
+      4,
+      0
+    ],
+    "source": "aero_up.cur"
+  },
+  "location": {
+    "id": 32671,
+    "native_size": [
+      32,
+      32
+    ],
+    "hotspot": [
+      6,
+      0
+    ],
+    "source": "aero_pin.cur"
+  },
+  "person": {
+    "id": 32672,
+    "native_size": [
+      32,
+      32
+    ],
+    "hotspot": [
+      6,
+      0
+    ],
+    "source": "aero_person.cur"
+  },
+  "move": {
+    "id": 32646,
+    "native_size": [
+      32,
+      32
+    ],
+    "hotspot": [
+      11,
+      11
+    ],
+    "source": "aero_move.cur"
+  },
+  "precision": {
+    "id": 32515,
+    "native_size": [
+      32,
+      32
+    ],
+    "hotspot": [
+      15,
+      16
+    ],
+    "source": "cross_r.cur"
+  }
+}

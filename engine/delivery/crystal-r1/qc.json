@@ -1,0 +1,567 @@
+{
+  "technical": "passed",
+  "visual_approval": "pending",
+  "roles": {
+    "pointer": {
+      "main_bounds": [
+        6,
+        4,
+        34,
+        42
+      ],
+      "alpha_bounds": [
+        4,
+        2,
+        36,
+        44
+      ],
+      "functional_mass": 558.85,
+      "visual_mass": 558.85,
+      "decorative_mass": 0,
+      "stroke_proxy": 14.71,
+      "hotspot": [
+        8,
+        6
+      ],
+      "minimum_padding": 2,
+      "files": {
+        "png": "crystal-pointer-48.png",
+        "mask": "pointer-functional-mask.png",
+        "hotspot": [
+          8,
+          6
+        ],
+        "strategy": "procedural",
+        "family": "crystal"
+      }
+    },
+    "help": {
+      "main_bounds": [
+        6,
+        4,
+        30,
+        37
+      ],
+      "alpha_bounds": [
+        3,
+        1,
+        46,
+        40
+      ],
+      "functional_mass": 457.55,
+      "visual_mass": 576.83,
+      "decorative_mass": 119.28,
+      "stroke_proxy": 13.87,
+      "hotspot": [
+        7,
+        5
+      ],
+      "minimum_padding": 1,
+      "files": {
+        "png": "crystal-help-48.png",
+        "mask": "help-functional-mask.png",
+        "hotspot": [
+          7,
+          5
+        ],
+        "strategy": "procedural",
+        "family": "crystal"
+      }
+    },
+    "working": {
+      "main_bounds": [
+        4,
+        5,
+        31,
+        41
+      ],
+      "alpha_bounds": [
+        1,
+        2,
+        45,
+        43
+      ],
+      "functional_mass": 524.9,
+      "visual_mass": 586.5,
+      "decorative_mass": 61.6,
+      "stroke_proxy": 14.58,
+      "hotspot": [
+        5,
+        6
+      ],
+      "minimum_padding": 1,
+      "files": {
+        "png": "crystal-working-48.png",
+        "mask": "working-functional-mask.png",
+        "hotspot": [
+          5,
+          6
+        ],
+        "strategy": "procedural",
+        "family": "crystal"
+      }
+    },
+    "busy": {
+      "main_bounds": [
+        18,
+        18,
+        30,
+        30
+      ],
+      "alpha_bounds": [
+        3,
+        5,
+        44,
+        47
+      ],
+      "functional_mass": 97.51,
+      "visual_mass": 239.14,
+      "decorative_mass": 141.64,
+      "stroke_proxy": 8.13,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 1,
+      "files": {
+        "png": "crystal-busy-48.png",
+        "mask": "busy-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "crystal"
+      }
+    },
+    "precision": {
+      "main_bounds": [
+        5,
+        5,
+        43,
+        43
+      ],
+      "alpha_bounds": [
+        3,
+        3,
+        45,
+        45
+      ],
+      "functional_mass": 296.85,
+      "visual_mass": 296.85,
+      "decorative_mass": 0,
+      "stroke_proxy": 7.81,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 3,
+      "files": {
+        "png": "crystal-precision-48.png",
+        "mask": "precision-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "crystal"
+      }
+    },
+    "text": {
+      "main_bounds": [
+        11,
+        5,
+        37,
+        43
+      ],
+      "alpha_bounds": [
+        9,
+        3,
+        39,
+        45
+      ],
+      "functional_mass": 511.58,
+      "visual_mass": 511.58,
+      "decorative_mass": 0,
+      "stroke_proxy": 13.46,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 3,
+      "files": {
+        "png": "crystal-text-48.png",
+        "mask": "text-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "crystal"
+      }
+    },
+    "handwriting": {
+      "main_bounds": [
+        7,
+        5,
+        43,
+        43
+      ],
+      "alpha_bounds": [
+        5,
+        3,
+        45,
+        45
+      ],
+      "functional_mass": 575.08,
+      "visual_mass": 575.08,
+      "decorative_mass": 0,
+      "stroke_proxy": 15.13,
+      "hotspot": [
+        9,
+        41
+      ],
+      "minimum_padding": 3,
+      "files": {
+        "png": "crystal-handwriting-48.png",
+        "mask": "handwriting-functional-mask.png",
+        "hotspot": [
+          9,
+          41
+        ],
+        "strategy": "procedural",
+        "family": "crystal"
+      }
+    },
+    "unavailable": {
+      "main_bounds": [
+        6,
+        6,
+        42,
+        42
+      ],
+      "alpha_bounds": [
+        3,
+        3,
+        45,
+        45
+      ],
+      "functional_mass": 815.5,
+      "visual_mass": 815.5,
+      "decorative_mass": 0,
+      "stroke_proxy": 22.65,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 3,
+      "files": {
+        "png": "crystal-unavailable-48.png",
+        "mask": "unavailable-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "crystal"
+      }
+    },
+    "resize_vertical": {
+      "main_bounds": [
+        14,
+        5,
+        34,
+        43
+      ],
+      "alpha_bounds": [
+        11,
+        3,
+        37,
+        45
+      ],
+      "functional_mass": 437.39,
+      "visual_mass": 437.39,
+      "decorative_mass": 0,
+      "stroke_proxy": 11.51,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 3,
+      "files": {
+        "png": "crystal-resize_vertical-48.png",
+        "mask": "resize_vertical-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "crystal"
+      }
+    },
+    "resize_horizontal": {
+      "main_bounds": [
+        5,
+        14,
+        43,
+        34
+      ],
+      "alpha_bounds": [
+        3,
+        11,
+        45,
+        37
+      ],
+      "functional_mass": 436.71,
+      "visual_mass": 436.71,
+      "decorative_mass": 0,
+      "stroke_proxy": 11.49,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 3,
+      "files": {
+        "png": "crystal-resize_horizontal-48.png",
+        "mask": "resize_horizontal-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "crystal"
+      }
+    },
+    "resize_diagonal_nwse": {
+      "main_bounds": [
+        9,
+        9,
+        39,
+        39
+      ],
+      "alpha_bounds": [
+        6,
+        6,
+        42,
+        42
+      ],
+      "functional_mass": 537.46,
+      "visual_mass": 537.46,
+      "decorative_mass": 0,
+      "stroke_proxy": 17.92,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 6,
+      "files": {
+        "png": "crystal-resize_diagonal_nwse-48.png",
+        "mask": "resize_diagonal_nwse-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "crystal"
+      }
+    },
+    "resize_diagonal_nesw": {
+      "main_bounds": [
+        9,
+        9,
+        39,
+        39
+      ],
+      "alpha_bounds": [
+        6,
+        6,
+        42,
+        42
+      ],
+      "functional_mass": 537.46,
+      "visual_mass": 537.46,
+      "decorative_mass": 0,
+      "stroke_proxy": 17.92,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 6,
+      "files": {
+        "png": "crystal-resize_diagonal_nesw-48.png",
+        "mask": "resize_diagonal_nesw-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "crystal"
+      }
+    },
+    "move": {
+      "main_bounds": [
+        5,
+        5,
+        43,
+        43
+      ],
+      "alpha_bounds": [
+        3,
+        3,
+        45,
+        45
+      ],
+      "functional_mass": 632.71,
+      "visual_mass": 632.71,
+      "decorative_mass": 0,
+      "stroke_proxy": 16.65,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 3,
+      "files": {
+        "png": "crystal-move-48.png",
+        "mask": "move-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "crystal"
+      }
+    },
+    "alternate": {
+      "main_bounds": [
+        10,
+        4,
+        38,
+        42
+      ],
+      "alpha_bounds": [
+        7,
+        2,
+        41,
+        44
+      ],
+      "functional_mass": 545.33,
+      "visual_mass": 545.33,
+      "decorative_mass": 0,
+      "stroke_proxy": 14.35,
+      "hotspot": [
+        24,
+        6
+      ],
+      "minimum_padding": 2,
+      "files": {
+        "png": "crystal-alternate-48.png",
+        "mask": "alternate-functional-mask.png",
+        "hotspot": [
+          24,
+          6
+        ],
+        "strategy": "procedural",
+        "family": "crystal"
+      }
+    },
+    "link": {
+      "main_bounds": [
+        7,
+        4,
+        41,
+        42
+      ],
+      "alpha_bounds": [
+        5,
+        2,
+        43,
+        44
+      ],
+      "functional_mass": 696.95,
+      "visual_mass": 696.95,
+      "decorative_mass": 0,
+      "stroke_proxy": 18.34,
+      "hotspot": [
+        19,
+        6
+      ],
+      "minimum_padding": 2,
+      "files": {
+        "png": "crystal-link-48.png",
+        "mask": "link-functional-mask.png",
+        "hotspot": [
+          19,
+          6
+        ],
+        "strategy": "procedural",
+        "family": "crystal"
+      }
+    },
+    "location": {
+      "main_bounds": [
+        6,
+        5,
+        30,
+        36
+      ],
+      "alpha_bounds": [
+        3,
+        2,
+        46,
+        44
+      ],
+      "functional_mass": 442.48,
+      "visual_mass": 594.2,
+      "decorative_mass": 151.72,
+      "stroke_proxy": 14.27,
+      "hotspot": [
+        14,
+        6
+      ],
+      "minimum_padding": 2,
+      "files": {
+        "png": "crystal-location-48.png",
+        "mask": "location-functional-mask.png",
+        "hotspot": [
+          14,
+          6
+        ],
+        "strategy": "procedural",
+        "family": "crystal"
+      }
+    },
+    "person": {
+      "main_bounds": [
+        6,
+        5,
+        30,
+        36
+      ],
+      "alpha_bounds": [
+        3,
+        2,
+        47,
+        41
+      ],
+      "functional_mass": 442.48,
+      "visual_mass": 593.5,
+      "decorative_mass": 151.02,
+      "stroke_proxy": 14.27,
+      "hotspot": [
+        14,
+        6
+      ],
+      "minimum_padding": 1,
+      "files": {
+        "png": "crystal-person-48.png",
+        "mask": "person-functional-mask.png",
+        "hotspot": [
+          14,
+          6
+        ],
+        "strategy": "procedural",
+        "family": "crystal"
+      }
+    }
+  }
+}

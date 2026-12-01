@@ -64,3 +64,7 @@ Có output skill thực, design tokens và page specs; screenshot/wireframe đư
 Hướng duyệt gồm Creative Desktop Studio, Minimalism & Swiss Style, Dark Charcoal Studio, Inter + JetBrains Mono, Phosphor Icons và một Assisted Studio. Quick Generate nằm trong workspace, edit nâng cao nằm trong hai studio tương ứng. Preview CSS chỉ phục vụ tương tác. Xem handoff kỹ thuật để phối hợp.
 
 Handoff frontend đề xuất kiểm tra contrast cho accent #2563EB với chữ trắng và border #71717A trên #1B1B1F. Xem design-system/cursor-pack-generator và docs/handoff/FRONTEND_TO_CODEX_SPIKE_HANDOFF.md để dùng token do Antigravity quản lý.
+
+## Backend First Development
+
+Backend First Development hoãn frontend production tới sau nghiệm thu backend và handoff. Giữ Design System và hướng UX của Antigravity. Backend vẫn phải phục vụ workflow Role Studio, Animation Studio, QC Studio và Export Center, theo docs/design/PHASE0_UI_UX_ASSESSMENT.md.

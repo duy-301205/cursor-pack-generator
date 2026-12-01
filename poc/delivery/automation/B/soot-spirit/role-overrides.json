@@ -1,0 +1,14 @@
+{
+  "link": {
+    "motif": {
+      "file": "assets/star.png",
+      "position": [
+        28,
+        29
+      ],
+      "scale": 1.2,
+      "rotation": 31,
+      "inlay": true
+    }
+  }
+}

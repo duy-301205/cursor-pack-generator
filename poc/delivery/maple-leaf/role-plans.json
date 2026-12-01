@@ -1,0 +1,142 @@
+[
+  {
+    "role": "pointer",
+    "family": "leaf",
+    "functional_geometry": "pointer",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "leaf pointer",
+    "variant": "default",
+    "anchor": [
+      7,
+      5
+    ],
+    "layers": {},
+    "motif": null,
+    "animation": null,
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  },
+  {
+    "role": "precision",
+    "family": "leaf",
+    "functional_geometry": "precision",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "leaf precision",
+    "variant": "default",
+    "anchor": [
+      24,
+      24
+    ],
+    "layers": {},
+    "motif": null,
+    "animation": null,
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  },
+  {
+    "role": "text",
+    "family": "leaf",
+    "functional_geometry": "text",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "leaf text",
+    "variant": "default",
+    "anchor": [
+      24,
+      24
+    ],
+    "layers": {},
+    "motif": null,
+    "animation": null,
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  },
+  {
+    "role": "link",
+    "family": "leaf",
+    "functional_geometry": "link",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "leaf link",
+    "variant": "default",
+    "anchor": [
+      19,
+      5
+    ],
+    "layers": {},
+    "motif": null,
+    "animation": null,
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  },
+  {
+    "role": "resize_horizontal",
+    "family": "leaf",
+    "functional_geometry": "resize_horizontal",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "leaf resize_horizontal",
+    "variant": "default",
+    "anchor": [
+      24,
+      24
+    ],
+    "layers": {},
+    "motif": null,
+    "animation": null,
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  },
+  {
+    "role": "busy",
+    "family": "leaf",
+    "functional_geometry": "busy",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "leaf busy",
+    "variant": "default",
+    "anchor": [
+      24,
+      24
+    ],
+    "layers": {},
+    "motif": null,
+    "animation": null,
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  },
+  {
+    "role": "working",
+    "family": "leaf",
+    "functional_geometry": "working",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "leaf working",
+    "variant": "default",
+    "anchor": [
+      5,
+      6
+    ],
+    "layers": {},
+    "motif": null,
+    "animation": null,
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  }
+]

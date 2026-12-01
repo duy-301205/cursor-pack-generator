@@ -1,9 +1,9 @@
 # PROGRESS — Nhật ký và handoff
 
 **Ngày khởi tạo:** 2026-12-01  
-**Trạng thái:** TECHNICAL SPIKE  
-**Phase:** P0 đã duyệt, Technical Spike được phép  
-**Task đang chạy:** CG-001, CG-002, CG-003 và thử render
+**Trạng thái:** PHASE 2 REVIEW  
+**Phase:** P2 được phê duyệt, đã bàn giao chờ nghiệm thu  
+**Task đang chạy:** nghiệm thu Phase 2
 
 ## 1. Những gì đã hoàn thành
 
@@ -24,7 +24,7 @@ Phần trên ghi lại mốc khởi tạo. Bằng chứng spike hiện tại n�
 | Hybrid role-first + motif + AI tùy chọn | Đề xuất |
 | React/TS + Python/FastAPI + SQLite | Đề xuất, chờ spike |
 | Desktop shell | Chưa chọn |
-| ANI profile | Chưa xác minh |
+| ANI profile | DWORD 48 px đã duyệt cho POC |
 | Hướng font, màu và icon | Đã duyệt, Design System thuộc Antigravity |
 
 ## 3. Blocker / rủi ro
@@ -41,7 +41,7 @@ Internal Decoder và Cursor Studio validator harness pass trên ba ANI. Windows 
 
 ## 5. Bước tiếp theo
 
-Hoàn tất bước còn thiếu trong spike khi có toolchain và Assessment. Chuyển POC đầy đủ sau khi người dùng đánh giá artifact và ADR.
+Chạy POC đã duyệt với Pillow và profile DWORD. Các gate Windows tự phát, DPI, full import và packaging theo dõi riêng.
 
 ## 6. Mẫu nhật ký cho các phiên sau
 
@@ -63,7 +63,7 @@ Không xóa lịch sử để che lỗi. Cập nhật trạng thái hiện tại
 
 ## Cập nhật theo phê duyệt Phase 0
 
-Phê duyệt ngày 2026-12-01 cho phép Technical Spike và đọc E:/cursor-studio. Assessment đầy đủ chưa tìm thấy trong workspace hoặc file đính kèm của lượt này. Định hướng UX đã ghi theo bản phê duyệt. Xem docs/handoff và docs/spikes.
+Phê duyệt ngày 2026-12-01 cho phép Technical Spike và đọc E:/cursor-studio. Assessment đầy đủ đã được tìm thấy tại docs/design/PHASE0_UI_UX_ASSESSMENT.md. Định hướng UX đã ghi theo bản phê duyệt. Xem docs/handoff và docs/spikes.
 
 ## Nhật ký Technical Spike
 
@@ -72,5 +72,35 @@ Phê duyệt ngày 2026-12-01 cho phép Technical Spike và đọc E:/cursor-stu
 - CG-003 đã tạo hai fixture và ANI Smoke, thử decoder, Windows API và validator tách storage. Các lệnh, artifact và giới hạn ở docs/spikes/results.md.
 - CG-SPIKE-RENDER đã tạo năm mẫu và sheet 1×/4×, kèm sheet 12 frame. Chờ duyệt nghệ thuật và phép so resvg.
 - CG-SPIKE-PACKAGING đã chạy Python sidecar tạo JSON. Chưa xây launcher vì toolchain thiếu và pip không tìm thấy PyInstaller từ nguồn khả dụng.
-- CG-004 chờ Assessment đầy đủ. Handoff kỹ thuật ở docs/handoff/antigravity.md.
+- CG-004 đã có Assessment đầy đủ và handoff trong workspace. Handoff kỹ thuật ở docs/handoff/antigravity.md.
 - CG-005 có ADR ứng viên tại docs/adr/001-spike-candidates.md. Chưa chốt stack production.
+
+## Backend First Development
+
+Backend First Development đã được duyệt. Đã đọc bản UX đầy đủ tại docs/design/PHASE0_UI_UX_ASSESSMENT.md. Frontend production chờ nghiệm thu backend. Tauri packaging theo gate riêng. POC và production tiếp tục chờ nghiệm thu theo phase. Revision 2 của Maple và Smoke giữ artifact v1, có ảnh so sánh và thử Win32 DrawIconEx. Chi tiết tại docs/spikes/backend-first-followup.md.
+
+2026-12-01 — CG-003/CG-SPIKE-RENDER: Revision 2 Maple và Smoke, DrawIconEx và WPF SVG subset đã chạy thành công. Xem artifact, lệnh tái lập và gate còn mở tại docs/spikes/backend-first-followup.md.
+
+## 2026-12-01 — Phase 1 POC
+
+- CG-101 đến CG-104 đã triển khai engine, CLI, mẫu cấu hình, 21 PNG, bốn mẫu bổ sung, bốn ANI, mask, sheets, QC và ZIP. Test A–E và checksum reproducibility đạt.
+- Qua Windows Load/DrawIconEx và Cursor Studio validator harness cho bốn ANI chính. Auto playback, DPI, Full Import và đóng gói chưa xác minh.
+- CG-105 có sheet tham chiếu spike và số đo workflow; chờ người dùng duyệt chất lượng và đánh giá công thao tác. Không mở Phase 2.
+- Bằng chứng và lệnh tái lập tại docs/poc/phase1.md, artifact tại poc/delivery.
+
+## 2026-12-01 — Phase 1.1
+
+- Working Smoke v2 tạo riêng. 12 frame, cùng mask và hotspot (5,6). Diện tích alpha hiệu ứng trung bình 25,06 → 77,06 pixel tương đương. GIF trước/sau và seam QC có trong bộ bàn giao.
+- Rà 25 asset, có thẻ ẩn nhãn và notes. Nghiệm thu nghệ thuật giữ pending.
+- Prototype Planner đọc brief Emerald Vine, phân tích motif và sinh bốn role, một ANI. Override đã thử riêng.
+- Replay sạch A–E, 94 payload đối chiếu và 218 file Phase 1 giữ nguyên checksum.
+- Hai ANI mới qua Windows load, DrawIconEx và Cursor Studio validator harness. Giữ mở automatic playback, DPI, Full Import và Desktop Packaging. Mẫu Aero xác nhận Location/Person giữ điểm chọn đầu ngón.
+- Tài liệu, lệnh, file thay đổi, test và kế hoạch Phase 2 ở docs/poc/phase11.md. ZIP tại poc/phase11-final/phase11-review.zip. Chờ nghiệm thu trước Phase 2.
+
+## 2026-12-01 — Phase 2
+
+- Phase 1.1 được phê duyệt có điều kiện. Role/Family Registry, Planner, Scene v2 và workflow 17 role tách khỏi POC cũ.
+- 68 PNG chính ở bốn pack; kèm variant Maple Pointer, custom raster Link và SVG Link motif Arcade. Maple Busy/Working có prototype ở 12×6. Smoke Working ANI giữ từng byte Phase 1.1.
+- Test schema/scene rerender, mask/style, trục/hotspot, scope/lock, deterministic hashes, invalid SVG và regression Phase 1/1.1 đã chạy. Xem engine/delivery/verification.json.
+- Windows Load, DrawIconEx và Cursor Studio validator chạy trên ba ANI. Automatic Playback, DPI, Full Import và packaging chưa xác minh.
+- Hướng dẫn/capability và test ở docs/engine/phase2.md. ZIP tại engine/delivery/phase2-review.zip. Chờ nghiệm thu trước Phase 3.

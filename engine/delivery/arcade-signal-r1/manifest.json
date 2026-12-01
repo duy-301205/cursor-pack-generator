@@ -1,0 +1,261 @@
+{
+  "schema_version": 2,
+  "scope": "phase2",
+  "revision": "r1",
+  "slug": "arcade-signal",
+  "roles": {
+    "pointer": {
+      "png": "arcade-signal-pointer-48.png",
+      "mask": "pointer-functional-mask.png",
+      "hotspot": [
+        7,
+        5
+      ],
+      "strategy": "procedural",
+      "family": "pixel"
+    },
+    "help": {
+      "png": "arcade-signal-help-48.png",
+      "mask": "help-functional-mask.png",
+      "hotspot": [
+        7,
+        5
+      ],
+      "strategy": "procedural",
+      "family": "pixel"
+    },
+    "working": {
+      "png": "arcade-signal-working-48.png",
+      "mask": "working-functional-mask.png",
+      "hotspot": [
+        7,
+        5
+      ],
+      "strategy": "procedural",
+      "family": "pixel"
+    },
+    "busy": {
+      "png": "arcade-signal-busy-48.png",
+      "mask": "busy-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "pixel"
+    },
+    "precision": {
+      "png": "arcade-signal-precision-48.png",
+      "mask": "precision-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "pixel"
+    },
+    "text": {
+      "png": "arcade-signal-text-48.png",
+      "mask": "text-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "pixel"
+    },
+    "handwriting": {
+      "png": "arcade-signal-handwriting-48.png",
+      "mask": "handwriting-functional-mask.png",
+      "hotspot": [
+        8,
+        40
+      ],
+      "strategy": "procedural",
+      "family": "pixel"
+    },
+    "unavailable": {
+      "png": "arcade-signal-unavailable-48.png",
+      "mask": "unavailable-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "pixel"
+    },
+    "resize_vertical": {
+      "png": "arcade-signal-resize_vertical-48.png",
+      "mask": "resize_vertical-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "pixel"
+    },
+    "resize_horizontal": {
+      "png": "arcade-signal-resize_horizontal-48.png",
+      "mask": "resize_horizontal-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "pixel"
+    },
+    "resize_diagonal_nwse": {
+      "png": "arcade-signal-resize_diagonal_nwse-48.png",
+      "mask": "resize_diagonal_nwse-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "pixel"
+    },
+    "resize_diagonal_nesw": {
+      "png": "arcade-signal-resize_diagonal_nesw-48.png",
+      "mask": "resize_diagonal_nesw-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "pixel"
+    },
+    "move": {
+      "png": "arcade-signal-move-48.png",
+      "mask": "move-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "pixel"
+    },
+    "alternate": {
+      "png": "arcade-signal-alternate-48.png",
+      "mask": "alternate-functional-mask.png",
+      "hotspot": [
+        24,
+        6
+      ],
+      "strategy": "procedural",
+      "family": "pixel"
+    },
+    "link": {
+      "png": "arcade-signal-link-48.png",
+      "mask": "link-functional-mask.png",
+      "hotspot": [
+        20,
+        4
+      ],
+      "strategy": "hybrid",
+      "family": "pixel"
+    },
+    "location": {
+      "png": "arcade-signal-location-48.png",
+      "mask": "location-functional-mask.png",
+      "hotspot": [
+        15,
+        5
+      ],
+      "strategy": "procedural",
+      "family": "pixel"
+    },
+    "person": {
+      "png": "arcade-signal-person-48.png",
+      "mask": "person-functional-mask.png",
+      "hotspot": [
+        15,
+        5
+      ],
+      "strategy": "procedural",
+      "family": "pixel"
+    }
+  },
+  "requested": [
+    "pointer",
+    "help",
+    "working",
+    "busy",
+    "precision",
+    "text",
+    "handwriting",
+    "unavailable",
+    "resize_vertical",
+    "resize_horizontal",
+    "resize_diagonal_nwse",
+    "resize_diagonal_nesw",
+    "move",
+    "alternate",
+    "link",
+    "location",
+    "person"
+  ],
+  "skipped_locked": [],
+  "visual_approval": "pending",
+  "sha256": {
+    "alternate-functional-mask.png": "c22b89daba6630f30b6f2dfcc712a806c363bc46e791d6fdb12c5dc9f0db2719",
+    "alternate-scene.json": "9d026e62488ace2972563eaacba8b154e6dd19f41d8182997ec99c7db400ecc1",
+    "arcade-signal-alternate-48.png": "24d6d084e18cf5ca19789a9fbf34174dc4fdc0c745e2b67b18cf61f28569a2f3",
+    "arcade-signal-busy-48.png": "1af5e315638ad1d241c765d975ea68e497481889f5e86c5432d4d543a4289649",
+    "arcade-signal-handwriting-48.png": "313779ca0c5a28d46f9953c520db8ac4abbbfeeabea9d5dbc97b6c939c6022aa",
+    "arcade-signal-help-48.png": "bc73629f706d37b2f026a0691938e744bf141e215c81a33dae6f06558d9378f3",
+    "arcade-signal-link-48.png": "723ea96994adebbc132755706f4a11f6b11dfa812af83e3253e8d8cfc7c1238f",
+    "arcade-signal-location-48.png": "056a80499c39594f8c528387265a6eb8f3e5274af0a8543ca4ad3b51082f30df",
+    "arcade-signal-move-48.png": "edd1dee50897643a8f82fafa5b276fd9be16f4dde948e752686d8cdc9c5a8a0b",
+    "arcade-signal-person-48.png": "afb8d53135090d1b93335122eb7f1997e6229787586096d93be08f0d47fb48e7",
+    "arcade-signal-pointer-48.png": "fe38e50a3a459d7ba8b2d9984ba4b46099efa3bd5f9ebfed81bbf0752f1dde38",
+    "arcade-signal-precision-48.png": "046ece1c4419301c265dd5ca4b4363aa3bb8dc8f4a832aa9a53e6dc78d7db98a",
+    "arcade-signal-resize_diagonal_nesw-48.png": "a28056a149695f7d0fd167a453e3e8b99caa548aa27106854c64c267c0202006",
+    "arcade-signal-resize_diagonal_nwse-48.png": "986f9f7600c2ecb2c1fbb78cf9ed8be69e2c84c24c1aef224e1c2052a9d1c573",
+    "arcade-signal-resize_horizontal-48.png": "629b27503a73df987992b0cf2ba6a62232a6e54cd3d859dcceb4b0ac4b8e29d7",
+    "arcade-signal-resize_vertical-48.png": "2556897ddffd668ac1d19f2d2d31267965bcde21183c1e006e4c0b1692126d39",
+    "arcade-signal-text-48.png": "7abbbc06646e968c881d4178441719b705ffe5327047665a944b1cd329818e7e",
+    "arcade-signal-unavailable-48.png": "93202d93a6b265c464dcdee5a542c8c77b599461271d77e0d1fb5b819b237622",
+    "arcade-signal-working-48.png": "e5ebb0012c2f5d3dc3aef371101e10ba687cc2752da2eb02c18a14f756f76f05",
+    "busy-functional-mask.png": "63d1d57ddd4ba065e2bae13d7db1516968625f0e7ced27fb0789e3ac5a2eeba8",
+    "busy-scene.json": "818ef7750cd6c8effcc2a3fea5ad460163d194d4c93e0ef19476831e0e347d25",
+    "comparison-48.png": "8039c913e65061bd4589eab4b96ae81604459a328a288f3e3dad366007258ff3",
+    "comparison-4x.png": "06ae047019325c4a1b6f345882db2c3fdcebd71ac73506d00851b34ebbc9b930",
+    "design-spec.json": "d99f063d2d647f97dac6aaaa05069cab0a015a4bcfd7366eeab586e6f3b57f7d",
+    "handwriting-functional-mask.png": "97e65611b5497e2a26eff39d2ee4b0e9bc180090a8ce058aa3d584f343458b42",
+    "handwriting-scene.json": "e8d5775b1feb791cbe4f60ee5695d2a2535e23b3b5c43f60526cfa018ad85025",
+    "help-functional-mask.png": "9daec26cae59e451c536f547502225f9a0410c7189fb6095a3163e160b811bf8",
+    "help-scene.json": "a9468baf5bb40dddcbdb870dcd58b0566b04b05c6fe33a3498ed4ed52e7bf7ad",
+    "hotspots-4x.png": "400751ca3a01bed730c2d267bc31a6295e096e1533e738c67360c1890458a817",
+    "inputs/assets/chip.svg": "ce61354f029cc15564685bd98477c96343fbd8733a7f023117c5dbea6db32d93",
+    "inputs/concept.json": "3e2985b446b045aff9ec4db1accb2e32f01055584438abdbc46dec6e823cd804",
+    "link-functional-mask.png": "c417e35c12cce1b1afa4b7cf3e1937aae9b0c345ef7b1117062415d600c2339f",
+    "link-scene.json": "cef51ee10fe403265710070f26fd44329e5fd3bd54854770ca1eb084fcc7557e",
+    "location-functional-mask.png": "ab2d78f108af2c57f3cf08fe3daf75155d37e002adb93107ddc5e5364bc9c151",
+    "location-scene.json": "7656a226558e47b601beaf6bd2558db46842cfa4762985eabff35b737688cb37",
+    "move-functional-mask.png": "97d3976b6c4805f367e3409b372a094dc1cfc384803b98e4252efbe191d3dc5d",
+    "move-scene.json": "eaace978d07a4f2310d3fe10fd0967492c24932eb24218ebd1bcf494f5e300ed",
+    "person-functional-mask.png": "ab2d78f108af2c57f3cf08fe3daf75155d37e002adb93107ddc5e5364bc9c151",
+    "person-scene.json": "c5a04d1f33af3a61f18cbe558c19c39c73ac3fd0673fb2e491e9dd1301e9a100",
+    "pointer-functional-mask.png": "c090c72a1d329097e3a78beb958969a3eebe05fdb6d42cfaf8a8e9d56caf1c0c",
+    "pointer-scene.json": "1cf8aba0e37e7389be6158b5dcb0799a120ca595d470f60d65c58c0aca062edd",
+    "precision-functional-mask.png": "e7e8d3c29af6ce07fba1b25d320cf4715f498a7ce7bb9db378ac41855829cd4d",
+    "precision-scene.json": "53b17e8a1e9f227161dee3029fc76d9b707cb6aeb1db7c27df85c13a01eb0a86",
+    "qc.json": "f2a4a0d85bbaf1e21695b5829496fe21aaaae37e3bb26731b46e5e95b7b9fe2c",
+    "resize_diagonal_nesw-functional-mask.png": "3cc1a3e42e18970128876b33f585a0db811d76f852573f8871c49e5d420016c7",
+    "resize_diagonal_nesw-scene.json": "4e59cbc1942dc9ba611733d8ff0630652fe9dcfdba7227c2540fbe1b8d93483f",
+    "resize_diagonal_nwse-functional-mask.png": "b6702f86595608af3c2f33836cfc69c3361f0aa8596405d061dcfaf171256e39",
+    "resize_diagonal_nwse-scene.json": "03e6faf7b5f4725cfe5a0c4645aeb9d6a82bcd72a556a996a2fd24cce10119f0",
+    "resize_horizontal-functional-mask.png": "eae170d3e75e948533bf907d8bbf83efdefb7f8a145fe6b4f86a59f249b9a7a8",
+    "resize_horizontal-scene.json": "0e3189ea1e2cb435a27b6d0ec66648922010e7548dd7472797ae56a8f7d3b304",
+    "resize_vertical-functional-mask.png": "698331407bb581b3aebe588cea9d9567d28dcbdf34cb3536312002eb145a668c",
+    "resize_vertical-scene.json": "5f32f7ec7d3d57bc96200a1fb2ef201ef1a5158158456c43517f1706e3100f5e",
+    "role-plans.json": "288724ecda129a88f5aad8c6f194d6ae9ccfc4611cdd106db5424b49fc07b3c6",
+    "silhouette-48.png": "92317dfc3c9694544343f8f9c8837218581c73a1fecf61960bd0362e941007f4",
+    "text-functional-mask.png": "a9899729fde63dc6253c2973e4a01ed8259e80c27adca9c5b1bc65f7f10f95e4",
+    "text-scene.json": "3d989ed469c30f0de4a8ff0d973f145d66bb3756af19f918cfdaaa803b1baf68",
+    "unavailable-functional-mask.png": "641f1e6c00affd98e8160375f50dafb783ba36efedcc94a754bfd774e4a99764",
+    "unavailable-scene.json": "6e8546f75a9bf2130716013d768f8f56988196d7513264d8f8deb1c26c365eb2",
+    "working-functional-mask.png": "04b7bb0a470f4c82a27228f3d78d397d7f24c90c4f3de3be5951e900af119d1d",
+    "working-scene.json": "f5fc6bc336d17c4d49b4984078af0557797b4d71231f11a7d5507fc51bb311f1"
+  }
+}

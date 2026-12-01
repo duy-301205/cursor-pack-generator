@@ -1,6 +1,6 @@
 # ARCHITECTURE — Cursor Pack Generator
 
-**Trạng thái:** kiến trúc lõi đã duyệt, stack và profile binary đang thử nghiệm. Đọc PRD.md và RULES.md trước.
+**Trạng thái:** kiến trúc lõi đã duyệt, Pillow baseline và profile ANI DWORD đã duyệt cho POC. Đọc PRD.md và RULES.md trước.
 
 ## 1. Quyết định nền tảng
 
@@ -85,9 +85,9 @@ Render từng frame từ cùng một scene bất biến, dùng phase `2π*i/12` 
 
 Dùng little-endian. RIFF size = tổng file trừ 8, type ACON. Chunk length không tính padding; padding 1 byte nếu lẻ. `anih` payload 36 byte (9 DWORD): cbSizeOf=36, cFrames=12, cSteps=12, cx/cy/bitCount/planes theo profile được validator chấp nhận, JifRate=6, flags AF_ICON=1 (không AF_SEQUENCE nếu không seq). Kiểm tra profile anih thực tế trước khi chốt các trường còn lại; không đoán tương thích. `LIST` type `fram` chứa 12 `icon` chunks với CUR nội bộ. Không seq/rate nếu phát tuần tự tốc độ chung; nếu có seq/rate phải khớp cSteps, index hợp lệ, flags đúng.
 
-Mỗi CUR nội bộ theo profile DWORD-aligned dự kiến: ICONDIR reserved=0, type=2, count=1; ICONDIRENTRY width=48 height=48, colorCount=0 reserved=0, hotspot x/y WORD, bytesInRes=9640, imageOffset=22. DIB BITMAPINFOHEADER 40 byte, width=48, height=96 (XOR+AND), planes=1, bitCount=32, BI_RGB=0, biSizeImage dự kiến=9600 (xác minh quy ước trường này với decoder/validator); XOR stride=192, 48 dòng bottom-up BGRA =9216 byte; AND stride=((48+31)//32)*4=8, 48 dòng bottom-up MSB-first=384 byte. AND bit=1 khi alpha=0, padding zero.
+Mỗi CUR nội bộ theo profile DWORD-aligned đã duyệt cho POC: ICONDIR reserved=0, type=2, count=1; ICONDIRENTRY width=48 height=48, colorCount=0 reserved=0, hotspot x/y WORD, bytesInRes=9640, imageOffset=22. DIB BITMAPINFOHEADER 40 byte, width=48, height=96 (XOR+AND), planes=1, bitCount=32, BI_RGB=0, biSizeImage=9600; XOR stride=192, 48 dòng bottom-up BGRA =9216 byte; AND stride=((48+31)//32)*4=8, 48 dòng bottom-up MSB-first=384 byte. AND bit=1 khi alpha=0, padding zero.
 
-**Điểm bất nhất phải giải quyết:** quy tắc V2.3 ghi AND mask=288 và biSizeImage=9504. Với DIB 1-bit stride DWORD-aligned chuẩn, mask phải là 384 và tổng XOR+AND=9600, bytesInRes=9640. Các số 288/9504/9544 tương ứng stride 6 không padding. Không dùng profile sai chuẩn theo mặc định. Spike đã xác nhận validator Cursor Studio hiện tại dùng DWORD stride 8, AND 384 và biSizeImage 9600. Decoder, Win32 load/hotspot và harness validator đã có kết quả riêng. Xem docs/spikes/results.md để biết gate còn mở. Profile dự kiến ở trên vẫn phải qua spike; không tuyên bố đã tương thích. Preview giải mã frame phát đầu tiên; kiểm tra RGBA theo canonical alpha-zero RGB=0 nếu áp dụng đồng nhất cả render và decoder. Không xuất CUR riêng.
+**Profile POC đã duyệt.** DWORD stride 8, AND 384, biSizeImage 9600 và bytesInRes 9640. Các số legacy 288/9504 đã bị loại khỏi profile POC. Preview giải mã bước phát đầu tiên, canonical RGBA đặt RGB=0 khi alpha=0. Windows Automatic Playback, cursor DPI, Cursor Studio Full Import và desktop packaging vẫn chưa xác minh. Không xuất CUR riêng.
 
 ## 8. API và job
 
@@ -108,3 +108,7 @@ Unit cho geometry, alpha, transforms, path/masks, RIFF, stride; property test bo
 ## Cập nhật theo phê duyệt Phase 0
 
 Polling ưu tiên, SSE tùy nhu cầu. Approval và acknowledgement gắn revision, artifact và rule version. Role khóa vẫn sinh candidate riêng, giữ nguyên revision đang dùng. Timeline liên tục, 12 × 6 chỉ là profile export mặc định. Decoded playback phân biệt index frame vật lý, step và thời lượng. Contract production chờ hai Agent thống nhất.
+
+## Backend First Development
+
+Backend First: kiểm thử engine qua CLI/harness và API thật. Sau POC được duyệt phát triển theo thứ tự Core Rendering → 17-role Generator → Style/Motif → Animation → ANI → Project Management → Revision/Storage → QC → Export → Backend API → E2E → Handoff. API versioned OpenAPI và JSON Schema cần ví dụ, lỗi, conflict, progress, draft/committed, URL asset, sáu trục role, timeline có physical frames và playback steps, QC và export manifests. Giữ contract UI mở cho đến khi đối chiếu báo cáo UX và kiểm chứng backend. Tauri là ứng viên độc lập với gate backend.

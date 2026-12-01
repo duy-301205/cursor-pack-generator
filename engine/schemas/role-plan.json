@@ -1,0 +1,234 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Phase 2 role-plan",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 2
+    },
+    "id": {
+      "enum": [
+        "pointer",
+        "help",
+        "working",
+        "busy",
+        "precision",
+        "text",
+        "handwriting",
+        "unavailable",
+        "resize_vertical",
+        "resize_horizontal",
+        "resize_diagonal_nwse",
+        "resize_diagonal_nesw",
+        "move",
+        "alternate",
+        "link",
+        "location",
+        "person"
+      ]
+    },
+    "family": {
+      "type": "string"
+    },
+    "strategy": {
+      "enum": [
+        "procedural",
+        "hybrid",
+        "custom"
+      ]
+    },
+    "variant": {
+      "type": "string"
+    },
+    "style": {
+      "type": "object",
+      "properties": {
+        "palette": {
+          "type": "object",
+          "properties": {
+            "body": {
+              "type": "string"
+            },
+            "shade": {
+              "type": "string"
+            },
+            "glint": {
+              "type": "string"
+            },
+            "ink": {
+              "type": "string"
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        },
+        "outline": {
+          "type": "number"
+        },
+        "stroke_width": {
+          "type": "number"
+        },
+        "highlight": {
+          "type": "number"
+        },
+        "detail_density": {
+          "type": "number"
+        },
+        "visual_weight": {
+          "type": "number"
+        },
+        "pixel_art": {
+          "type": "boolean"
+        },
+        "corner_style": {
+          "enum": [
+            "family",
+            "angular",
+            "soft"
+          ]
+        },
+        "fill": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "gradient": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 2,
+              "maxItems": 2
+            }
+          ]
+        },
+        "shadow": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "texture": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "material": {
+          "type": "string"
+        },
+        "shape_language": {
+          "type": "string"
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "components": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "anchor_semantics": {
+      "enum": [
+        "tip",
+        "center"
+      ]
+    },
+    "anchor_override": {
+      "anyOf": [
+        {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "hotspot_rule": {
+      "type": "string"
+    },
+    "motion": {
+      "type": "object",
+      "properties": {
+        "preset": {
+          "type": "string"
+        },
+        "amplitude": {
+          "type": "number"
+        },
+        "phase": {
+          "type": "number"
+        },
+        "effect": {
+          "type": "string"
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "motif": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "functional_asset": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "layers": {
+      "type": "object"
+    },
+    "groups": {
+      "type": "object"
+    },
+    "constraints": {
+      "type": "object"
+    },
+    "decorative_components": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "family",
+    "strategy",
+    "variant",
+    "style",
+    "components",
+    "anchor_semantics",
+    "anchor_override",
+    "hotspot_rule",
+    "motion",
+    "motif",
+    "functional_asset",
+    "layers",
+    "groups",
+    "constraints",
+    "decorative_components",
+    "source"
+  ],
+  "additionalProperties": false
+}

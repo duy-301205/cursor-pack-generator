@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "scope": "phase1_poc",
+  "slug": "crystal",
+  "roles": {
+    "busy": {
+      "hotspot": [
+        24,
+        24
+      ],
+      "png": "crystal-busy-48.png",
+      "normalization_scale": 1.0,
+      "source": "configured-generation",
+      "ani": "crystal-busy-compatible.ani",
+      "preview": "busy-preview.png",
+      "frames": 12,
+      "jiffies": 6
+    }
+  },
+  "sha256": {
+    "busy-frames.png": "1ab097c7366535dca05eea89ae909b18ebd1e746ac93b3c1bda244f103580eb0",
+    "busy-functional-mask.png": "e9d91c498d845ada0e6726545f6c5a64564895c886679133261d5cae779db552",
+    "busy-preview.png": "338787adadcfb04671af2927c7ccf596b214c28bd9ff38cb5e767788d62d782b",
+    "comparison-48.png": "7d85b2ef5ca5aecea382c1349b280621de2586e0109c51f5ee9ba56bbebd6667",
+    "comparison-4x.png": "7debaca5ed1e31d5a2c0bdc087139f0e6e0908b699097bacce6e9600b3f1af90",
+    "crystal-busy-48.png": "338787adadcfb04671af2927c7ccf596b214c28bd9ff38cb5e767788d62d782b",
+    "crystal-busy-compatible.ani": "28c85298b850e09e25bc5a5e8f257f245d4440b5a083349fa627be0e7e4aae11",
+    "design-spec.json": "df2c8b0b9f0b8aef4048ca57e811d18d9d5dd6dcc8c1a02b1ae9f317adfec41d",
+    "hotspots-4x.png": "893fb3dc8410e45a44d2c271feb2aac50fad3f77714470a20f4dfca6761caf17",
+    "qc.json": "fe62dc35d84852cca5390d17ed60d3fde9b6c030f741bebb2d613b9e406c6de2",
+    "role-overrides.json": "945a15a58e1f79df58e2c5fd971c09b11dc5a8be32efadc75ef8e0a03e4ee64d",
+    "role-plans.json": "c0570470e8d10ce3f633154407129b921fe4599f241da66cbb7d33a143a0c815",
+    "silhouettes-48.png": "2ca6854c6f553ec100bd6508abfebbfdefe423796d8719d5fc1d66431c8541e4"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "locked_phase1_files": 218,
+  "phase1_replay_payloads": 94,
+  "automation_A_to_E": {
+    "primary_png_count": 21,
+    "extra_png_count": 4,
+    "primary_ani_count": 4,
+    "elapsed_seconds": 14.42,
+    "A": {
+      "style_knobs": [
+        "palette",
+        "outline",
+        "highlight",
+        "motif_scale"
+      ],
+      "bounds": [
+        [
+          5,
+          3,
+          43,
+          43
+        ],
+        [
+          5,
+          3,
+          43,
+          44
+        ]
+      ]
+    },
+    "B": {
+      "replacement": "star.png",
+      "position": [
+        28,
+        29
+      ],
+      "scale": 1.2,
+      "rotation": 31
+    },
+    "C": {
+      "variant": "slender",
+      "effect": false,
+      "hotspot": [
+        6,
+        7
+      ]
+    },
+    "D": {
+      "preset": "orbit",
+      "amplitude": 2.7,
+      "phase": 0.25,
+      "steps": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          4
+        ]
+      ]
+    },
+    "E": {
+      "concept": "moonstone",
+      "geometry_changed": [
+        "pointer",
+        "text"
+      ]
+    },
+    "reproducibility": "PNG/ANI/preview byte equality for Crystal Busy",
+    "visual_review": "pending"
+  },
+  "old_configs_compatible": true,
+  "sample_override_verified": true,
+  "optional_palette_and_motifs_verified": true,
+  "invalid_family_and_motif_path_rejected": true,
+  "working_revision": {
+    "hotspot": [
+      5,
+      6
+    ],
+    "functional_mask_sha256": "4fee44e29bbfdc454af25c343976377d9f9c52e6137a6448f0335ecdfe8f7215",
+    "opaque_functional_pixels_equal": true,
+    "tip_region_pixel_equal": true,
+    "mean_effect_alpha_area": {
+      "before": 25.06,
+      "after": 77.06
+    },
+    "timing_jiffies": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "gif_frames": 12
+  },
+  "visual_approval": "pending"
+}

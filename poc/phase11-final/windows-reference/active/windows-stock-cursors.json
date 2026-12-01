@@ -1,0 +1,62 @@
+{
+  "alternate": {
+    "id": 32516,
+    "native_size": [
+      32,
+      32
+    ],
+    "hotspot": [
+      4,
+      7
+    ],
+    "source": "active_system_scheme"
+  },
+  "location": {
+    "id": 32671,
+    "native_size": [
+      32,
+      32
+    ],
+    "hotspot": [
+      16,
+      25
+    ],
+    "source": "active_system_scheme"
+  },
+  "person": {
+    "id": 32672,
+    "native_size": [
+      32,
+      32
+    ],
+    "hotspot": [
+      16,
+      16
+    ],
+    "source": "active_system_scheme"
+  },
+  "move": {
+    "id": 32646,
+    "native_size": [
+      32,
+      32
+    ],
+    "hotspot": [
+      16,
+      15
+    ],
+    "source": "active_system_scheme"
+  },
+  "precision": {
+    "id": 32515,
+    "native_size": [
+      32,
+      32
+    ],
+    "hotspot": [
+      16,
+      16
+    ],
+    "source": "active_system_scheme"
+  }
+}

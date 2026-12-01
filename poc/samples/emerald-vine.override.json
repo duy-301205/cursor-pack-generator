@@ -1,0 +1,7 @@
+{
+  "design": {"style": {"highlight": 0.75}},
+  "roles": {
+    "pointer": {"variant": "slender"},
+    "link": {"motif": {"rotation": -15}}
+  }
+}

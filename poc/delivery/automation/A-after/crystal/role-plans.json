@@ -1,0 +1,31 @@
+[
+  {
+    "role": "link",
+    "family": "crystal",
+    "functional_geometry": "link",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "crystal link",
+    "variant": "default",
+    "anchor": [
+      19,
+      5
+    ],
+    "layers": {},
+    "motif": {
+      "file": "assets/soot-face.png",
+      "position": [
+        28,
+        32
+      ],
+      "scale": 0.9,
+      "rotation": -10,
+      "inlay": true
+    },
+    "animation": null,
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  }
+]

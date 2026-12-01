@@ -10,30 +10,33 @@ Trạng thái: `[ ]` chưa làm, `[~]` đang làm (ghi bằng text IN_PROGRESS n
 - [ ] CG-004: Tìm và đọc `ui-ux-pro-max` trong Antigravity, chạy workflow theo skill, lưu design-system và brief UI; báo thiếu skill nếu không có.
 - [~] CG-005: ADR lựa chọn renderer, canvas, local architecture, desktop packaging, AI adapter; phân tích cost và quality risk.
 
-**Gate P0:** feasibility, MVP và kế hoạch spike đã duyệt. Kết quả spike và ADR chờ duyệt trước POC.
+**Gate P0:** feasibility, MVP và kế hoạch spike đã duyệt. Technical Spike được duyệt có điều kiện. POC được phép với Pillow và profile DWORD 48 px.
 
-## P1 — POC chất lượng (depends P0)
+## P1 — POC chất lượng (đã được phép)
 
-- [ ] CG-101: Khởi tạo repo độc lập, dev/test scripts và fixture assets hợp pháp; domain role enums, schema DesignSpec tối thiểu.
-- [ ] CG-102: Prototype 7 role đại diện pointer, precision, text, link, resize_horizontal, busy, working bằng vector/layer; export PNG thật.
-- [ ] CG-103: Tạo biến thể concept Crystal, Maple Leaf, Midnight Smoke; thử custom raster/chibi để đánh giá giới hạn. Không chỉ đổi palette.
-- [ ] CG-104: Render actual 48px, comparison sheet light/dark, hotspot overlay, visual normalization thử nghiệm; đo visual mass và alpha.
-- [ ] CG-105: So sánh kết quả với thiết kế thủ công tham chiếu, ghi thao tác cần sửa, thời gian render và đánh giá của người dùng. Báo cáo go/no-go cho từng strategy.
+- [x] CG-101: Khởi tạo repo độc lập, dev/test scripts và fixture assets hợp pháp; domain role enums, schema DesignSpec tối thiểu.
+- [x] CG-102: Prototype 7 role đại diện pointer, precision, text, link, resize_horizontal, busy, working bằng vector/layer; export PNG thật.
+- [x] CG-103: Tạo biến thể concept Crystal, Maple Leaf, Midnight Smoke; thử custom raster/chibi để đánh giá giới hạn. Không chỉ đổi palette.
+- [x] CG-104: Render actual 48px, comparison sheet light/dark, hotspot overlay, visual normalization thử nghiệm; đo visual mass và alpha.
+- [~] CG-105: So sánh kết quả với thiết kế thủ công tham chiếu, ghi thao tác cần sửa, thời gian render và đánh giá của người dùng. Báo cáo go/no-go cho từng strategy.
 
 **Gate P1:** artifact thật cho các concept đại diện, người dùng duyệt chất lượng; nếu fail, sửa strategy trước khi mở rộng 17 role.
 
-## P2 — Core 17-role engine (depends P1)
+## P2 — Universal 17-role engine (đã phê duyệt)
 
-- [ ] CG-201: Hoàn thiện schema Project/Asset/DesignSpec/RoleRevision/Layer và validation.
-- [ ] CG-202: Asset importer PNG/SVG, alpha cleanup, reference vs motif, sanitized SVG, provenance.
-- [ ] CG-203: Geometry/template library đủ 17 ID; nhiều biến thể hình học; xác minh alternate/location/person.
-- [ ] CG-204: Style tokens, vector path, masks, compositing, motif placements; role-specific strategy và custom raster import.
-- [ ] CG-205: Supersampling/alpha-aware downsample và pixel-art mode; safe area, functional mask, visual normalization.
-- [ ] CG-206: Hotspot anchors, transform, integer quantization, manual override; test toàn bộ role.
-- [ ] CG-207: Planner rule-based + editable spec; analyzer palette/alpha/edge, không cần AI để core chạy.
-- [ ] CG-208: Revisions/lock và regenerate riêng; test no overwrite, seed/cache, stale job.
+- [x] CG-201: DesignSpec, RolePlan, Scene, Concept v2 và snapshot schema; Project/RoleRevision persistence theo P4.
+- [x] CG-202: Asset importer PNG/SVG, alpha cleanup, reference vs motif, sanitized SVG, provenance.
+- [x] CG-203: Geometry/template library đủ 17 ID; nhiều biến thể hình học; xác minh alternate/location/person.
+- [x] CG-204: Style tokens, vector path, masks, compositing, motif placements; role-specific strategy và custom raster import.
+- [x] CG-205: Supersampling/alpha-aware downsample và pixel-art mode; safe area, functional mask, visual normalization.
+- [x] CG-206: Hotspot anchors, transform, integer quantization, manual override; test toàn bộ role.
+- [x] CG-207: Planner rule-based + editable spec; analyzer palette/alpha/edge, không cần AI để core chạy.
 
-**Gate P2:** đủ 17 PNG cho ba concept, test geometry/alpha/hotspot pass, role khóa giữ nguyên hash, visual review đạt.
+
+- [x] CG-P2-WORKFLOW: Generate all/selected/one, scoped lock, variation, rerender, immutable export.
+- [x] CG-P2-REGRESSION: 68 PNG, schema/geometry/hotspot, regression P1/P1.1 và evidence Windows/validator riêng.
+
+**Gate P2:** kỹ thuật đã bàn giao, chờ người dùng nghiệm thu nghệ thuật và cho phép Phase 3.
 
 ## P3 — Animation & ANI (depends P2 và CG-003)
 
@@ -46,18 +49,23 @@ Trạng thái: `[ ]` chưa làm, `[~]` đang làm (ghi bằng text IN_PROGRESS n
 
 **Gate P3:** 3 ANI mỗi concept, binary tests pass, preview khớp pixel, visual loop được duyệt; không gọi tương thích nếu chưa test.
 
-## P4 — Persistence, QC, export (depends P3)
+## P4 — Project, Storage, QC, Export, API và Backend E2E (depends P3)
 
 - [ ] CG-401: SQLite metadata + filesystem immutable asset; save/load/duplicate, backup/restore, schema migration.
+- [ ] CG-208: Revisions/lock và regenerate riêng; test no overwrite, seed/cache, stale job.
 - [ ] CG-402: Local jobs/cancel/retry, concurrency giới hạn, atomic write, crash recovery, cache.
 - [ ] CG-403: QC technical rules và visual warnings, dependency invalidation, approval snapshot.
 - [ ] CG-404: Cover 512×512 từ asset thật, transparent/minimal option; comparison 17 role.
 - [ ] CG-405: Manifest schema/hash, export single/subset/full/source, ZIP staging và verify reopen; không CUR riêng.
 - [ ] CG-406: E2E CLI tạo pack, save/reload/export; thử lỗi file, permission, interrupted job.
 
-**Gate P4:** core chạy offline, export đầy đủ và tái tạo được từ project, lỗi kỹ thuật chặn final export.
+- [ ] CG-407: Versioned API, OpenAPI, JSON Schema, ví dụ và error semantics.
+- [ ] CG-408: E2E qua API thật và CLI, nghiệm thu backend.
+- [ ] CG-409: Handoff Antigravity gồm hướng dẫn local, data model, workflow, state/error guide, project mẫu và artifact thật.
 
-## P5 — Studio UI (depends P1 design approval, core APIs từng phần)
+**Gate P4:** offline E2E, project recovery, QC chặn export, ZIP xác minh và API đã kiểm chứng. Người dùng nghiệm thu trước frontend production.
+
+## P5 — Studio UI (sau nghiệm thu backend và handoff)
 
 - [ ] CG-501: Duyệt output ui-ux-pro-max; design tokens và component states, AppShell, panels, locale.
 - [ ] CG-502: Project Library + Concept Studio + editable 17-role plan.
@@ -68,7 +76,7 @@ Trạng thái: `[ ]` chưa làm, `[~]` đang làm (ghi bằng text IN_PROGRESS n
 
 **Gate P5:** người dùng hoàn thành workflow từ concept đến ZIP bằng UI, không fake data, thiết kế được duyệt.
 
-## P6 — Desktop distribution và release (depends P4/P5)
+## P6 — Desktop distribution và release (gate phân phối riêng)
 
 - [ ] CG-601: Spike/implement desktop shell đã duyệt, bundled backend startup/shutdown, loopback security.
 - [ ] CG-602: Windows packaging/installer, local storage paths, log, update strategy không auto deploy.
@@ -93,4 +101,22 @@ ID / status / phạm vi / dependencies / file thay đổi / commands và kết q
 - [~] CG-SPIKE-RENDER — mẫu Crystal, Maple Leaf, Midnight Smoke, Chibi Link và precision.
 - [~] CG-SPIKE-PACKAGING — sidecar và launcher kỹ thuật, phối hợp Antigravity.
 
-Phase 0 đã được người dùng duyệt. Chỉ chuyển POC đầy đủ sau khi người dùng duyệt artifact, bằng chứng và ADR của spike. Resize đại diện dùng resize_horizontal.
+Phase 0 đã được người dùng duyệt. P1 đã được phê duyệt có điều kiện. Gate P1 vẫn chờ nghiệm thu của người dùng. Resize đại diện dùng resize_horizontal.
+
+## Backend First Development
+
+Backend First Development. Trình tự bắt buộc sau gate POC: Core Rendering → 17-role Generator → Style/Motif → Animation → ANI → Project Management → Revision/Storage → QC → Export → Backend API → Backend E2E → Frontend Handoff → Frontend production. Trong P2, thực hiện CG-201/202/205/206 trước CG-203/207, rồi CG-204. Chuyển CG-208 sang P4 sau persistence. Trong P4 làm project management và storage trước QC/export, rồi chốt API và E2E. P5 production phụ thuộc nghiệm thu Backend E2E và handoff. P6 Packaging chạy độc lập khi có dependency; giữ gate riêng cho phát hành desktop. P1 dùng một pipeline chung và giữ 7 role × 3 concept, chibi và bài thử hẹp alternate/location/person.
+
+Spike ANI và Render đã có revision 2 và bằng chứng DrawIconEx. Overlay thời gian Windows tự động và full import giữ gate riêng. Packaging chờ dependency và không chặn backend. Xem docs/spikes/backend-first-followup.md.
+
+P1 có bộ bàn giao tại poc/delivery. Test A–E, 21 PNG chính, bốn mẫu bổ sung và bốn ANI đã chạy. CG-105 chờ đánh giá nghệ thuật và baseline công thao tác tay. Xem docs/poc/phase1.md.
+
+## P1.1 — Refinement và generalization
+
+- [x] P1.1-01: Working Smoke v2, ANI/preview/GIF/frame sheets, hotspot/mask regression.
+- [x] P1.1-02: Rà 25 asset ở 1× và 4×, thẻ ẩn nhãn, tách technical, visual và user approval.
+- [x] P1.1-03: Concept Input v1, image analyzer, rule planner, override và Emerald Vine mới.
+- [x] P1.1-04: Regression A–E sạch, ZIP và checksum khóa Phase 1, kiểm Windows/validator theo gate độc lập.
+- [x] P1.1-05: Mẫu Windows read-only cho Alternate/Location/Person/Move/Precision và đề xuất mở rộng 17 role.
+
+**Gate P1.1:** chờ người dùng nghiệm thu nghệ thuật và phạm vi Planner. Phase 2 đã được duyệt ở lượt tiếp theo. Tài liệu docs/poc/phase11.md và artifact poc/phase11-final.

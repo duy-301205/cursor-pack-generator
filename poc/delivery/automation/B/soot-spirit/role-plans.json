@@ -1,0 +1,31 @@
+[
+  {
+    "role": "link",
+    "family": "flowing",
+    "functional_geometry": "link",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "flowing link",
+    "variant": "default",
+    "anchor": [
+      19,
+      5
+    ],
+    "layers": {},
+    "motif": {
+      "file": "assets/star.png",
+      "position": [
+        28,
+        29
+      ],
+      "scale": 1.2,
+      "rotation": 31,
+      "inlay": true
+    },
+    "animation": null,
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  }
+]

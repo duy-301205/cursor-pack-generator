@@ -1,0 +1,181 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Phase 2 concept",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 2
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]{0,63}$"
+    },
+    "name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "family": {
+      "type": "string"
+    },
+    "preferences": {
+      "type": "object"
+    },
+    "style": {
+      "type": "object",
+      "properties": {
+        "palette": {
+          "type": "object",
+          "properties": {
+            "body": {
+              "type": "string"
+            },
+            "shade": {
+              "type": "string"
+            },
+            "glint": {
+              "type": "string"
+            },
+            "ink": {
+              "type": "string"
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        },
+        "outline": {
+          "type": "number"
+        },
+        "stroke_width": {
+          "type": "number"
+        },
+        "highlight": {
+          "type": "number"
+        },
+        "detail_density": {
+          "type": "number"
+        },
+        "visual_weight": {
+          "type": "number"
+        },
+        "pixel_art": {
+          "type": "boolean"
+        },
+        "corner_style": {
+          "enum": [
+            "family",
+            "angular",
+            "soft"
+          ]
+        },
+        "fill": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "gradient": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 2,
+              "maxItems": 2
+            }
+          ]
+        },
+        "shadow": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "texture": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "material": {
+          "type": "string"
+        },
+        "shape_language": {
+          "type": "string"
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "assets": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "file": {
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "reference",
+              "decorative",
+              "functional",
+              "texture",
+              "character-part",
+              "animated"
+            ]
+          },
+          "source": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "file"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "roles": {
+      "type": "object",
+      "propertyNames": {
+        "enum": [
+          "pointer",
+          "help",
+          "working",
+          "busy",
+          "precision",
+          "text",
+          "handwriting",
+          "unavailable",
+          "resize_vertical",
+          "resize_horizontal",
+          "resize_diagonal_nwse",
+          "resize_diagonal_nesw",
+          "move",
+          "alternate",
+          "link",
+          "location",
+          "person"
+        ]
+      },
+      "additionalProperties": {
+        "type": "object"
+      }
+    },
+    "seed": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "schema_version",
+    "slug",
+    "name",
+    "family"
+  ],
+  "additionalProperties": false
+}

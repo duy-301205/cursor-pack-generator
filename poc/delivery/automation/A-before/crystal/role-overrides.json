@@ -1,0 +1,14 @@
+{
+  "link": {
+    "motif": {
+      "file": "assets/soot-face.png",
+      "position": [
+        28,
+        32
+      ],
+      "scale": 0.9,
+      "rotation": -10,
+      "inlay": true
+    }
+  }
+}

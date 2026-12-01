@@ -1,0 +1,161 @@
+{
+  "technical": "passed",
+  "art_review": "pending",
+  "roles": {
+    "pointer": {
+      "alpha_bounds": [
+        5,
+        3,
+        36,
+        43
+      ],
+      "functional_bounds": [
+        7,
+        5,
+        34,
+        41
+      ],
+      "visual_mass": 541.51,
+      "functional_mass": 541.51,
+      "hotspot": [
+        9,
+        7
+      ]
+    },
+    "precision": {
+      "alpha_bounds": [
+        3,
+        3,
+        45,
+        45
+      ],
+      "functional_bounds": [
+        6,
+        6,
+        43,
+        43
+      ],
+      "visual_mass": 313.11,
+      "functional_mass": 313.11,
+      "hotspot": [
+        24,
+        24
+      ]
+    },
+    "text": {
+      "alpha_bounds": [
+        9,
+        4,
+        39,
+        44
+      ],
+      "functional_bounds": [
+        12,
+        6,
+        36,
+        42
+      ],
+      "visual_mass": 505.51,
+      "functional_mass": 505.51,
+      "hotspot": [
+        24,
+        24
+      ]
+    },
+    "link": {
+      "alpha_bounds": [
+        5,
+        3,
+        43,
+        43
+      ],
+      "functional_bounds": [
+        8,
+        5,
+        40,
+        41
+      ],
+      "visual_mass": 668.93,
+      "functional_mass": 668.93,
+      "hotspot": [
+        19,
+        7
+      ]
+    },
+    "resize_horizontal": {
+      "alpha_bounds": [
+        4,
+        11,
+        44,
+        37
+      ],
+      "functional_bounds": [
+        6,
+        14,
+        42,
+        34
+      ],
+      "visual_mass": 428.42,
+      "functional_mass": 428.42,
+      "hotspot": [
+        24,
+        24
+      ]
+    },
+    "busy": {
+      "alpha_bounds": [
+        5,
+        5,
+        46,
+        46
+      ],
+      "functional_bounds": [
+        18,
+        18,
+        31,
+        31
+      ],
+      "visual_mass": 268.12,
+      "functional_mass": 110.51,
+      "hotspot": [
+        24,
+        24
+      ],
+      "cycle_pixel_deltas": [
+        237050,
+        196818,
+        149918,
+        153318,
+        216900,
+        234795,
+        228855,
+        204582,
+        146664,
+        148969,
+        208015,
+        235072
+      ],
+      "seam_review": "within_internal_range"
+    },
+    "working": {
+      "alpha_bounds": [
+        1,
+        2,
+        47,
+        46
+      ],
+      "functional_bounds": [
+        4,
+        5,
+        33,
+        44
+      ],
+      "visual_mass": 671.99,
+      "functional_mass": 632.8,
+      "hotspot": [
+        5,
+        6
+      ]
+    }
+  }
+}

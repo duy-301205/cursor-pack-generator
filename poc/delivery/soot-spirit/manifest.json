@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "scope": "phase1_poc",
+  "slug": "soot-spirit",
+  "roles": {
+    "link": {
+      "hotspot": [
+        19,
+        6
+      ],
+      "png": "soot-spirit-link-48.png",
+      "normalization_scale": 0.9342105263157895,
+      "source": "configured-generation-with-authored-raster"
+    },
+    "alternate": {
+      "hotspot": [
+        24,
+        6
+      ],
+      "png": "soot-spirit-alternate-48.png",
+      "normalization_scale": 0.9861111111111112,
+      "source": "configured-generation"
+    },
+    "location": {
+      "hotspot": [
+        24,
+        41
+      ],
+      "png": "soot-spirit-location-48.png",
+      "normalization_scale": 0.9342105263157895,
+      "source": "configured-generation"
+    },
+    "person": {
+      "hotspot": [
+        24,
+        41
+      ],
+      "png": "soot-spirit-person-48.png",
+      "normalization_scale": 0.9342105263157895,
+      "source": "configured-generation"
+    }
+  },
+  "sha256": {
+    "alternate-functional-mask.png": "4d03c5f019f0b857b05aba9318f68d742b32b25be5a52f805cdd8dcfa4d015b3",
+    "comparison-48.png": "646fe7fb326b919cea87cfe10d97dc86f589011126d1654f56e1a249e67a612a",
+    "comparison-4x.png": "5a335502a0b2e27276a7b5c892c6215bdfee57db4a61f7bf89699bb785bc0535",
+    "design-spec.json": "3d5a6ed80ed62a8804201f7a287776eb72c15adf1804ad083f30c16521c623bd",
+    "hotspots-4x.png": "97e145e0ab9bf3323c700f85270475472efc8bea69c4b68b93dc37f2ff947ab2",
+    "link-functional-mask.png": "595842976fe14ad44a56fe7d5af274458c339ceb302eae7f1756d3db3a91ee37",
+    "location-functional-mask.png": "c099e7b57017a1df60b149ee6c9bc16e7be7857dbf72fa1fbae420a58fa4de85",
+    "person-functional-mask.png": "518f90cce2282d37257149954ae47fb9c698c5b9ceb5f9919cdd67e4b53404fd",
+    "qc.json": "2de77de5b231a06114415194e6ba43a4b81a12d3da156460a472317469c6ec2c",
+    "role-overrides.json": "1343e529517cbc7b253412e2ee47cb410731c8b53567263363e0168b2b89b54c",
+    "role-plans.json": "e98d7b1dc282cde1a9cf490e0ac2e95c1aea3eb83ca9af7517442a48b66e4742",
+    "silhouettes-48.png": "fe6b59566aa06c54475ef26754deb34ac6b1d371dddb5b77ef038d76edf82c63",
+    "soot-spirit-alternate-48.png": "c97cd7d6aaa1ed517c0f54019ec6efb88f8fae48223a7c4a423dcc151c519d65",
+    "soot-spirit-link-48.png": "8d20130638edc908260f4d7bc12bb8d2ccf10ef2aad9f9e869e38ff6750b0962",
+    "soot-spirit-location-48.png": "6b24214d578d13e52927ce0928156cd612df56e728789b7e7f090259e5f0bb10",
+    "soot-spirit-person-48.png": "8748ebf6703c9199b64bd6c50e92d18f8f73d641a65fb65c6c102510f17d6cdb"
+  }
+}

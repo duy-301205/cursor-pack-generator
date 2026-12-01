@@ -1,0 +1,42 @@
+{
+  "role": "link",
+  "nodes": [
+    {
+      "layer": {
+        "id": "functional",
+        "functional": true,
+        "shapes": [],
+        "raster": "assets/soot-hand.png",
+        "center": [
+          24,
+          24
+        ],
+        "scale": 0.7916666666666666,
+        "rotation": 0,
+        "offset": [
+          0,
+          0
+        ],
+        "opacity": 1,
+        "protect_functional": true
+      },
+      "parent": null,
+      "visible": true,
+      "style": {},
+      "attachments": {
+        "select": [
+          20,
+          10
+        ]
+      },
+      "mask": null
+    }
+  ],
+  "anchor": [
+    20,
+    10
+  ],
+  "semantics": "tip",
+  "scale": 1.04,
+  "schema_version": 2
+}

@@ -1,5 +1,6 @@
 """Run unmodified validator functions read from Cursor Studio in isolation."""
 import ast
+import json
 from dataclasses import dataclass
 from pathlib import Path
 from struct import Struct, unpack_from
@@ -38,14 +39,23 @@ with patch.dict(sys.modules, {assets.__name__: assets}):
     with patch.dict(sys.modules, {ani.__name__: ani}):
         file = studio / "ani_validator.py"
         exec(compile(file.read_text(encoding="utf-8"), str(file), "exec"), ani.__dict__)
-        for path in sorted((Path(__file__).resolve().parents[1] / "out").glob("*.ani")):
+        paths = [Path(argument).resolve() for argument in sys.argv[2:]]
+        for path in paths or sorted((Path(__file__).resolve().parents[1] / "out").glob("*.ani")):
             result = ani.validate_ani_cursor(path.read_bytes())
             assert (result.width, result.height) == (48, 48)
-            expected = (24, 24) if path.name == "midnight-smoke-busy.ani" else (11, 19)
+            manifest = path.parent / "manifest.json"
+            if manifest.exists():
+                entry = next(item for item in json.loads(manifest.read_text(encoding="utf-8"))["roles"].values()
+                             if item.get("ani") == path.name)
+                expected = tuple(entry["hotspot"])
+                preview_path = path.with_name(entry["preview"])
+            else:
+                expected = (24,24) if path.name == "midnight-smoke-busy.ani" else (11,19)
+                preview_path = path.with_name(path.stem + "-preview.png")
             assert (result.hotspot_x, result.hotspot_y) == expected
             from decode import read_frame
             from PIL import Image
             first, _ = read_frame(result.first_frame)
-            with Image.open(path.with_name(path.stem + "-preview.png")) as preview:
+            with Image.open(preview_path) as preview:
                 assert first.tobytes() == preview.tobytes()
             print(path.name, "Cursor Studio validator and first playback frame pass")

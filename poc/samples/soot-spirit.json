@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "slug": "soot-spirit",
+  "name": "Soot Spirit",
+  "shape_family": "flowing",
+  "material": "soot charm",
+  "seed": 38,
+  "style": {
+    "palette": {
+      "body": "#cfacd6",
+      "shade": "#806184",
+      "glint": "#ffedca",
+      "ink": "#3c293d"
+    },
+    "outline": 1.1,
+    "highlight": 0.92,
+    "motif_scale": 1
+  },
+  "animation_preferences": {
+    "profile": "48px-12x6"
+  }
+}

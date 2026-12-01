@@ -1,0 +1,183 @@
+{
+  "role": "move",
+  "nodes": [
+    {
+      "layer": {
+        "id": "functional",
+        "functional": true,
+        "shapes": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                20,
+                24
+              ],
+              [
+                20,
+                12
+              ],
+              [
+                16,
+                12
+              ],
+              [
+                24,
+                4
+              ],
+              [
+                32,
+                12
+              ],
+              [
+                28,
+                12
+              ],
+              [
+                28,
+                24
+              ]
+            ],
+            "color": "body",
+            "width": 1
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                24,
+                20
+              ],
+              [
+                36,
+                20
+              ],
+              [
+                36,
+                16
+              ],
+              [
+                44,
+                24
+              ],
+              [
+                36,
+                32
+              ],
+              [
+                36,
+                28
+              ],
+              [
+                24,
+                28
+              ]
+            ],
+            "color": "body",
+            "width": 1
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                28,
+                24
+              ],
+              [
+                28,
+                36
+              ],
+              [
+                32,
+                36
+              ],
+              [
+                24,
+                44
+              ],
+              [
+                16,
+                36
+              ],
+              [
+                20,
+                36
+              ],
+              [
+                20,
+                24
+              ]
+            ],
+            "color": "body",
+            "width": 1
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                24,
+                28
+              ],
+              [
+                12,
+                28
+              ],
+              [
+                12,
+                32
+              ],
+              [
+                4,
+                24
+              ],
+              [
+                12,
+                16
+              ],
+              [
+                12,
+                22
+              ],
+              [
+                24,
+                20
+              ]
+            ],
+            "color": "body",
+            "width": 1
+          }
+        ],
+        "raster": null,
+        "center": [
+          24,
+          24
+        ],
+        "scale": 1,
+        "rotation": 0,
+        "offset": [
+          0,
+          0
+        ],
+        "opacity": 1,
+        "protect_functional": true
+      },
+      "parent": null,
+      "visible": true,
+      "style": {},
+      "attachments": {
+        "select": [
+          24,
+          24
+        ]
+      },
+      "mask": null
+    }
+  ],
+  "anchor": [
+    24,
+    24
+  ],
+  "semantics": "center",
+  "scale": 1,
+  "schema_version": 2
+}

@@ -1,0 +1,127 @@
+[
+  {
+    "card": 1,
+    "concept": "maple-leaf",
+    "role": "working"
+  },
+  {
+    "card": 2,
+    "concept": "soot-spirit",
+    "role": "location"
+  },
+  {
+    "card": 3,
+    "concept": "soot-spirit",
+    "role": "link"
+  },
+  {
+    "card": 4,
+    "concept": "crystal",
+    "role": "link"
+  },
+  {
+    "card": 5,
+    "concept": "midnight-smoke",
+    "role": "busy"
+  },
+  {
+    "card": 6,
+    "concept": "maple-leaf",
+    "role": "precision"
+  },
+  {
+    "card": 7,
+    "concept": "crystal",
+    "role": "pointer"
+  },
+  {
+    "card": 8,
+    "concept": "maple-leaf",
+    "role": "resize_horizontal"
+  },
+  {
+    "card": 9,
+    "concept": "crystal",
+    "role": "resize_horizontal"
+  },
+  {
+    "card": 10,
+    "concept": "maple-leaf",
+    "role": "pointer"
+  },
+  {
+    "card": 11,
+    "concept": "crystal",
+    "role": "precision"
+  },
+  {
+    "card": 12,
+    "concept": "crystal",
+    "role": "text"
+  },
+  {
+    "card": 13,
+    "concept": "maple-leaf",
+    "role": "busy"
+  },
+  {
+    "card": 14,
+    "concept": "maple-leaf",
+    "role": "text"
+  },
+  {
+    "card": 15,
+    "concept": "maple-leaf",
+    "role": "link"
+  },
+  {
+    "card": 16,
+    "concept": "midnight-smoke",
+    "role": "precision"
+  },
+  {
+    "card": 17,
+    "concept": "midnight-smoke",
+    "role": "working"
+  },
+  {
+    "card": 18,
+    "concept": "crystal",
+    "role": "busy"
+  },
+  {
+    "card": 19,
+    "concept": "crystal",
+    "role": "working"
+  },
+  {
+    "card": 20,
+    "concept": "midnight-smoke",
+    "role": "resize_horizontal"
+  },
+  {
+    "card": 21,
+    "concept": "midnight-smoke",
+    "role": "text"
+  },
+  {
+    "card": 22,
+    "concept": "soot-spirit",
+    "role": "alternate"
+  },
+  {
+    "card": 23,
+    "concept": "soot-spirit",
+    "role": "person"
+  },
+  {
+    "card": 24,
+    "concept": "midnight-smoke",
+    "role": "link"
+  },
+  {
+    "card": 25,
+    "concept": "midnight-smoke",
+    "role": "pointer"
+  }
+]

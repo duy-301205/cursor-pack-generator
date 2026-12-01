@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "scope": "phase1_poc",
+  "slug": "soot-spirit",
+  "roles": {
+    "link": {
+      "hotspot": [
+        19,
+        6
+      ],
+      "png": "soot-spirit-link-48.png",
+      "normalization_scale": 0.9342105263157895,
+      "source": "configured-generation-with-authored-raster"
+    }
+  },
+  "sha256": {
+    "comparison-48.png": "4b73de81c8b7f614eacc51f64b19951fc1e4bd2b5a85ea0dd6642c8a5b0cc269",
+    "comparison-4x.png": "ddf3ffa8f61a7d2958c9f89f77bc7829155624af2432209ace5c73016b8172a3",
+    "design-spec.json": "3d5a6ed80ed62a8804201f7a287776eb72c15adf1804ad083f30c16521c623bd",
+    "hotspots-4x.png": "563dfc4a934efbacc349ad7a466426cb64e27b681c21642412d49c6578720801",
+    "link-functional-mask.png": "595842976fe14ad44a56fe7d5af274458c339ceb302eae7f1756d3db3a91ee37",
+    "qc.json": "bb2d1f5d2474d9cdbcd4ef8ef1f49f6032f98aa1b4de4229c211e3f488e75deb",
+    "role-overrides.json": "2f885885496471a7dddca4feca10e2b2b9ce59d02ebc62c0b5c7060b6e71278a",
+    "role-plans.json": "ac179d61fda313adb7a0fcf39a37ddd6008ace05f52d75300b8b36678d39ec9f",
+    "silhouettes-48.png": "360e4078e589b5ae12db12fd392668b8377f4fad7fdc19d507495a8f65953374",
+    "soot-spirit-link-48.png": "f577eedf01fcc0612a617b029bf7e0833e576616ee4233bbf9bbe7eb4d297bf9"
+  }
+}

@@ -71,3 +71,7 @@ Chất lượng anime/chibi có thể cần asset thủ công hoặc AI tạo bi
 ## Cập nhật theo phê duyệt Phase 0
 
 MVP xuất gói asset để nhập thủ công vào Cursor Studio. Không có chức năng áp scheme trực tiếp trên Windows. POC đầy đủ cần được duyệt sau Technical Spike.
+
+## Backend First Development
+
+Backend First Development. POC headless chứng minh pipeline dùng chung từ Concept Input → DesignSpec → RolePlan → Scene → Rendering → PNG → Animation → ANI → QC → Export. Nghiệm thu backend và handoff trước frontend production. Giữ đầy đủ workflow Project Library, Concept Studio, Role Studio, Animation Studio, QC Studio và Export Center.

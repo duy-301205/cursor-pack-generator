@@ -1,0 +1,101 @@
+{
+  "primary_png_count": 21,
+  "extra_png_count": 4,
+  "primary_ani_count": 4,
+  "elapsed_seconds": 18.0,
+  "A": {
+    "style_knobs": [
+      "palette",
+      "outline",
+      "highlight",
+      "motif_scale"
+    ],
+    "bounds": [
+      [
+        5,
+        3,
+        43,
+        43
+      ],
+      [
+        5,
+        3,
+        43,
+        44
+      ]
+    ]
+  },
+  "B": {
+    "replacement": "star.png",
+    "position": [
+      28,
+      29
+    ],
+    "scale": 1.2,
+    "rotation": 31
+  },
+  "C": {
+    "variant": "slender",
+    "effect": false,
+    "hotspot": [
+      6,
+      7
+    ]
+  },
+  "D": {
+    "preset": "orbit",
+    "amplitude": 2.7,
+    "phase": 0.25,
+    "steps": [
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        9,
+        4
+      ]
+    ]
+  },
+  "E": {
+    "concept": "moonstone",
+    "geometry_changed": [
+      "pointer",
+      "text"
+    ]
+  },
+  "reproducibility": "PNG/ANI/preview byte equality for Crystal Busy",
+  "visual_review": "pending"
+}

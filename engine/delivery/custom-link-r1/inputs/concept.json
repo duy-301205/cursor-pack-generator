@@ -1,0 +1,22 @@
+{
+  "schema_version": 2,
+  "slug": "custom-link",
+  "name": "Custom Soot Link",
+  "family": "flowing",
+  "assets": {
+    "hand": {
+      "file": "assets/soot-hand.png",
+      "kind": "functional",
+      "source": "Phase 1 authored hybrid raster"
+    }
+  },
+  "roles": {
+    "link": {
+      "functional_asset": "hand",
+      "anchor": [
+        20,
+        10
+      ]
+    }
+  }
+}

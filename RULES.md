@@ -29,7 +29,7 @@ TypeScript strict, Python typing cho domain/public API, tên rõ ràng, module n
 
 Busy/Working/Link mặc định 12 frame, 48×48, 6 jiffies/frame. Static functional layer không dịch/chuyển hình; Working arrow, Link hand và hotspot cố định. Motion theo concept, đảm bảo anchor nối vật lý, seam loop tự nhiên, không duplicate endpoint vô cớ. Kiểm tra tất cả frame.
 
-RIFF/ACON, anih, LIST/fram, internal CUR 32-bit BGRA DIB, không PNG embedded theo profile dự án. Không xuất CUR độc lập. Không lặp lỗi `Invalid CUR bitmap header or stride` hoặc `ANI playback without a sequence must visit each frame`. **Không chốt profile AND mask 288 byte theo tài liệu cũ nếu chưa xác minh**: DWORD-aligned stride 8 cho width 48 cho 384 byte; phải spike với validator và Windows fixtures (ARCHITECTURE §7). Nếu không tương thích, dừng gate ANI, báo rõ, không tự sửa server cũ. Preview decode frame phát đầu tiên, so pixel. Test round-trip bằng decoder độc lập, malformed fixtures, actual validator nếu có. Không tuyên bố đã test Windows/Admin khi chưa làm.
+RIFF/ACON, anih, LIST/fram, internal CUR 32-bit BGRA DIB, không PNG embedded theo profile dự án. Không xuất CUR độc lập. Không lặp lỗi `Invalid CUR bitmap header or stride` hoặc `ANI playback without a sequence must visit each frame`. Profile POC đã duyệt dùng DWORD-aligned stride 8, AND 384 byte và biSizeImage 9600 tại width 48. Loại quy cách legacy 288/9504 (ARCHITECTURE §7). Nếu không tương thích, dừng gate ANI, báo rõ, không tự sửa server cũ. Preview decode frame phát đầu tiên, so pixel. Test round-trip bằng decoder độc lập, malformed fixtures, actual validator nếu có. Không tuyên bố đã test Windows/Admin khi chưa làm.
 
 ## 7. Quy tắc UI
 
@@ -46,3 +46,7 @@ Code chạy được; test đúng scope pass có log; artifact thật được k
 ## Cập nhật theo phê duyệt Phase 0
 
 Codex sở hữu backend, engine, ANI, QC, export và điều phối API. Antigravity sở hữu frontend và Design System. Hai Agent ghi task/file đang giữ trong handoff trước khi sửa vùng chung, phối hợp trước khi sửa cùng file và không ghi đè công việc bên kia. Contract production cần đồng thuận. Technical Spike nằm ở spikes/, POC cần gate riêng, production cần gate POC.
+
+## Backend First Development
+
+Backend First Development. Dùng CLI hoặc test harness chạy workflow với engine/API thật. Tách gate Internal Decoder, Windows Load Test, Windows Playback Test, Cursor Studio Validator và Cursor Studio Full Import Test. Packaging không chặn backend độc lập. Duyệt spike trước POC và duyệt POC trước production. Codex sở hữu backend/core, Antigravity sở hữu frontend production sau nghiệm thu backend.

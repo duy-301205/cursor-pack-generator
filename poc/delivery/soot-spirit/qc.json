@@ -1,0 +1,86 @@
+{
+  "technical": "passed",
+  "art_review": "pending",
+  "roles": {
+    "link": {
+      "alpha_bounds": [
+        7,
+        3,
+        43,
+        43
+      ],
+      "functional_bounds": [
+        9,
+        5,
+        41,
+        41
+      ],
+      "visual_mass": 649.33,
+      "functional_mass": 649.33,
+      "hotspot": [
+        19,
+        6
+      ]
+    },
+    "alternate": {
+      "alpha_bounds": [
+        7,
+        3,
+        41,
+        44
+      ],
+      "functional_bounds": [
+        10,
+        5,
+        38,
+        41
+      ],
+      "visual_mass": 514.33,
+      "functional_mass": 514.33,
+      "hotspot": [
+        24,
+        6
+      ]
+    },
+    "location": {
+      "alpha_bounds": [
+        7,
+        3,
+        41,
+        45
+      ],
+      "functional_bounds": [
+        10,
+        6,
+        38,
+        42
+      ],
+      "visual_mass": 714.72,
+      "functional_mass": 714.72,
+      "hotspot": [
+        24,
+        41
+      ]
+    },
+    "person": {
+      "alpha_bounds": [
+        9,
+        3,
+        39,
+        45
+      ],
+      "functional_bounds": [
+        12,
+        6,
+        36,
+        42
+      ],
+      "visual_mass": 539.76,
+      "functional_mass": 539.76,
+      "hotspot": [
+        24,
+        41
+      ]
+    }
+  }
+}

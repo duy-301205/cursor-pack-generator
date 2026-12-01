@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "scope": "phase1_poc",
+  "slug": "maple-leaf",
+  "roles": {
+    "pointer": {
+      "hotspot": [
+        8,
+        6
+      ],
+      "png": "maple-leaf-pointer-48.png",
+      "normalization_scale": 0.9342105263157895,
+      "source": "configured-generation"
+    },
+    "precision": {
+      "hotspot": [
+        24,
+        24
+      ],
+      "png": "maple-leaf-precision-48.png",
+      "normalization_scale": 1.0277777777777777,
+      "source": "configured-generation"
+    },
+    "text": {
+      "hotspot": [
+        24,
+        24
+      ],
+      "png": "maple-leaf-text-48.png",
+      "normalization_scale": 0.9342105263157895,
+      "source": "configured-generation"
+    },
+    "link": {
+      "hotspot": [
+        19,
+        6
+      ],
+      "png": "maple-leaf-link-48.png",
+      "normalization_scale": 0.9342105263157895,
+      "source": "configured-generation"
+    },
+    "resize_horizontal": {
+      "hotspot": [
+        24,
+        24
+      ],
+      "png": "maple-leaf-resize_horizontal-48.png",
+      "normalization_scale": 0.9861111111111112,
+      "source": "configured-generation"
+    },
+    "busy": {
+      "hotspot": [
+        24,
+        24
+      ],
+      "png": "maple-leaf-busy-48.png",
+      "normalization_scale": 1.0,
+      "source": "configured-generation"
+    },
+    "working": {
+      "hotspot": [
+        5,
+        6
+      ],
+      "png": "maple-leaf-working-48.png",
+      "normalization_scale": 1.0,
+      "source": "configured-generation"
+    }
+  },
+  "sha256": {
+    "busy-functional-mask.png": "7415045ff64e89671101b8f19b792564772b8d7dd0c5bbc43fdaa98790a49cd3",
+    "comparison-48.png": "bbd9e71ff05431490affd111cee140ce78c7c99bbfdfc616d127b5ecb7cffb09",
+    "comparison-4x.png": "937133e96e9a34a44e610764814bb10b7b2468f8567073d7a1dd6832f5e306b8",
+    "design-spec.json": "34d587459ed0769acc6b07d08010de6a34afbfedabc3dd66b267b8f15e25ee84",
+    "hotspots-4x.png": "a43e7d8b7157e6273f4fd2bbc873c7dec5e27ad36bd0cd0a74867cd194834d7e",
+    "link-functional-mask.png": "6d2b080f29cf78bfa052d4bc2dbc295a8ceafa0d1192da64c86f28de26ce5b82",
+    "maple-leaf-busy-48.png": "eaf0f18886cf29b50dfbd23dee383913039401767407a92a5491d2fb49d876ea",
+    "maple-leaf-link-48.png": "5b8cc1e946cecfb2588816e25fc447f5792836e761930e8cefb8fe0626b8f34e",
+    "maple-leaf-pointer-48.png": "03e3b47adb18aefe451010953ebdedbd76830a6a6598ee4540aebe89838fbab1",
+    "maple-leaf-precision-48.png": "d4e8ab12f1b204cf675b59556252c10cbf9f4bd9b3fea1524b97f5a013061a1f",
+    "maple-leaf-resize_horizontal-48.png": "d2f1832f7789939c5b3753801911d390fc0e43d5d7c6b1987d10be88108cae12",
+    "maple-leaf-text-48.png": "df2496848ffce6594d1c1e95a064981a010fc8a556c7ab32f4f4086b5a7b7344",
+    "maple-leaf-working-48.png": "0a41a9b8cb30692cdd03fe65b8655ef5588dbdf5a942673d236f9a775aa69d5f",
+    "pointer-functional-mask.png": "e49249eae733b99d235b5ecd24b65d414167352138e8cc145e94ebe68137c771",
+    "precision-functional-mask.png": "128187c667e1af7503ee4529dbd2d42c3dc2b7b32cd47aa3ec7e618a43e8e321",
+    "qc.json": "6c4dbce968cd22797082437d9c9f5cafc7d86a48e896bd9e15204985ad0fc232",
+    "resize_horizontal-functional-mask.png": "beae06b8cec94de154abc79fe11b5707216cb184ed97c3a8aedc67761cfa2841",
+    "role-overrides.json": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+    "role-plans.json": "6d0efa7a926bc879b8a9019efd8e37f634c111c9490f861c5801cebf3c724915",
+    "silhouettes-48.png": "f555a06fb82a4c3ba95161d422a8a6ced26f03b0de993f70375c989cc024d9a9",
+    "text-functional-mask.png": "6abebad549debff4d98df1e17ee4422e9b2694d11dca182585bf43fac361a3c5",
+    "working-functional-mask.png": "5419d828b0e1a5ae480f1e4ca7ad652dc4e465af53990544f30b09d2b520adb8"
+  }
+}

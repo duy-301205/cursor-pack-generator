@@ -1,0 +1,9 @@
+maple-leaf-busy-prototype.ani: LoadImageW and hotspot (24, 24) pass
+maple-leaf-working-prototype.ani: LoadImageW and hotspot (5, 6) pass
+midnight-smoke-working-prototype.ani: LoadImageW and hotspot (5, 6) pass
+E:\cursor-pack-generator\engine\delivery\maple-leaf-r1\maple-leaf-busy-prototype.ani: 12 steps x 2 backgrounds; max RGB delta 1
+E:\cursor-pack-generator\engine\delivery\maple-leaf-r1\maple-leaf-working-prototype.ani: 12 steps x 2 backgrounds; max RGB delta 1
+E:\cursor-pack-generator\engine\delivery\midnight-smoke-r1\midnight-smoke-working-prototype.ani: 12 steps x 2 backgrounds; max RGB delta 1
+maple-leaf-busy-prototype.ani Cursor Studio validator and first playback frame pass
+maple-leaf-working-prototype.ani Cursor Studio validator and first playback frame pass
+midnight-smoke-working-prototype.ani Cursor Studio validator and first playback frame pass

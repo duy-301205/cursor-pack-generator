@@ -1,0 +1,567 @@
+{
+  "technical": "passed",
+  "visual_approval": "pending",
+  "roles": {
+    "pointer": {
+      "main_bounds": [
+        6,
+        4,
+        32,
+        42
+      ],
+      "alpha_bounds": [
+        6,
+        4,
+        32,
+        42
+      ],
+      "functional_mass": 652.0,
+      "visual_mass": 652.0,
+      "decorative_mass": 0,
+      "stroke_proxy": 17.16,
+      "hotspot": [
+        7,
+        5
+      ],
+      "minimum_padding": 4,
+      "files": {
+        "png": "arcade-signal-pointer-48.png",
+        "mask": "pointer-functional-mask.png",
+        "hotspot": [
+          7,
+          5
+        ],
+        "strategy": "procedural",
+        "family": "pixel"
+      }
+    },
+    "help": {
+      "main_bounds": [
+        6,
+        4,
+        29,
+        37
+      ],
+      "alpha_bounds": [
+        6,
+        4,
+        43,
+        37
+      ],
+      "functional_mass": 507.0,
+      "visual_mass": 621.0,
+      "decorative_mass": 114.0,
+      "stroke_proxy": 15.36,
+      "hotspot": [
+        7,
+        5
+      ],
+      "minimum_padding": 4,
+      "files": {
+        "png": "arcade-signal-help-48.png",
+        "mask": "help-functional-mask.png",
+        "hotspot": [
+          7,
+          5
+        ],
+        "strategy": "procedural",
+        "family": "pixel"
+      }
+    },
+    "working": {
+      "main_bounds": [
+        6,
+        4,
+        30,
+        40
+      ],
+      "alpha_bounds": [
+        6,
+        4,
+        43,
+        40
+      ],
+      "functional_mass": 584.0,
+      "visual_mass": 648.0,
+      "decorative_mass": 64.0,
+      "stroke_proxy": 16.22,
+      "hotspot": [
+        7,
+        5
+      ],
+      "minimum_padding": 4,
+      "files": {
+        "png": "arcade-signal-working-48.png",
+        "mask": "working-functional-mask.png",
+        "hotspot": [
+          7,
+          5
+        ],
+        "strategy": "procedural",
+        "family": "pixel"
+      }
+    },
+    "busy": {
+      "main_bounds": [
+        19,
+        19,
+        29,
+        29
+      ],
+      "alpha_bounds": [
+        12,
+        12,
+        36,
+        36
+      ],
+      "functional_mass": 76.0,
+      "visual_mass": 140.0,
+      "decorative_mass": 64.0,
+      "stroke_proxy": 7.6,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 12,
+      "files": {
+        "png": "arcade-signal-busy-48.png",
+        "mask": "busy-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "pixel"
+      }
+    },
+    "precision": {
+      "main_bounds": [
+        6,
+        6,
+        42,
+        42
+      ],
+      "alpha_bounds": [
+        6,
+        6,
+        42,
+        42
+      ],
+      "functional_mass": 280.0,
+      "visual_mass": 280.0,
+      "decorative_mass": 0,
+      "stroke_proxy": 7.78,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 6,
+      "files": {
+        "png": "arcade-signal-precision-48.png",
+        "mask": "precision-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "pixel"
+      }
+    },
+    "text": {
+      "main_bounds": [
+        11,
+        5,
+        37,
+        43
+      ],
+      "alpha_bounds": [
+        11,
+        5,
+        37,
+        43
+      ],
+      "functional_mass": 520.0,
+      "visual_mass": 520.0,
+      "decorative_mass": 0,
+      "stroke_proxy": 13.68,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 5,
+      "files": {
+        "png": "arcade-signal-text-48.png",
+        "mask": "text-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "pixel"
+      }
+    },
+    "handwriting": {
+      "main_bounds": [
+        7,
+        7,
+        41,
+        41
+      ],
+      "alpha_bounds": [
+        7,
+        7,
+        41,
+        41
+      ],
+      "functional_mass": 515.0,
+      "visual_mass": 515.0,
+      "decorative_mass": 0,
+      "stroke_proxy": 15.15,
+      "hotspot": [
+        8,
+        40
+      ],
+      "minimum_padding": 7,
+      "files": {
+        "png": "arcade-signal-handwriting-48.png",
+        "mask": "handwriting-functional-mask.png",
+        "hotspot": [
+          8,
+          40
+        ],
+        "strategy": "procedural",
+        "family": "pixel"
+      }
+    },
+    "unavailable": {
+      "main_bounds": [
+        5,
+        5,
+        43,
+        43
+      ],
+      "alpha_bounds": [
+        5,
+        5,
+        43,
+        43
+      ],
+      "functional_mass": 856.0,
+      "visual_mass": 856.0,
+      "decorative_mass": 0,
+      "stroke_proxy": 22.53,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 5,
+      "files": {
+        "png": "arcade-signal-unavailable-48.png",
+        "mask": "unavailable-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "pixel"
+      }
+    },
+    "resize_vertical": {
+      "main_bounds": [
+        13,
+        3,
+        35,
+        45
+      ],
+      "alpha_bounds": [
+        13,
+        3,
+        35,
+        45
+      ],
+      "functional_mass": 524.0,
+      "visual_mass": 524.0,
+      "decorative_mass": 0,
+      "stroke_proxy": 12.48,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 3,
+      "files": {
+        "png": "arcade-signal-resize_vertical-48.png",
+        "mask": "resize_vertical-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "pixel"
+      }
+    },
+    "resize_horizontal": {
+      "main_bounds": [
+        3,
+        13,
+        45,
+        35
+      ],
+      "alpha_bounds": [
+        3,
+        13,
+        45,
+        35
+      ],
+      "functional_mass": 524.0,
+      "visual_mass": 524.0,
+      "decorative_mass": 0,
+      "stroke_proxy": 12.48,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 3,
+      "files": {
+        "png": "arcade-signal-resize_horizontal-48.png",
+        "mask": "resize_horizontal-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "pixel"
+      }
+    },
+    "resize_diagonal_nwse": {
+      "main_bounds": [
+        9,
+        9,
+        39,
+        39
+      ],
+      "alpha_bounds": [
+        9,
+        9,
+        39,
+        39
+      ],
+      "functional_mass": 534.0,
+      "visual_mass": 534.0,
+      "decorative_mass": 0,
+      "stroke_proxy": 17.8,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 9,
+      "files": {
+        "png": "arcade-signal-resize_diagonal_nwse-48.png",
+        "mask": "resize_diagonal_nwse-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "pixel"
+      }
+    },
+    "resize_diagonal_nesw": {
+      "main_bounds": [
+        9,
+        9,
+        39,
+        39
+      ],
+      "alpha_bounds": [
+        9,
+        9,
+        39,
+        39
+      ],
+      "functional_mass": 534.0,
+      "visual_mass": 534.0,
+      "decorative_mass": 0,
+      "stroke_proxy": 17.8,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 9,
+      "files": {
+        "png": "arcade-signal-resize_diagonal_nesw-48.png",
+        "mask": "resize_diagonal_nesw-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "pixel"
+      }
+    },
+    "move": {
+      "main_bounds": [
+        3,
+        3,
+        45,
+        45
+      ],
+      "alpha_bounds": [
+        3,
+        3,
+        45,
+        45
+      ],
+      "functional_mass": 829.0,
+      "visual_mass": 829.0,
+      "decorative_mass": 0,
+      "stroke_proxy": 19.74,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 3,
+      "files": {
+        "png": "arcade-signal-move-48.png",
+        "mask": "move-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "pixel"
+      }
+    },
+    "alternate": {
+      "main_bounds": [
+        11,
+        5,
+        37,
+        41
+      ],
+      "alpha_bounds": [
+        11,
+        5,
+        37,
+        41
+      ],
+      "functional_mass": 464.0,
+      "visual_mass": 464.0,
+      "decorative_mass": 0,
+      "stroke_proxy": 12.89,
+      "hotspot": [
+        24,
+        6
+      ],
+      "minimum_padding": 5,
+      "files": {
+        "png": "arcade-signal-alternate-48.png",
+        "mask": "alternate-functional-mask.png",
+        "hotspot": [
+          24,
+          6
+        ],
+        "strategy": "procedural",
+        "family": "pixel"
+      }
+    },
+    "link": {
+      "main_bounds": [
+        7,
+        3,
+        41,
+        41
+      ],
+      "alpha_bounds": [
+        7,
+        3,
+        41,
+        41
+      ],
+      "functional_mass": 771.0,
+      "visual_mass": 771.0,
+      "decorative_mass": 0,
+      "stroke_proxy": 20.29,
+      "hotspot": [
+        20,
+        4
+      ],
+      "minimum_padding": 3,
+      "files": {
+        "png": "arcade-signal-link-48.png",
+        "mask": "link-functional-mask.png",
+        "hotspot": [
+          20,
+          4
+        ],
+        "strategy": "hybrid",
+        "family": "pixel"
+      }
+    },
+    "location": {
+      "main_bounds": [
+        6,
+        4,
+        30,
+        35
+      ],
+      "alpha_bounds": [
+        6,
+        4,
+        43,
+        41
+      ],
+      "functional_mass": 455.0,
+      "visual_mass": 605.0,
+      "decorative_mass": 150.0,
+      "stroke_proxy": 14.68,
+      "hotspot": [
+        15,
+        5
+      ],
+      "minimum_padding": 4,
+      "files": {
+        "png": "arcade-signal-location-48.png",
+        "mask": "location-functional-mask.png",
+        "hotspot": [
+          15,
+          5
+        ],
+        "strategy": "procedural",
+        "family": "pixel"
+      }
+    },
+    "person": {
+      "main_bounds": [
+        6,
+        4,
+        30,
+        35
+      ],
+      "alpha_bounds": [
+        6,
+        4,
+        44,
+        38
+      ],
+      "functional_mass": 455.0,
+      "visual_mass": 602.0,
+      "decorative_mass": 147.0,
+      "stroke_proxy": 14.68,
+      "hotspot": [
+        15,
+        5
+      ],
+      "minimum_padding": 4,
+      "files": {
+        "png": "arcade-signal-person-48.png",
+        "mask": "person-functional-mask.png",
+        "hotspot": [
+          15,
+          5
+        ],
+        "strategy": "procedural",
+        "family": "pixel"
+      }
+    }
+  }
+}

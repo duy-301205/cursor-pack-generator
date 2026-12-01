@@ -1,0 +1,39 @@
+{
+  "technical": "passed",
+  "art_review": "pending",
+  "roles": {
+    "working": {
+      "alpha_bounds": [
+        1,
+        2,
+        42,
+        46
+      ],
+      "functional_bounds": [
+        4,
+        5,
+        34,
+        43
+      ],
+      "visual_mass": 642.31,
+      "functional_mass": 618.13,
+      "hotspot": [
+        5,
+        6
+      ],
+      "cycle_pixel_deltas": [
+        29218,
+        25757,
+        23239,
+        24291,
+        34742,
+        46882,
+        49556,
+        30590,
+        26124,
+        26643
+      ],
+      "seam_review": "within_internal_range"
+    }
+  }
+}

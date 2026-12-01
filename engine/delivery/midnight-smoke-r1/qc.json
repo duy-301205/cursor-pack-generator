@@ -1,0 +1,570 @@
+{
+  "technical": "passed",
+  "visual_approval": "pending",
+  "roles": {
+    "pointer": {
+      "main_bounds": [
+        6,
+        4,
+        36,
+        42
+      ],
+      "alpha_bounds": [
+        4,
+        2,
+        38,
+        44
+      ],
+      "functional_mass": 580.3,
+      "visual_mass": 580.3,
+      "decorative_mass": 0,
+      "stroke_proxy": 15.27,
+      "hotspot": [
+        8,
+        6
+      ],
+      "minimum_padding": 2,
+      "files": {
+        "png": "midnight-smoke-pointer-48.png",
+        "mask": "pointer-functional-mask.png",
+        "hotspot": [
+          8,
+          6
+        ],
+        "strategy": "procedural",
+        "family": "flowing"
+      }
+    },
+    "help": {
+      "main_bounds": [
+        6,
+        4,
+        32,
+        37
+      ],
+      "alpha_bounds": [
+        3,
+        1,
+        46,
+        40
+      ],
+      "functional_mass": 476.02,
+      "visual_mass": 595.22,
+      "decorative_mass": 119.2,
+      "stroke_proxy": 14.42,
+      "hotspot": [
+        7,
+        5
+      ],
+      "minimum_padding": 1,
+      "files": {
+        "png": "midnight-smoke-help-48.png",
+        "mask": "help-functional-mask.png",
+        "hotspot": [
+          7,
+          5
+        ],
+        "strategy": "procedural",
+        "family": "flowing"
+      }
+    },
+    "working": {
+      "main_bounds": [
+        4,
+        5,
+        34,
+        43
+      ],
+      "alpha_bounds": [
+        1,
+        2,
+        46,
+        46
+      ],
+      "functional_mass": 618.13,
+      "visual_mass": 698.15,
+      "decorative_mass": 80.02,
+      "stroke_proxy": 16.27,
+      "hotspot": [
+        5,
+        6
+      ],
+      "minimum_padding": 1,
+      "files": {
+        "png": "midnight-smoke-working-48.png",
+        "mask": "working-functional-mask.png",
+        "hotspot": [
+          5,
+          6
+        ],
+        "strategy": "procedural",
+        "family": "flowing",
+        "ani": "midnight-smoke-working-prototype.ani",
+        "preview": "working-preview.png",
+        "animation_status": "prototype"
+      }
+    },
+    "busy": {
+      "main_bounds": [
+        19,
+        19,
+        29,
+        29
+      ],
+      "alpha_bounds": [
+        7,
+        9,
+        39,
+        41
+      ],
+      "functional_mass": 90.02,
+      "visual_mass": 230.3,
+      "decorative_mass": 140.29,
+      "stroke_proxy": 9.0,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 7,
+      "files": {
+        "png": "midnight-smoke-busy-48.png",
+        "mask": "busy-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "flowing"
+      }
+    },
+    "precision": {
+      "main_bounds": [
+        5,
+        5,
+        43,
+        43
+      ],
+      "alpha_bounds": [
+        3,
+        3,
+        45,
+        45
+      ],
+      "functional_mass": 270.06,
+      "visual_mass": 270.06,
+      "decorative_mass": 0,
+      "stroke_proxy": 7.11,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 3,
+      "files": {
+        "png": "midnight-smoke-precision-48.png",
+        "mask": "precision-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "flowing"
+      }
+    },
+    "text": {
+      "main_bounds": [
+        10,
+        5,
+        38,
+        43
+      ],
+      "alpha_bounds": [
+        7,
+        3,
+        40,
+        45
+      ],
+      "functional_mass": 505.22,
+      "visual_mass": 505.22,
+      "decorative_mass": 0,
+      "stroke_proxy": 13.3,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 3,
+      "files": {
+        "png": "midnight-smoke-text-48.png",
+        "mask": "text-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "flowing"
+      }
+    },
+    "handwriting": {
+      "main_bounds": [
+        9,
+        5,
+        43,
+        41
+      ],
+      "alpha_bounds": [
+        6,
+        3,
+        45,
+        43
+      ],
+      "functional_mass": 567.96,
+      "visual_mass": 567.96,
+      "decorative_mass": 0,
+      "stroke_proxy": 15.78,
+      "hotspot": [
+        10,
+        39
+      ],
+      "minimum_padding": 3,
+      "files": {
+        "png": "midnight-smoke-handwriting-48.png",
+        "mask": "handwriting-functional-mask.png",
+        "hotspot": [
+          10,
+          39
+        ],
+        "strategy": "procedural",
+        "family": "flowing"
+      }
+    },
+    "unavailable": {
+      "main_bounds": [
+        6,
+        6,
+        42,
+        42
+      ],
+      "alpha_bounds": [
+        3,
+        3,
+        45,
+        45
+      ],
+      "functional_mass": 815.5,
+      "visual_mass": 815.5,
+      "decorative_mass": 0,
+      "stroke_proxy": 22.65,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 3,
+      "files": {
+        "png": "midnight-smoke-unavailable-48.png",
+        "mask": "unavailable-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "flowing"
+      }
+    },
+    "resize_vertical": {
+      "main_bounds": [
+        14,
+        6,
+        34,
+        42
+      ],
+      "alpha_bounds": [
+        12,
+        4,
+        36,
+        44
+      ],
+      "functional_mass": 484.86,
+      "visual_mass": 484.86,
+      "decorative_mass": 0,
+      "stroke_proxy": 13.47,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 4,
+      "files": {
+        "png": "midnight-smoke-resize_vertical-48.png",
+        "mask": "resize_vertical-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "flowing"
+      }
+    },
+    "resize_horizontal": {
+      "main_bounds": [
+        6,
+        14,
+        42,
+        34
+      ],
+      "alpha_bounds": [
+        4,
+        12,
+        44,
+        36
+      ],
+      "functional_mass": 483.7,
+      "visual_mass": 483.7,
+      "decorative_mass": 0,
+      "stroke_proxy": 13.44,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 4,
+      "files": {
+        "png": "midnight-smoke-resize_horizontal-48.png",
+        "mask": "resize_horizontal-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "flowing"
+      }
+    },
+    "resize_diagonal_nwse": {
+      "main_bounds": [
+        9,
+        9,
+        39,
+        39
+      ],
+      "alpha_bounds": [
+        7,
+        7,
+        41,
+        41
+      ],
+      "functional_mass": 496.36,
+      "visual_mass": 496.36,
+      "decorative_mass": 0,
+      "stroke_proxy": 16.55,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 7,
+      "files": {
+        "png": "midnight-smoke-resize_diagonal_nwse-48.png",
+        "mask": "resize_diagonal_nwse-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "flowing"
+      }
+    },
+    "resize_diagonal_nesw": {
+      "main_bounds": [
+        9,
+        9,
+        39,
+        39
+      ],
+      "alpha_bounds": [
+        7,
+        7,
+        41,
+        41
+      ],
+      "functional_mass": 496.36,
+      "visual_mass": 496.36,
+      "decorative_mass": 0,
+      "stroke_proxy": 16.55,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 7,
+      "files": {
+        "png": "midnight-smoke-resize_diagonal_nesw-48.png",
+        "mask": "resize_diagonal_nesw-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "flowing"
+      }
+    },
+    "move": {
+      "main_bounds": [
+        6,
+        6,
+        42,
+        42
+      ],
+      "alpha_bounds": [
+        3,
+        3,
+        45,
+        45
+      ],
+      "functional_mass": 641.91,
+      "visual_mass": 641.91,
+      "decorative_mass": 0,
+      "stroke_proxy": 17.83,
+      "hotspot": [
+        24,
+        24
+      ],
+      "minimum_padding": 3,
+      "files": {
+        "png": "midnight-smoke-move-48.png",
+        "mask": "move-functional-mask.png",
+        "hotspot": [
+          24,
+          24
+        ],
+        "strategy": "procedural",
+        "family": "flowing"
+      }
+    },
+    "alternate": {
+      "main_bounds": [
+        10,
+        4,
+        38,
+        42
+      ],
+      "alpha_bounds": [
+        7,
+        2,
+        41,
+        44
+      ],
+      "functional_mass": 545.33,
+      "visual_mass": 545.33,
+      "decorative_mass": 0,
+      "stroke_proxy": 14.35,
+      "hotspot": [
+        24,
+        6
+      ],
+      "minimum_padding": 2,
+      "files": {
+        "png": "midnight-smoke-alternate-48.png",
+        "mask": "alternate-functional-mask.png",
+        "hotspot": [
+          24,
+          6
+        ],
+        "strategy": "procedural",
+        "family": "flowing"
+      }
+    },
+    "link": {
+      "main_bounds": [
+        9,
+        5,
+        41,
+        41
+      ],
+      "alpha_bounds": [
+        6,
+        2,
+        44,
+        44
+      ],
+      "functional_mass": 685.37,
+      "visual_mass": 685.37,
+      "decorative_mass": 0,
+      "stroke_proxy": 19.04,
+      "hotspot": [
+        20,
+        6
+      ],
+      "minimum_padding": 2,
+      "files": {
+        "png": "midnight-smoke-link-48.png",
+        "mask": "link-functional-mask.png",
+        "hotspot": [
+          20,
+          6
+        ],
+        "strategy": "procedural",
+        "family": "flowing"
+      }
+    },
+    "location": {
+      "main_bounds": [
+        7,
+        5,
+        30,
+        36
+      ],
+      "alpha_bounds": [
+        4,
+        3,
+        46,
+        44
+      ],
+      "functional_mass": 432.51,
+      "visual_mass": 585.44,
+      "decorative_mass": 152.94,
+      "stroke_proxy": 13.95,
+      "hotspot": [
+        15,
+        6
+      ],
+      "minimum_padding": 2,
+      "files": {
+        "png": "midnight-smoke-location-48.png",
+        "mask": "location-functional-mask.png",
+        "hotspot": [
+          15,
+          6
+        ],
+        "strategy": "procedural",
+        "family": "flowing"
+      }
+    },
+    "person": {
+      "main_bounds": [
+        7,
+        5,
+        30,
+        36
+      ],
+      "alpha_bounds": [
+        4,
+        3,
+        47,
+        41
+      ],
+      "functional_mass": 432.51,
+      "visual_mass": 583.6,
+      "decorative_mass": 151.09,
+      "stroke_proxy": 13.95,
+      "hotspot": [
+        15,
+        6
+      ],
+      "minimum_padding": 1,
+      "files": {
+        "png": "midnight-smoke-person-48.png",
+        "mask": "person-functional-mask.png",
+        "hotspot": [
+          15,
+          6
+        ],
+        "strategy": "procedural",
+        "family": "flowing"
+      }
+    }
+  }
+}

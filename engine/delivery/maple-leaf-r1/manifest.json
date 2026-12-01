@@ -1,0 +1,272 @@
+{
+  "schema_version": 2,
+  "scope": "phase2",
+  "revision": "r1",
+  "slug": "maple-leaf",
+  "roles": {
+    "pointer": {
+      "png": "maple-leaf-pointer-48.png",
+      "mask": "pointer-functional-mask.png",
+      "hotspot": [
+        8,
+        6
+      ],
+      "strategy": "procedural",
+      "family": "leaf"
+    },
+    "help": {
+      "png": "maple-leaf-help-48.png",
+      "mask": "help-functional-mask.png",
+      "hotspot": [
+        7,
+        5
+      ],
+      "strategy": "procedural",
+      "family": "leaf"
+    },
+    "working": {
+      "png": "maple-leaf-working-48.png",
+      "mask": "working-functional-mask.png",
+      "hotspot": [
+        5,
+        6
+      ],
+      "strategy": "procedural",
+      "family": "leaf",
+      "ani": "maple-leaf-working-prototype.ani",
+      "preview": "working-preview.png",
+      "animation_status": "prototype"
+    },
+    "busy": {
+      "png": "maple-leaf-busy-48.png",
+      "mask": "busy-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "leaf",
+      "ani": "maple-leaf-busy-prototype.ani",
+      "preview": "busy-preview.png",
+      "animation_status": "prototype"
+    },
+    "precision": {
+      "png": "maple-leaf-precision-48.png",
+      "mask": "precision-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "leaf"
+    },
+    "text": {
+      "png": "maple-leaf-text-48.png",
+      "mask": "text-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "leaf"
+    },
+    "handwriting": {
+      "png": "maple-leaf-handwriting-48.png",
+      "mask": "handwriting-functional-mask.png",
+      "hotspot": [
+        10,
+        39
+      ],
+      "strategy": "procedural",
+      "family": "leaf"
+    },
+    "unavailable": {
+      "png": "maple-leaf-unavailable-48.png",
+      "mask": "unavailable-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "leaf"
+    },
+    "resize_vertical": {
+      "png": "maple-leaf-resize_vertical-48.png",
+      "mask": "resize_vertical-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "leaf"
+    },
+    "resize_horizontal": {
+      "png": "maple-leaf-resize_horizontal-48.png",
+      "mask": "resize_horizontal-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "leaf"
+    },
+    "resize_diagonal_nwse": {
+      "png": "maple-leaf-resize_diagonal_nwse-48.png",
+      "mask": "resize_diagonal_nwse-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "leaf"
+    },
+    "resize_diagonal_nesw": {
+      "png": "maple-leaf-resize_diagonal_nesw-48.png",
+      "mask": "resize_diagonal_nesw-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "leaf"
+    },
+    "move": {
+      "png": "maple-leaf-move-48.png",
+      "mask": "move-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "leaf"
+    },
+    "alternate": {
+      "png": "maple-leaf-alternate-48.png",
+      "mask": "alternate-functional-mask.png",
+      "hotspot": [
+        24,
+        6
+      ],
+      "strategy": "procedural",
+      "family": "leaf"
+    },
+    "link": {
+      "png": "maple-leaf-link-48.png",
+      "mask": "link-functional-mask.png",
+      "hotspot": [
+        20,
+        6
+      ],
+      "strategy": "procedural",
+      "family": "leaf"
+    },
+    "location": {
+      "png": "maple-leaf-location-48.png",
+      "mask": "location-functional-mask.png",
+      "hotspot": [
+        15,
+        6
+      ],
+      "strategy": "procedural",
+      "family": "leaf"
+    },
+    "person": {
+      "png": "maple-leaf-person-48.png",
+      "mask": "person-functional-mask.png",
+      "hotspot": [
+        15,
+        6
+      ],
+      "strategy": "procedural",
+      "family": "leaf"
+    }
+  },
+  "requested": [
+    "pointer",
+    "help",
+    "working",
+    "busy",
+    "precision",
+    "text",
+    "handwriting",
+    "unavailable",
+    "resize_vertical",
+    "resize_horizontal",
+    "resize_diagonal_nwse",
+    "resize_diagonal_nesw",
+    "move",
+    "alternate",
+    "link",
+    "location",
+    "person"
+  ],
+  "skipped_locked": [],
+  "visual_approval": "pending",
+  "sha256": {
+    "alternate-functional-mask.png": "6cc92d40b4602261bd287fba103e590c86730bf51c491f3a53babc775e98b063",
+    "alternate-scene.json": "283488aa9fe0a65eea09405318328c86ba9e55da1df89772d0ba1522399ca8c8",
+    "busy-frames.png": "714513ca7f3dd8977c154027b886d819e5270f02ab2176364614dfbf51978c2b",
+    "busy-functional-mask.png": "7415045ff64e89671101b8f19b792564772b8d7dd0c5bbc43fdaa98790a49cd3",
+    "busy-preview.png": "a2b8fa13effecb30b345959e44454303585f0d8d20913051ce991923deb86521",
+    "busy-scene.json": "213627cdfeecafd2b6f0331748ce2b9a107fd2472862a394ea0c50c6d5a70e47",
+    "comparison-48.png": "ef95460e4db59b5be3782fe9bacccb98067e068424b8cb5ce34b30eff7c79d47",
+    "comparison-4x.png": "36c01b356ebe2b58368679b300cd8c4a94738377b7c1c14f91f49d9355b41f2f",
+    "design-spec.json": "ac74f16e354314e37075de4a9bd8cb2a532d11a743568aa4705f188b00c3bf2d",
+    "handwriting-functional-mask.png": "53fd2a8ec0b93f75a0f041ef922ea3cc9d51c3e6f68fe5f84b6f8912e8c4c98e",
+    "handwriting-scene.json": "eba15392ca0cdd2517bf9f87c9850786f9c55c0b2edbfa517ee017686dec8b66",
+    "help-functional-mask.png": "ecaa5ca1ba2af8d8c51bd13144e7d991080ded267337b6947475fe57ce061a20",
+    "help-scene.json": "262ca0d25705bba5fb5ad1fc7b3dae18294ef193185db1c01255fc9a1ac80046",
+    "hotspots-4x.png": "2b302f0423433c711a92811adbb694e3ab90e8b2e350c89ce188af764d2552ed",
+    "inputs/concept.json": "efa06be23d27a6882528608725ee397112cc3f077800b2513a9cd1039bddc992",
+    "link-functional-mask.png": "6f70887eb7e530172e011979586b4e7ec1707e70d94e020e6526d0fd4df794a6",
+    "link-scene.json": "f97d9605a15b574ac58c6140ec19fbcbd114f1f29e1c4658fee1acd8dffabfc7",
+    "location-functional-mask.png": "f183f66ac03d8370fbe5d217e229a3756dcc17938af898dc9543a92db3585160",
+    "location-scene.json": "b52b843eb81d1f5662697a3aa560e61739e38cf5cba709bf06e1df9da3aca6d4",
+    "maple-leaf-alternate-48.png": "4f2639bd860f3ea9dd385bf6ff47a226ba0253be38cf9efca67a363a9b6fa694",
+    "maple-leaf-busy-48.png": "a2b8fa13effecb30b345959e44454303585f0d8d20913051ce991923deb86521",
+    "maple-leaf-busy-prototype.ani": "72bd889e43c272e857c803ade01142baaf8b828e129aaed0eb710bf3d61df64a",
+    "maple-leaf-handwriting-48.png": "ac5b52700a92c82a4fca86f65e0a79d5877a9c98346efb07cf892f202c504cfc",
+    "maple-leaf-help-48.png": "385e86f1a03fdc991edd1e13ab7c159f1fe2ff5a924d7efde4a44bd934aadb41",
+    "maple-leaf-link-48.png": "84d92331dd02ad3658722cf4ece5393dbdf2eae86ab66059aee65182ac597707",
+    "maple-leaf-location-48.png": "c0208b466028c94faabe14e8975139a4a3a2c002ceca8d89e636bc877e7f4d32",
+    "maple-leaf-move-48.png": "f2552030ce425770b5fbbcfcd343d097776c8d3a01d22885dad4eef65575c852",
+    "maple-leaf-person-48.png": "bd5e2239d0b2d213c2808e0ea317256bcac289913e3ca8525cda15e05b472d91",
+    "maple-leaf-pointer-48.png": "307e0a16880d72da9b5c83469931d7fb86debae43b6e1b44145906479b603185",
+    "maple-leaf-precision-48.png": "7250f46c82c6cf05d2ee2ad59fea1578ccfa19bed972613bb3d959a0683fa824",
+    "maple-leaf-resize_diagonal_nesw-48.png": "2430f06047a60ed657e8f33250eb6cbb8221afc750033ef2ebf4cba3663b08a7",
+    "maple-leaf-resize_diagonal_nwse-48.png": "b3294c2386196c9a0bf2821625502d7dece5ed90ee9d8367c9a3eb123daebde3",
+    "maple-leaf-resize_horizontal-48.png": "3731f7bca1d967f23f048d3c660e433209153f01af6cbb5a74d848ac26bbe8ec",
+    "maple-leaf-resize_vertical-48.png": "0399c2810dec4d9cb44a3953a3a637dbbd4de1f5b47da795d3fa2a628dfd7dd1",
+    "maple-leaf-text-48.png": "93a3442581bbae0443d642cba918acfe058c2a5c69746e402ad5ed60dc1c02ea",
+    "maple-leaf-unavailable-48.png": "8acb69c038c9b7b1d928784c5df06ea30ab3ef1e8ba5c4a182990a74a68a8608",
+    "maple-leaf-working-48.png": "e2d5c29460df5e94be08a38cd595f5a3a97b0f76178a887562966d0a5e580536",
+    "maple-leaf-working-prototype.ani": "cd9cec1f29ed216c5684de0db83ffee3c29754cbd57a222967a7d6c40d04b908",
+    "move-functional-mask.png": "3e82458945ea3ba72f62f074fb0bbc94ac4eb45f094870f52e7cd06bde62b1c3",
+    "move-scene.json": "3d499fdcf41bbd938113f9cf338df7773c68b3191b9b33ed82426c9a66e75bf9",
+    "person-functional-mask.png": "f183f66ac03d8370fbe5d217e229a3756dcc17938af898dc9543a92db3585160",
+    "person-scene.json": "fc36e91f73a1a193bce73322405f919bf50164aa42142391b8561d02bca29956",
+    "pointer-functional-mask.png": "2d1c1e4e43ab9bc07af89fbfe0f97d696a8dc5533eb1820634c6aad35e3f89d3",
+    "pointer-scene.json": "7501edc00539b59bd7ba7b7030ba1b06463a92dc5721fee084273e514d84700c",
+    "precision-functional-mask.png": "715659f3da251063a081f3a083c2fa976bdd7e61ddda2f0ccb4735bbe28e96db",
+    "precision-scene.json": "5073ce8b35f0716b39d4345cce83f1f2b0b77865b88ad5e8884d1272ac62ca46",
+    "qc.json": "c6d5cba8092878c1a65bd0705efb76809fcb02d72d967dffcb5f3210c287d25f",
+    "resize_diagonal_nesw-functional-mask.png": "9edc2dc3029bfb4fd6624376f619457b8083504bf695fa0012933d3b8d8ba92f",
+    "resize_diagonal_nesw-scene.json": "5eca7f9b01ac33a05c30ff2abef98160684b81c934c4bad7077fab80333ad2ab",
+    "resize_diagonal_nwse-functional-mask.png": "d3ec4094949b41505b0928f5815850b2e7b8fee6e3812515408038be333391ab",
+    "resize_diagonal_nwse-scene.json": "8474d5bd82cc2ec0472631e6994c9bf66f3f261f4619e8825fd6b6037c9d6396",
+    "resize_horizontal-functional-mask.png": "984d61ae2c0ffd89eb69266c5351003437325e917bed44563af68b6d9f4633fa",
+    "resize_horizontal-scene.json": "4e129b25eeafd1bd02375caa0a69c6cf055f7db1fa9746a1245aaf98c9dce752",
+    "resize_vertical-functional-mask.png": "bd7d8053794f0c4bee71971834596324067ba318d490ed31bcd5de1f18bdb6c7",
+    "resize_vertical-scene.json": "14865ed7e6e5b3a0ffd74a9494a18b4bd8b26ac6dde7b560e77ce0585aec8fa3",
+    "role-plans.json": "75e64c8503b04c30ee91eed82993b1e9a66ee08c3af038ebdeb7f4d77866111e",
+    "silhouette-48.png": "2c61d583833d96bf999615a10a2650eb4e314bdbcade3fa7829dc235935a1afb",
+    "text-functional-mask.png": "0bfdb557cb9a3da1b2341533023185096922a59cad4af31bd9d8fbe110662ea0",
+    "text-scene.json": "04f8ace73607b9fa51456659fb2eed1bfc9ce179f38c539864c67f4e50d9ff5d",
+    "unavailable-functional-mask.png": "a7add471024a29e72aab24f177d28a8e5c50e896f93f1e46dcd2e8d5a5a9efab",
+    "unavailable-scene.json": "e3ec3d3ef08c19e3c8a3eb0070854697e9bb53db0537e10fb8bbaba7757d8255",
+    "working-frames.png": "c677f656c70bfd6eaef3416014019f021671f9754c70ad6112e191132c406556",
+    "working-functional-mask.png": "e59ea24c36f364ec867fd6f5bea35fcbe22a9a9600e6476f5825de689b61ff10",
+    "working-preview.png": "e2d5c29460df5e94be08a38cd595f5a3a97b0f76178a887562966d0a5e580536",
+    "working-scene.json": "2c5bad2d3784c35cb62a5c05531332e9981053165df4237d6bd7e8951f72d424"
+  }
+}

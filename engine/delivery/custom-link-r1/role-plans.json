@@ -1,0 +1,73 @@
+{
+  "link": {
+    "schema_version": 2,
+    "id": "link",
+    "family": "flowing",
+    "strategy": "custom",
+    "variant": "default",
+    "style": {
+      "outline": 1.1,
+      "stroke_width": 1,
+      "highlight": 0.9,
+      "detail_density": 0.6,
+      "visual_weight": 1,
+      "pixel_art": false,
+      "corner_style": "family",
+      "fill": null,
+      "gradient": null,
+      "shadow": null,
+      "texture": null,
+      "material": "ribbon",
+      "shape_language": "flowing",
+      "palette": {
+        "body": "#ac92d5",
+        "shade": "#665184",
+        "glint": "#e6d6ff",
+        "ink": "#30223e"
+      }
+    },
+    "components": [
+      "hand",
+      "index"
+    ],
+    "anchor_semantics": "tip",
+    "anchor_override": [
+      20,
+      10
+    ],
+    "hotspot_rule": "near functional coverage",
+    "motion": {},
+    "motif": null,
+    "functional_asset": "hand",
+    "layers": {},
+    "groups": {},
+    "constraints": {
+      "id": "link",
+      "purpose": "Follow link",
+      "geometry": "hand",
+      "components": [
+        "hand",
+        "index"
+      ],
+      "anchor": "tip",
+      "axis": null,
+      "animated": true,
+      "visual_span": 37,
+      "strategies": [
+        "procedural",
+        "hybrid",
+        "custom"
+      ],
+      "decorative_rule": "preserve functional silhouette and hotspot clearance",
+      "functional_mask_rule": "include semantic select shape; track decorative coverage separately",
+      "geometry_rule": "preserve semantic components at 48 px",
+      "validation": [
+        "safe-padding",
+        "functional-mask",
+        "semantic-hotspot"
+      ]
+    },
+    "decorative_components": [],
+    "source": "custom_override"
+  }
+}

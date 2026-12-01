@@ -1,0 +1,43 @@
+{
+  "schema_version": 2,
+  "slug": "maple-leaf",
+  "name": "maple-leaf",
+  "description": "Copper leaf, crossed veins and a visible sprout effect.",
+  "family": "leaf",
+  "style": {
+    "outline": 1.1,
+    "stroke_width": 1,
+    "highlight": 0.9,
+    "detail_density": 0.6,
+    "visual_weight": 1,
+    "pixel_art": false,
+    "corner_style": "family",
+    "fill": null,
+    "gradient": null,
+    "shadow": null,
+    "texture": null,
+    "material": "botanical",
+    "shape_language": "leaf",
+    "palette": {
+      "body": "#ee854a",
+      "shade": "#a43f33",
+      "glint": "#ffe0a0",
+      "ink": "#412333"
+    }
+  },
+  "preferences": {
+    "style": "natural",
+    "detail": "medium",
+    "animation": "subtle"
+  },
+  "assets": {},
+  "seed": 2084436828,
+  "provenance": {
+    "description": "user_provided_metadata_only",
+    "family": "user_provided",
+    "style": "family_preset_and_user_override",
+    "assets": "user_provided",
+    "image_attributes": "extracted_from_image",
+    "role_defaults": "rule_inferred"
+  }
+}

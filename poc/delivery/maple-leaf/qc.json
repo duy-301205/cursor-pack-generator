@@ -1,0 +1,146 @@
+{
+  "technical": "passed",
+  "art_review": "pending",
+  "roles": {
+    "pointer": {
+      "alpha_bounds": [
+        4,
+        3,
+        39,
+        44
+      ],
+      "functional_bounds": [
+        7,
+        5,
+        36,
+        41
+      ],
+      "visual_mass": 562.96,
+      "functional_mass": 562.96,
+      "hotspot": [
+        8,
+        6
+      ]
+    },
+    "precision": {
+      "alpha_bounds": [
+        3,
+        3,
+        45,
+        45
+      ],
+      "functional_bounds": [
+        5,
+        5,
+        43,
+        43
+      ],
+      "visual_mass": 273.5,
+      "functional_mass": 273.5,
+      "hotspot": [
+        24,
+        24
+      ]
+    },
+    "text": {
+      "alpha_bounds": [
+        9,
+        3,
+        39,
+        45
+      ],
+      "functional_bounds": [
+        12,
+        6,
+        36,
+        42
+      ],
+      "visual_mass": 477.74,
+      "functional_mass": 477.74,
+      "hotspot": [
+        24,
+        24
+      ]
+    },
+    "link": {
+      "alpha_bounds": [
+        6,
+        3,
+        43,
+        43
+      ],
+      "functional_bounds": [
+        8,
+        5,
+        40,
+        41
+      ],
+      "visual_mass": 652.3,
+      "functional_mass": 652.3,
+      "hotspot": [
+        19,
+        6
+      ]
+    },
+    "resize_horizontal": {
+      "alpha_bounds": [
+        4,
+        12,
+        44,
+        36
+      ],
+      "functional_bounds": [
+        6,
+        14,
+        42,
+        34
+      ],
+      "visual_mass": 466.02,
+      "functional_mass": 466.02,
+      "hotspot": [
+        24,
+        24
+      ]
+    },
+    "busy": {
+      "alpha_bounds": [
+        12,
+        7,
+        44,
+        41
+      ],
+      "functional_bounds": [
+        19,
+        19,
+        29,
+        29
+      ],
+      "visual_mass": 114.73,
+      "functional_mass": 90.02,
+      "hotspot": [
+        24,
+        24
+      ]
+    },
+    "working": {
+      "alpha_bounds": [
+        1,
+        2,
+        45,
+        46
+      ],
+      "functional_bounds": [
+        4,
+        5,
+        35,
+        43
+      ],
+      "visual_mass": 636.28,
+      "functional_mass": 631.47,
+      "hotspot": [
+        5,
+        6
+      ]
+    }
+  }
+}

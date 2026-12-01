@@ -1,0 +1,91 @@
+[
+  {
+    "role": "link",
+    "family": "flowing",
+    "functional_geometry": "link",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "flowing link",
+    "variant": "default",
+    "anchor": [
+      19,
+      5
+    ],
+    "layers": {},
+    "motif": {
+      "file": "assets/soot-face.png",
+      "position": [
+        28,
+        32
+      ],
+      "scale": 0.9,
+      "rotation": -10,
+      "inlay": true
+    },
+    "animation": null,
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  },
+  {
+    "role": "alternate",
+    "family": "flowing",
+    "functional_geometry": "alternate",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "flowing alternate",
+    "variant": "default",
+    "anchor": [
+      24,
+      6
+    ],
+    "layers": {},
+    "motif": null,
+    "animation": null,
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  },
+  {
+    "role": "location",
+    "family": "flowing",
+    "functional_geometry": "location",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "flowing location",
+    "variant": "default",
+    "anchor": [
+      24,
+      42
+    ],
+    "layers": {},
+    "motif": null,
+    "animation": null,
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  },
+  {
+    "role": "person",
+    "family": "flowing",
+    "functional_geometry": "person",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "flowing person",
+    "variant": "default",
+    "anchor": [
+      24,
+      42
+    ],
+    "layers": {},
+    "motif": null,
+    "animation": null,
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  }
+]

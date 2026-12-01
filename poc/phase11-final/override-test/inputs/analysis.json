@@ -1,0 +1,46 @@
+{
+  "image_attributes": [
+    {
+      "file": "assets/vine-bud.png",
+      "dimensions": [
+        12,
+        12
+      ],
+      "alpha_bounds": [
+        1,
+        1,
+        12,
+        11
+      ],
+      "has_transparency": true,
+      "alpha_coverage": 0.4375,
+      "dominant_colors": [
+        "#60d080",
+        "#104030",
+        "#d0f090"
+      ],
+      "sha256": "17c445213074ba387d682d3f355d50e7d03af890b972c022497314adbe0fa7d8"
+    }
+  ],
+  "palette_sources": {
+    "body": "family_preset_blended_with_png",
+    "shade": "family_preset",
+    "glint": "family_preset",
+    "ink": "family_preset"
+  },
+  "brief_interpretation": "description retained as metadata; family chosen by user",
+  "rules": {
+    "geometry_anchor": {
+      "pointer": "tip",
+      "working": "tip",
+      "link": "index-tip",
+      "text": "stem-center",
+      "precision": "crosshair-center",
+      "resize_horizontal": "axis-center",
+      "busy": "ring-center"
+    },
+    "detail": "medium",
+    "motion": "sway"
+  },
+  "unused_motif_references": []
+}

@@ -133,4 +133,5 @@ if __name__ == '__main__':
     assert assets["precision"].getpixel((24, 24))[3] == 0
     sheet(list(assets.values()), OUT / "comparison-actual.png")
     sheet(list(assets.values()), OUT / "comparison-4x.png", 4)
-    sheet([frame for frame, _ in decoded],
+    sheet([frame for frame, _ in decoded], OUT / "smoke-frames.png")
+    assets["midnight-smoke-busy"].save(OUT / "midnight-smoke-busy-preview.png")

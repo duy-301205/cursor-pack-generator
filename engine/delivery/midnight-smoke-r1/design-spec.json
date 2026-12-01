@@ -1,0 +1,43 @@
+{
+  "schema_version": 2,
+  "slug": "midnight-smoke",
+  "name": "midnight-smoke",
+  "description": "Purple smoke with anchored flowing plumes.",
+  "family": "flowing",
+  "style": {
+    "outline": 1.1,
+    "stroke_width": 1,
+    "highlight": 0.92,
+    "detail_density": 0.6,
+    "visual_weight": 1,
+    "pixel_art": false,
+    "corner_style": "family",
+    "fill": null,
+    "gradient": null,
+    "shadow": null,
+    "texture": null,
+    "material": "ribbon",
+    "shape_language": "flowing",
+    "palette": {
+      "body": "#ac92d5",
+      "shade": "#665184",
+      "glint": "#e6d6ff",
+      "ink": "#30223e"
+    }
+  },
+  "preferences": {
+    "style": "natural",
+    "detail": "medium",
+    "animation": "subtle"
+  },
+  "assets": {},
+  "seed": 791743299,
+  "provenance": {
+    "description": "user_provided_metadata_only",
+    "family": "user_provided",
+    "style": "family_preset_and_user_override",
+    "assets": "user_provided",
+    "image_attributes": "extracted_from_image",
+    "role_defaults": "rule_inferred"
+  }
+}

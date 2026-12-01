@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "scope": "phase1_poc",
+  "slug": "emerald-vine",
+  "roles": {
+    "pointer": {
+      "hotspot": [
+        8,
+        6
+      ],
+      "png": "emerald-vine-pointer-48.png",
+      "normalization_scale": 0.9342105263157895,
+      "source": "configured-generation"
+    },
+    "precision": {
+      "hotspot": [
+        24,
+        24
+      ],
+      "png": "emerald-vine-precision-48.png",
+      "normalization_scale": 1.0277777777777777,
+      "source": "configured-generation"
+    },
+    "link": {
+      "hotspot": [
+        19,
+        6
+      ],
+      "png": "emerald-vine-link-48.png",
+      "normalization_scale": 0.9342105263157895,
+      "source": "configured-generation-with-authored-raster"
+    },
+    "working": {
+      "hotspot": [
+        5,
+        6
+      ],
+      "png": "emerald-vine-working-48.png",
+      "normalization_scale": 1.0,
+      "source": "configured-generation",
+      "ani": "emerald-vine-working-compatible.ani",
+      "preview": "working-preview.png",
+      "frames": 12,
+      "jiffies": 6
+    }
+  },
+  "sha256": {
+    "comparison-48.png": "4f0c76b2a0e139afeb9ef577f924b12a4444897c9b802c8db84c7d21c87e49f8",
+    "comparison-4x.png": "16549f302c5c0bdf451194b003f9c8910a6b57a4d7271a87aa3ed0b1b3bd436f",
+    "design-spec.json": "7fe282c8bb7514e5fd6c8ee59029f662b9e6519aacf4ef006d3a36e530fa4a85",
+    "emerald-vine-link-48.png": "1e720b97edf567c54b31da03238583e6c11dc831e193b9f14d96775623614b85",
+    "emerald-vine-pointer-48.png": "e73fe22b4b5d73960ee18f45ec680abdbb1afa715f55e2811b6d6d1e4af011f3",
+    "emerald-vine-precision-48.png": "522d08c74085215e1bb10e7e872e7557ce224c4ee87d1ba74fa0dc1db668a856",
+    "emerald-vine-working-48.png": "7d7cbc56aa459dd2bfee4ddce622e8df1d8caee3add5cfda8ac8820bcfcc352f",
+    "emerald-vine-working-compatible.ani": "b4bb4189d26768f093cb3b1158c15982aa4f1013c71990e70adb14f8a0885fbc",
+    "hotspots-4x.png": "1eb8c80263aeb3104b9a461ec75d2c51737b33d544f68796466652be332165c7",
+    "link-functional-mask.png": "6d2b080f29cf78bfa052d4bc2dbc295a8ceafa0d1192da64c86f28de26ce5b82",
+    "pointer-functional-mask.png": "db759d817b9bfdc6a5acfc5890794d004078539652102f17302cd2d8eca225d9",
+    "precision-functional-mask.png": "128187c667e1af7503ee4529dbd2d42c3dc2b7b32cd47aa3ec7e618a43e8e321",
+    "qc.json": "42249372c169633d352407f054a720a0ac3146aca97df2a7c556792677a89940",
+    "role-overrides.json": "62853d035acccbb057b3e3410935104bbcd5dff98080ac5cb741c8820856b9df",
+    "role-plans.json": "bf5271e97ab3a6548fd5351e58efc2202da5f732db3e5f00a41b789b26435cb2",
+    "silhouettes-48.png": "bf51cb664469dad6c5148b7cc5382ae00e5e558f2585a710fc389430379cee9c",
+    "working-frames.png": "a76efbda29d6d1613d59cd3a8e6b957d4cbcb7c89573044070313f0d25725b59",
+    "working-functional-mask.png": "5419d828b0e1a5ae480f1e4ca7ad652dc4e465af53990544f30b09d2b520adb8",
+    "working-preview.png": "7d7cbc56aa459dd2bfee4ddce622e8df1d8caee3add5cfda8ac8820bcfcc352f"
+  }
+}

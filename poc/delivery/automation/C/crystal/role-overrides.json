@@ -1,0 +1,12 @@
+{
+  "working": {
+    "variant": "slender",
+    "anchor": [
+      6,
+      7
+    ],
+    "layers": {
+      "effect": false
+    }
+  }
+}

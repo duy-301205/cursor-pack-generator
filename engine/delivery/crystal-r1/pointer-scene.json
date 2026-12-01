@@ -1,0 +1,116 @@
+{
+  "role": "pointer",
+  "nodes": [
+    {
+      "layer": {
+        "id": "functional",
+        "functional": true,
+        "shapes": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                7,
+                5
+              ],
+              [
+                33,
+                21
+              ],
+              [
+                24,
+                25
+              ],
+              [
+                33,
+                37
+              ],
+              [
+                27,
+                41
+              ],
+              [
+                18,
+                29
+              ],
+              [
+                13,
+                36
+              ]
+            ],
+            "color": "body",
+            "width": 1
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                9,
+                8
+              ],
+              [
+                29,
+                20
+              ],
+              [
+                19,
+                24
+              ]
+            ],
+            "color": "shade",
+            "width": 1
+          },
+          {
+            "kind": "line",
+            "points": [
+              [
+                9,
+                8
+              ],
+              [
+                19,
+                24
+              ],
+              [
+                14,
+                32
+              ]
+            ],
+            "color": "glint",
+            "width": 1.2
+          }
+        ],
+        "raster": null,
+        "center": [
+          24,
+          24
+        ],
+        "scale": 1,
+        "rotation": 0,
+        "offset": [
+          0,
+          0
+        ],
+        "opacity": 1,
+        "protect_functional": true
+      },
+      "parent": null,
+      "visible": true,
+      "style": {},
+      "attachments": {
+        "select": [
+          7,
+          5
+        ]
+      },
+      "mask": null
+    }
+  ],
+  "anchor": [
+    7,
+    5
+  ],
+  "semantics": "tip",
+  "scale": 0.9639473684210527,
+  "schema_version": 2
+}

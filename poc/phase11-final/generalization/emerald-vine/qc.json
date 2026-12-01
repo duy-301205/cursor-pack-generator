@@ -1,0 +1,101 @@
+{
+  "technical": "passed",
+  "art_review": "pending",
+  "roles": {
+    "pointer": {
+      "alpha_bounds": [
+        4,
+        3,
+        39,
+        44
+      ],
+      "functional_bounds": [
+        7,
+        5,
+        36,
+        41
+      ],
+      "visual_mass": 562.96,
+      "functional_mass": 562.96,
+      "hotspot": [
+        8,
+        6
+      ]
+    },
+    "precision": {
+      "alpha_bounds": [
+        3,
+        3,
+        45,
+        45
+      ],
+      "functional_bounds": [
+        5,
+        5,
+        43,
+        43
+      ],
+      "visual_mass": 273.5,
+      "functional_mass": 273.5,
+      "hotspot": [
+        24,
+        24
+      ]
+    },
+    "link": {
+      "alpha_bounds": [
+        6,
+        3,
+        43,
+        43
+      ],
+      "functional_bounds": [
+        8,
+        5,
+        40,
+        41
+      ],
+      "visual_mass": 652.3,
+      "functional_mass": 652.3,
+      "hotspot": [
+        19,
+        6
+      ]
+    },
+    "working": {
+      "alpha_bounds": [
+        1,
+        2,
+        45,
+        46
+      ],
+      "functional_bounds": [
+        4,
+        5,
+        35,
+        43
+      ],
+      "visual_mass": 636.28,
+      "functional_mass": 631.47,
+      "hotspot": [
+        5,
+        6
+      ],
+      "cycle_pixel_deltas": [
+        16889,
+        19725,
+        17866,
+        13727,
+        14172,
+        12383,
+        14143,
+        15572,
+        12869,
+        11786,
+        14493,
+        16567
+      ],
+      "seam_review": "within_internal_range"
+    }
+  }
+}

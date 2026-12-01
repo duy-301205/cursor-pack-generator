@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "slug": "emerald-vine",
+  "name": "Emerald Vine",
+  "concept_description": "An emerald botanical pack with a climbing vine and warm green leaf glints.",
+  "shape_family": "leaf",
+  "material": "curved botanical",
+  "seed": 3633178730,
+  "style": {
+    "palette": {
+      "body": "#6dc48c",
+      "shade": "#347555",
+      "glint": "#e3f7ac",
+      "ink": "#193733"
+    },
+    "outline": 1.05,
+    "highlight": 0.83,
+    "motif_scale": 1
+  },
+  "animation_preferences": {
+    "intensity": "subtle",
+    "profile": "DWORD48"
+  },
+  "motif_references": [
+    "assets/vine-bud.png"
+  ],
+  "role_planner": "prototype-v1"
+}

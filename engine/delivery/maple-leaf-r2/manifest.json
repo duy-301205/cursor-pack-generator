@@ -1,0 +1,39 @@
+{
+  "schema_version": 2,
+  "scope": "phase2",
+  "revision": "r2",
+  "slug": "maple-leaf",
+  "roles": {
+    "pointer": {
+      "png": "maple-leaf-pointer-48.png",
+      "mask": "pointer-functional-mask.png",
+      "hotspot": [
+        9,
+        7
+      ],
+      "strategy": "procedural",
+      "family": "leaf"
+    }
+  },
+  "requested": [
+    "pointer",
+    "link"
+  ],
+  "skipped_locked": [
+    "link"
+  ],
+  "visual_approval": "pending",
+  "sha256": {
+    "comparison-48.png": "463443f0ff086fc5efb801e24b9de9c2d590dd93b312e56201d233ed1531117b",
+    "comparison-4x.png": "1aed8ce2fce6a9877177d7fc9347530c663824054ba1bbb94c9307488de34669",
+    "design-spec.json": "9c123dc5c982ad4af04e376a10b1ae41f6ca3cc6423fc604215389eeb25b6223",
+    "hotspots-4x.png": "a8fbdaa0b9d44693bfbd1ee22f02f8522537a376ada6e746ab699f4494ff0751",
+    "inputs/concept.json": "dcd80240df05b75a33e006fe9c90830f65928529f0e0814976d8f36b75a79562",
+    "maple-leaf-pointer-48.png": "13f7ca6d93eca38b47df3248582d31ad1ea81dc08a8be7fd380c0056d8311cae",
+    "pointer-functional-mask.png": "93ad6844fefca3225d37a7fdcae86e048363f8931bd965a63eb39f27d121a88a",
+    "pointer-scene.json": "a50015062a9eff43da11d7f6b0986c385b6a9db3c80603c0d6fd2aa86f9c465b",
+    "qc.json": "f79fe54a3a31e64619ac5d3f9f5971485ec56627d97ff11578fa08b7ad21fc8a",
+    "role-plans.json": "9b3b95f7dde658a98fa6da89031c3bb5b4190dbd1acf7ba99f9ab61b09d20afa",
+    "silhouette-48.png": "9b6c3fd595948c797066fdffdd10706d85a4cc6da3788e1b72023f532a9dcd79"
+  }
+}

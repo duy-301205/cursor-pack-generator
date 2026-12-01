@@ -1,0 +1,71 @@
+{
+  "schema_version": 2,
+  "slug": "custom-link",
+  "name": "Custom Soot Link",
+  "description": "",
+  "family": "flowing",
+  "style": {
+    "outline": 1.1,
+    "stroke_width": 1,
+    "highlight": 0.9,
+    "detail_density": 0.6,
+    "visual_weight": 1,
+    "pixel_art": false,
+    "corner_style": "family",
+    "fill": null,
+    "gradient": null,
+    "shadow": null,
+    "texture": null,
+    "material": "ribbon",
+    "shape_language": "flowing",
+    "palette": {
+      "body": "#ac92d5",
+      "shade": "#665184",
+      "glint": "#e6d6ff",
+      "ink": "#30223e"
+    }
+  },
+  "preferences": {},
+  "assets": {
+    "hand": {
+      "file": "assets/soot-hand.png",
+      "kind": "functional",
+      "sha256": "8d20130638edc908260f4d7bc12bb8d2ccf10ef2aad9f9e869e38ff6750b0962",
+      "size": [
+        48,
+        48
+      ],
+      "source": "Phase 1 authored hybrid raster",
+      "analysis": {
+        "dimensions": [
+          48,
+          48
+        ],
+        "alpha_bounds": [
+          7,
+          3,
+          43,
+          43
+        ],
+        "has_transparency": true,
+        "alpha_coverage": 0.2818,
+        "dominant_colors": [
+          "#c0a0d0",
+          "#d0a0d0",
+          "#d0b0e0",
+          "#302030"
+        ],
+        "sha256": "8d20130638edc908260f4d7bc12bb8d2ccf10ef2aad9f9e869e38ff6750b0962"
+      }
+    }
+  },
+  "seed": 1190728962,
+  "provenance": {
+    "description": "user_provided_metadata_only",
+    "family": "user_provided",
+    "style": "family_preset_and_user_override",
+    "assets": "user_provided",
+    "image_attributes": "extracted_from_image",
+    "role_defaults": "rule_inferred"
+  }
+}

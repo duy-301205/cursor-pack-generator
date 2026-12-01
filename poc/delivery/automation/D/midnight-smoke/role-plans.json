@@ -1,0 +1,28 @@
+[
+  {
+    "role": "working",
+    "family": "flowing",
+    "functional_geometry": "working",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "flowing working",
+    "variant": "default",
+    "anchor": [
+      5,
+      6
+    ],
+    "layers": {},
+    "motif": null,
+    "animation": {
+      "preset": "orbit",
+      "speed": 1.5,
+      "phase": 0.25,
+      "amplitude": 2.7,
+      "frames": 10
+    },
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  }
+]

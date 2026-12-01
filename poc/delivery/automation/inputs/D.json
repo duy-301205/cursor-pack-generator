@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "slug": "midnight-smoke",
+  "name": "Midnight Smoke",
+  "shape_family": "flowing",
+  "material": "amethyst smoke",
+  "seed": 38,
+  "style": {
+    "palette": {
+      "body": "#ac92d5",
+      "shade": "#665184",
+      "glint": "#e6d6ff",
+      "ink": "#30223e"
+    },
+    "outline": 1.1,
+    "highlight": 0.92,
+    "motif_scale": 1
+  },
+  "animation_preferences": {
+    "profile": "48px-12x6"
+  }
+}

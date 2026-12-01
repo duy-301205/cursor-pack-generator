@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "slug": "arcade-signal",
+  "name": "arcade-signal",
+  "description": "Amber arcade indicators, square facets and stepped silhouettes.",
+  "family": "pixel",
+  "style": {
+    "outline": 1.1,
+    "stroke_width": 1,
+    "highlight": 0.9,
+    "detail_density": 0.6,
+    "visual_weight": 1,
+    "pixel_art": true,
+    "corner_style": "family",
+    "fill": null,
+    "gradient": null,
+    "shadow": null,
+    "texture": null,
+    "material": "8-bit enamel",
+    "shape_language": "pixel",
+    "palette": {
+      "body": "#ffcf56",
+      "shade": "#d76c42",
+      "glint": "#fff2ae",
+      "ink": "#38294c"
+    }
+  },
+  "preferences": {
+    "style": "natural",
+    "detail": "medium",
+    "animation": "subtle"
+  },
+  "assets": {
+    "chip": {
+      "file": "assets/chip.svg",
+      "kind": "decorative",
+      "sha256": "ce61354f029cc15564685bd98477c96343fbd8733a7f023117c5dbea6db32d93",
+      "size": [
+        12.0,
+        12.0
+      ],
+      "source": "authored phase2 fixture"
+    }
+  },
+  "seed": 4002897213,
+  "provenance": {
+    "description": "user_provided_metadata_only",
+    "family": "user_provided",
+    "style": "family_preset_and_user_override",
+    "assets": "user_provided",
+    "image_attributes": "extracted_from_image",
+    "role_defaults": "rule_inferred"
+  }
+}

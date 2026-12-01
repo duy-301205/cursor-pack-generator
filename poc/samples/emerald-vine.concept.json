@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "name": "Emerald Vine",
+  "description": "An emerald botanical pack with a climbing vine and warm green leaf glints.",
+  "shape_family": "leaf",
+  "style": "natural",
+  "detail": "medium",
+  "animation": "subtle",
+  "motifs": ["assets/vine-bud.png"]
+}

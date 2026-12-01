@@ -1,0 +1,12 @@
+{
+  "schema_version": 2,
+  "slug": "crystal",
+  "name": "crystal",
+  "preferences": {
+    "style": "natural",
+    "detail": "medium",
+    "animation": "subtle"
+  },
+  "family": "crystal",
+  "description": "Faceted quartz, bright edges, cobalt mass."
+}

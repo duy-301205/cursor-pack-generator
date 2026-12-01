@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Phase 2 design-spec",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 2
+    },
+    "slug": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "family": {
+      "type": "string"
+    },
+    "style": {
+      "type": "object",
+      "properties": {
+        "palette": {
+          "type": "object",
+          "properties": {
+            "body": {
+              "type": "string"
+            },
+            "shade": {
+              "type": "string"
+            },
+            "glint": {
+              "type": "string"
+            },
+            "ink": {
+              "type": "string"
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        },
+        "outline": {
+          "type": "number"
+        },
+        "stroke_width": {
+          "type": "number"
+        },
+        "highlight": {
+          "type": "number"
+        },
+        "detail_density": {
+          "type": "number"
+        },
+        "visual_weight": {
+          "type": "number"
+        },
+        "pixel_art": {
+          "type": "boolean"
+        },
+        "corner_style": {
+          "enum": [
+            "family",
+            "angular",
+            "soft"
+          ]
+        },
+        "fill": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "gradient": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 2,
+              "maxItems": 2
+            }
+          ]
+        },
+        "shadow": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "texture": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "material": {
+          "type": "string"
+        },
+        "shape_language": {
+          "type": "string"
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "preferences": {
+      "type": "object"
+    },
+    "assets": {
+      "type": "object"
+    },
+    "seed": {
+      "type": "integer"
+    },
+    "provenance": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "schema_version",
+    "slug",
+    "name",
+    "description",
+    "family",
+    "style",
+    "preferences",
+    "assets",
+    "seed",
+    "provenance"
+  ],
+  "additionalProperties": false
+}

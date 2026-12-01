@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "scope": "phase1_poc",
+  "slug": "crystal",
+  "roles": {
+    "link": {
+      "hotspot": [
+        20,
+        7
+      ],
+      "png": "crystal-link-48.png",
+      "normalization_scale": 0.8875,
+      "source": "configured-generation-with-authored-raster"
+    }
+  },
+  "sha256": {
+    "comparison-48.png": "87c0b812574f48f163f74e9d616b8b0ee18d6264e2bbeef63a62cc46c97a3637",
+    "comparison-4x.png": "37e68024f5a9532041926bb03d44deb9f8598031c3ffe7a328c8216f8ad31694",
+    "crystal-link-48.png": "9d0751e23edd0ce116f11d14e6e7f2308efce7ce0272d7452c6a87f5ebbff6b2",
+    "design-spec.json": "01c420589c3757ccb001fa9a927168815a7b0be086a885b35e7c3f4c7d5a8dfe",
+    "hotspots-4x.png": "d6b1f28d85dc6f0e6181199b51d714967ab7ddc858b72dc0697e639341ba209d",
+    "link-functional-mask.png": "c854efaa0b08ac1cc53f6626e20ca2201f1a085e1d9101f9284ef6e2369c1530",
+    "qc.json": "78919e133aa8d2b9744955f195eb37e3eaa01c02f1f685b786db3034aea8c550",
+    "role-overrides.json": "1343e529517cbc7b253412e2ee47cb410731c8b53567263363e0168b2b89b54c",
+    "role-plans.json": "ca175bddc2885dc8e3d6bde2887d6060487076e56d983f21c3361aff00fbda4c",
+    "silhouettes-48.png": "cff88f4409bb6e4e1fec79bc1c3235f1acfd8115f4f0f6a27dade53fd76eb967"
+  }
+}

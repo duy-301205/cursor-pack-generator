@@ -1,0 +1,151 @@
+[
+  {
+    "role": "pointer",
+    "family": "flowing",
+    "functional_geometry": "pointer",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "flowing pointer",
+    "variant": "default",
+    "anchor": [
+      7,
+      5
+    ],
+    "layers": {},
+    "motif": null,
+    "animation": null,
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  },
+  {
+    "role": "precision",
+    "family": "flowing",
+    "functional_geometry": "precision",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "flowing precision",
+    "variant": "default",
+    "anchor": [
+      24,
+      24
+    ],
+    "layers": {},
+    "motif": null,
+    "animation": null,
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  },
+  {
+    "role": "text",
+    "family": "flowing",
+    "functional_geometry": "text",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "flowing text",
+    "variant": "default",
+    "anchor": [
+      24,
+      24
+    ],
+    "layers": {},
+    "motif": null,
+    "animation": null,
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  },
+  {
+    "role": "link",
+    "family": "flowing",
+    "functional_geometry": "link",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "flowing link",
+    "variant": "default",
+    "anchor": [
+      19,
+      5
+    ],
+    "layers": {},
+    "motif": null,
+    "animation": {
+      "preset": "orbit",
+      "amplitude": 2.5
+    },
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  },
+  {
+    "role": "resize_horizontal",
+    "family": "flowing",
+    "functional_geometry": "resize_horizontal",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "flowing resize_horizontal",
+    "variant": "default",
+    "anchor": [
+      24,
+      24
+    ],
+    "layers": {},
+    "motif": null,
+    "animation": null,
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  },
+  {
+    "role": "busy",
+    "family": "flowing",
+    "functional_geometry": "busy",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "flowing busy",
+    "variant": "default",
+    "anchor": [
+      24,
+      24
+    ],
+    "layers": {},
+    "motif": null,
+    "animation": {
+      "preset": "flow",
+      "amplitude": 3
+    },
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  },
+  {
+    "role": "working",
+    "family": "flowing",
+    "functional_geometry": "working",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "flowing working",
+    "variant": "default",
+    "anchor": [
+      5,
+      6
+    ],
+    "layers": {},
+    "motif": null,
+    "animation": {
+      "preset": "sway",
+      "amplitude": 2
+    },
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  }
+]

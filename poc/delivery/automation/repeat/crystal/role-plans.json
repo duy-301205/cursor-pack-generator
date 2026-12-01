@@ -1,0 +1,25 @@
+[
+  {
+    "role": "busy",
+    "family": "crystal",
+    "functional_geometry": "busy",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "crystal busy",
+    "variant": "default",
+    "anchor": [
+      24,
+      24
+    ],
+    "layers": {},
+    "motif": null,
+    "animation": {
+      "preset": "orbit",
+      "amplitude": 1.5
+    },
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  }
+]

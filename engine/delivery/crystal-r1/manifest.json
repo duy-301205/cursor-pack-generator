@@ -1,0 +1,260 @@
+{
+  "schema_version": 2,
+  "scope": "phase2",
+  "revision": "r1",
+  "slug": "crystal",
+  "roles": {
+    "pointer": {
+      "png": "crystal-pointer-48.png",
+      "mask": "pointer-functional-mask.png",
+      "hotspot": [
+        8,
+        6
+      ],
+      "strategy": "procedural",
+      "family": "crystal"
+    },
+    "help": {
+      "png": "crystal-help-48.png",
+      "mask": "help-functional-mask.png",
+      "hotspot": [
+        7,
+        5
+      ],
+      "strategy": "procedural",
+      "family": "crystal"
+    },
+    "working": {
+      "png": "crystal-working-48.png",
+      "mask": "working-functional-mask.png",
+      "hotspot": [
+        5,
+        6
+      ],
+      "strategy": "procedural",
+      "family": "crystal"
+    },
+    "busy": {
+      "png": "crystal-busy-48.png",
+      "mask": "busy-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "crystal"
+    },
+    "precision": {
+      "png": "crystal-precision-48.png",
+      "mask": "precision-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "crystal"
+    },
+    "text": {
+      "png": "crystal-text-48.png",
+      "mask": "text-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "crystal"
+    },
+    "handwriting": {
+      "png": "crystal-handwriting-48.png",
+      "mask": "handwriting-functional-mask.png",
+      "hotspot": [
+        9,
+        41
+      ],
+      "strategy": "procedural",
+      "family": "crystal"
+    },
+    "unavailable": {
+      "png": "crystal-unavailable-48.png",
+      "mask": "unavailable-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "crystal"
+    },
+    "resize_vertical": {
+      "png": "crystal-resize_vertical-48.png",
+      "mask": "resize_vertical-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "crystal"
+    },
+    "resize_horizontal": {
+      "png": "crystal-resize_horizontal-48.png",
+      "mask": "resize_horizontal-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "crystal"
+    },
+    "resize_diagonal_nwse": {
+      "png": "crystal-resize_diagonal_nwse-48.png",
+      "mask": "resize_diagonal_nwse-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "crystal"
+    },
+    "resize_diagonal_nesw": {
+      "png": "crystal-resize_diagonal_nesw-48.png",
+      "mask": "resize_diagonal_nesw-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "crystal"
+    },
+    "move": {
+      "png": "crystal-move-48.png",
+      "mask": "move-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "crystal"
+    },
+    "alternate": {
+      "png": "crystal-alternate-48.png",
+      "mask": "alternate-functional-mask.png",
+      "hotspot": [
+        24,
+        6
+      ],
+      "strategy": "procedural",
+      "family": "crystal"
+    },
+    "link": {
+      "png": "crystal-link-48.png",
+      "mask": "link-functional-mask.png",
+      "hotspot": [
+        19,
+        6
+      ],
+      "strategy": "procedural",
+      "family": "crystal"
+    },
+    "location": {
+      "png": "crystal-location-48.png",
+      "mask": "location-functional-mask.png",
+      "hotspot": [
+        14,
+        6
+      ],
+      "strategy": "procedural",
+      "family": "crystal"
+    },
+    "person": {
+      "png": "crystal-person-48.png",
+      "mask": "person-functional-mask.png",
+      "hotspot": [
+        14,
+        6
+      ],
+      "strategy": "procedural",
+      "family": "crystal"
+    }
+  },
+  "requested": [
+    "pointer",
+    "help",
+    "working",
+    "busy",
+    "precision",
+    "text",
+    "handwriting",
+    "unavailable",
+    "resize_vertical",
+    "resize_horizontal",
+    "resize_diagonal_nwse",
+    "resize_diagonal_nesw",
+    "move",
+    "alternate",
+    "link",
+    "location",
+    "person"
+  ],
+  "skipped_locked": [],
+  "visual_approval": "pending",
+  "sha256": {
+    "alternate-functional-mask.png": "6cc92d40b4602261bd287fba103e590c86730bf51c491f3a53babc775e98b063",
+    "alternate-scene.json": "283488aa9fe0a65eea09405318328c86ba9e55da1df89772d0ba1522399ca8c8",
+    "busy-functional-mask.png": "9d89e51d33975c8033cfa25228c21991882b8d4b962a2265323fff2fd2bc85b5",
+    "busy-scene.json": "13b1381e9b5b4d90add98339401f47e3e843196925e263494faeb8e374486dad",
+    "comparison-48.png": "11f4664b9a7321b7fb03d44d5dffc0f763d20e85bc961943ab98e17293fba5ca",
+    "comparison-4x.png": "25c8229a5681aad44fc98478b3ff08e5ff514ed0797606bd0fe6926ff283e051",
+    "crystal-alternate-48.png": "f8076f29aecf842bd74d1f692f3346d4edb41a3ec23c3e9fae95e2585a15753f",
+    "crystal-busy-48.png": "d3536fb688f37c1acb6d015fa58453759dea169e08dc089301efe2b6eaf47053",
+    "crystal-handwriting-48.png": "6cb59771b2834b5613f9b6125e0bd3e946c2576a7a26180d3f74e5f855b0d15d",
+    "crystal-help-48.png": "99724df248f6009bfc5655a57370957c951b0cde312699c709f8b406aa87f6e2",
+    "crystal-link-48.png": "703e1803524d9f95126fe3dabce9e8430d7da1a6c1b56797befa6b6b0f7b2776",
+    "crystal-location-48.png": "690f443a2d54e00275029b02b7e9caf01d886494c1f88ad4fe9257fd6a98d766",
+    "crystal-move-48.png": "36b12f39d857cc77439df2de6e85603035895d553e8ec7b3ee2da6c8e62a4d11",
+    "crystal-person-48.png": "668a79b724564fc30b16d23b305c50290a03a86158190aa0ecdf3a5e126da098",
+    "crystal-pointer-48.png": "bf0c7448829c9de82b181a6c23d0010ce07bb794dcae153eb81f3b8cb3913434",
+    "crystal-precision-48.png": "1fd15a795ecbaff86f354da463f874c41a886b7cc73f90e50de0b8884edc6e14",
+    "crystal-resize_diagonal_nesw-48.png": "6140f94462d1237c87f6560f2db5070670fedbae62a29f2a6f93a89bd4b2f47e",
+    "crystal-resize_diagonal_nwse-48.png": "2a4a8a0868d5965517312cd23f6cf2aef7fb33e60c25518ef4c2aa5c008d7958",
+    "crystal-resize_horizontal-48.png": "4c416e646b37f2b3302cebcbf5fb45979bc232b5b836c2eadc8a38bbfaaea0e4",
+    "crystal-resize_vertical-48.png": "95fc2356842c2d937e0ff615bf962471dadbce330fbfd91792bbfbf5508b2ceb",
+    "crystal-text-48.png": "1d6468335e02088db4eec46b92837fb49ab788a7a04d00ead4a6a92e83aea838",
+    "crystal-unavailable-48.png": "ab648b34cd24995a317d40bb2e7d1b29757df0651dc329d7c694be1929dbf03f",
+    "crystal-working-48.png": "b536aede7a5b6826df8e9faa7c049690679533727a53e7f0ab89a1a30983a9a7",
+    "design-spec.json": "82dd6d592674f8c835d43311a497d6d851b0b196728d300e857ad2849103e67d",
+    "handwriting-functional-mask.png": "b17c30dc2b03efc50c55f21667dd51d2da89d248937da8e02150a73a685915a0",
+    "handwriting-scene.json": "6f123b0ffcdcc3038c4c50e01d5816608679d167e82ce0f4b9b896ae4e420ab8",
+    "help-functional-mask.png": "daa3632534a8005b1bd6680e45b3d5c66734ac7243234caf1c2b1088c9aa73e0",
+    "help-scene.json": "64bb3441efa47be8ca42ac2db014c6ae77f1255033bd83cf6515b83434cdb032",
+    "hotspots-4x.png": "5136f408aace713daae151d0e0cd1afe08c55b12c105634aee65b3333bd88551",
+    "inputs/concept.json": "541274f57b508a6cb50d95a34e90e4993b7bf977d2bd85966a0bdb880120034a",
+    "link-functional-mask.png": "7f29a2f706d5f8f1f2a2c327c810bc96fd04664bc83d6ccb18111c0b734e5f35",
+    "link-scene.json": "d9e51e6800541cd6ede2a4b502cbe78687a601cd0404c9ac0a00c3da0c447bc1",
+    "location-functional-mask.png": "6597232886a5f00f7a07748106cbf4f001234f10b7dcd8613496d24e7e9f885e",
+    "location-scene.json": "36742ff48c8db2e61aee42a4a95f0b1988e19238fc037de91077c20bbb9cd57c",
+    "move-functional-mask.png": "df9d0291259c7748b5e57e2a12ccfb6b17d9b488566cca4dae83fbb9e5129b9d",
+    "move-scene.json": "2ef3c07f8f12a558654701101919fced317e4f878c7b7b61b40a2a7f383680f8",
+    "person-functional-mask.png": "6597232886a5f00f7a07748106cbf4f001234f10b7dcd8613496d24e7e9f885e",
+    "person-scene.json": "8d806e60de0b5d3482299894568536d69ce245036934971a3eed91fdd63f2814",
+    "pointer-functional-mask.png": "3e3aa73ff3d3e6754293cd392d9d0e96485e8b22363b5d83ee6eeb12d17a7a58",
+    "pointer-scene.json": "025f08608fc2fe0dcf35e09589fc90323e4fcd8e183ac86b966cd83bae67fff1",
+    "precision-functional-mask.png": "360298240cdb64e46b60008c127f59393bb31bb1a0544353c0e0c974a3162030",
+    "precision-scene.json": "3ecd369b4827a222375ef3eadea26aa4308532537a670340b4711f49b5203ae6",
+    "qc.json": "aabe06fd54384f1a408496b0629df172f4634c6b8e615687632cc56265d93e22",
+    "resize_diagonal_nesw-functional-mask.png": "6fad21f1d033b7a73ea91068be461d2211a42c965aff08611b1ed1f72a7d740d",
+    "resize_diagonal_nesw-scene.json": "f0ddee2bd06920e9dc2bd4e7d51572ec3203c85c581c93966b54a1c45f52d5c2",
+    "resize_diagonal_nwse-functional-mask.png": "e851172c3550284ccc75c4ef206b56476d4bd06fa050aaf8d685ba0cf1029f32",
+    "resize_diagonal_nwse-scene.json": "129f3fa56daf09508159153daeef5cce0e18db7fbca81e16576fcafcff5dd737",
+    "resize_horizontal-functional-mask.png": "f363c98ca85844285abd7fa78f3a1e5f079d15994d9150086147b75d4bac14b5",
+    "resize_horizontal-scene.json": "06b02ce89b7a55a44e8ccb0cbd6c3f7542d35580a656a0c7eba02c15bbea0dbc",
+    "resize_vertical-functional-mask.png": "9510dd7621bcfe13356a69aee3fa44efc5a0fe7e781e84a35e3a40c01de31b71",
+    "resize_vertical-scene.json": "a7d4abd1cb6c2ef3abdb33ab255ecd6dd311501a5c1590e518e271b9f5ac7cfc",
+    "role-plans.json": "a11454a6002204cd28fa3c2b10acf5585c0fc45ce0c84407c7862fc9d1b5e486",
+    "silhouette-48.png": "251dc201aff53e1bfd0224e623c2c09c2e4d434d8653378997e770e9b305b8c4",
+    "text-functional-mask.png": "41f66261807f3361c9b0a8b655bad3a6c3cbf32cfe8e5cde6a91645bfb036618",
+    "text-scene.json": "1947b19271fa12380aadb3db253636fe8ff6ede60cc21b91b336c838f9f1562d",
+    "unavailable-functional-mask.png": "a7add471024a29e72aab24f177d28a8e5c50e896f93f1e46dcd2e8d5a5a9efab",
+    "unavailable-scene.json": "e3ec3d3ef08c19e3c8a3eb0070854697e9bb53db0537e10fb8bbaba7757d8255",
+    "working-functional-mask.png": "e46689f20e6821babd7aa4cf214ba09e8026920f61b000e277c972d35afcaeaf",
+    "working-scene.json": "1d599ea5d09c7b4d910761324546040057ff2bee2b59ae5c506659cf002e9318"
+  }
+}

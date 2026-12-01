@@ -1,0 +1,145 @@
+[
+  {
+    "role": "pointer",
+    "family": "crystal",
+    "functional_geometry": "pointer",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "crystal pointer",
+    "variant": "default",
+    "anchor": [
+      7,
+      5
+    ],
+    "layers": {},
+    "motif": null,
+    "animation": null,
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  },
+  {
+    "role": "precision",
+    "family": "crystal",
+    "functional_geometry": "precision",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "crystal precision",
+    "variant": "default",
+    "anchor": [
+      24,
+      24
+    ],
+    "layers": {},
+    "motif": null,
+    "animation": null,
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  },
+  {
+    "role": "text",
+    "family": "crystal",
+    "functional_geometry": "text",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "crystal text",
+    "variant": "default",
+    "anchor": [
+      24,
+      24
+    ],
+    "layers": {},
+    "motif": null,
+    "animation": null,
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  },
+  {
+    "role": "link",
+    "family": "crystal",
+    "functional_geometry": "link",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "crystal link",
+    "variant": "default",
+    "anchor": [
+      19,
+      5
+    ],
+    "layers": {},
+    "motif": null,
+    "animation": null,
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  },
+  {
+    "role": "resize_horizontal",
+    "family": "crystal",
+    "functional_geometry": "resize_horizontal",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "crystal resize_horizontal",
+    "variant": "default",
+    "anchor": [
+      24,
+      24
+    ],
+    "layers": {},
+    "motif": null,
+    "animation": null,
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  },
+  {
+    "role": "busy",
+    "family": "crystal",
+    "functional_geometry": "busy",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "crystal busy",
+    "variant": "default",
+    "anchor": [
+      24,
+      24
+    ],
+    "layers": {},
+    "motif": null,
+    "animation": {
+      "preset": "orbit",
+      "amplitude": 1.5
+    },
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  },
+  {
+    "role": "working",
+    "family": "crystal",
+    "functional_geometry": "working",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "crystal working",
+    "variant": "default",
+    "anchor": [
+      5,
+      6
+    ],
+    "layers": {},
+    "motif": null,
+    "animation": null,
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  }
+]

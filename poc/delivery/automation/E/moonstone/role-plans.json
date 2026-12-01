@@ -1,0 +1,42 @@
+[
+  {
+    "role": "pointer",
+    "family": "crystal",
+    "functional_geometry": "pointer",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "crystal pointer",
+    "variant": "broad",
+    "anchor": [
+      7,
+      5
+    ],
+    "layers": {},
+    "motif": null,
+    "animation": null,
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  },
+  {
+    "role": "text",
+    "family": "crystal",
+    "functional_geometry": "text",
+    "strategy": "procedural-layered",
+    "silhouette_intent": "crystal text",
+    "variant": "slender",
+    "anchor": [
+      24,
+      24
+    ],
+    "layers": {},
+    "motif": null,
+    "animation": null,
+    "constraints": {
+      "static_functional": true,
+      "fixed_hotspot": true,
+      "size": 48
+    }
+  }
+]

@@ -1,0 +1,266 @@
+{
+  "schema_version": 2,
+  "scope": "phase2",
+  "revision": "r1",
+  "slug": "midnight-smoke",
+  "roles": {
+    "pointer": {
+      "png": "midnight-smoke-pointer-48.png",
+      "mask": "pointer-functional-mask.png",
+      "hotspot": [
+        8,
+        6
+      ],
+      "strategy": "procedural",
+      "family": "flowing"
+    },
+    "help": {
+      "png": "midnight-smoke-help-48.png",
+      "mask": "help-functional-mask.png",
+      "hotspot": [
+        7,
+        5
+      ],
+      "strategy": "procedural",
+      "family": "flowing"
+    },
+    "working": {
+      "png": "midnight-smoke-working-48.png",
+      "mask": "working-functional-mask.png",
+      "hotspot": [
+        5,
+        6
+      ],
+      "strategy": "procedural",
+      "family": "flowing",
+      "ani": "midnight-smoke-working-prototype.ani",
+      "preview": "working-preview.png",
+      "animation_status": "prototype"
+    },
+    "busy": {
+      "png": "midnight-smoke-busy-48.png",
+      "mask": "busy-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "flowing"
+    },
+    "precision": {
+      "png": "midnight-smoke-precision-48.png",
+      "mask": "precision-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "flowing"
+    },
+    "text": {
+      "png": "midnight-smoke-text-48.png",
+      "mask": "text-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "flowing"
+    },
+    "handwriting": {
+      "png": "midnight-smoke-handwriting-48.png",
+      "mask": "handwriting-functional-mask.png",
+      "hotspot": [
+        10,
+        39
+      ],
+      "strategy": "procedural",
+      "family": "flowing"
+    },
+    "unavailable": {
+      "png": "midnight-smoke-unavailable-48.png",
+      "mask": "unavailable-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "flowing"
+    },
+    "resize_vertical": {
+      "png": "midnight-smoke-resize_vertical-48.png",
+      "mask": "resize_vertical-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "flowing"
+    },
+    "resize_horizontal": {
+      "png": "midnight-smoke-resize_horizontal-48.png",
+      "mask": "resize_horizontal-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "flowing"
+    },
+    "resize_diagonal_nwse": {
+      "png": "midnight-smoke-resize_diagonal_nwse-48.png",
+      "mask": "resize_diagonal_nwse-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "flowing"
+    },
+    "resize_diagonal_nesw": {
+      "png": "midnight-smoke-resize_diagonal_nesw-48.png",
+      "mask": "resize_diagonal_nesw-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "flowing"
+    },
+    "move": {
+      "png": "midnight-smoke-move-48.png",
+      "mask": "move-functional-mask.png",
+      "hotspot": [
+        24,
+        24
+      ],
+      "strategy": "procedural",
+      "family": "flowing"
+    },
+    "alternate": {
+      "png": "midnight-smoke-alternate-48.png",
+      "mask": "alternate-functional-mask.png",
+      "hotspot": [
+        24,
+        6
+      ],
+      "strategy": "procedural",
+      "family": "flowing"
+    },
+    "link": {
+      "png": "midnight-smoke-link-48.png",
+      "mask": "link-functional-mask.png",
+      "hotspot": [
+        20,
+        6
+      ],
+      "strategy": "procedural",
+      "family": "flowing"
+    },
+    "location": {
+      "png": "midnight-smoke-location-48.png",
+      "mask": "location-functional-mask.png",
+      "hotspot": [
+        15,
+        6
+      ],
+      "strategy": "procedural",
+      "family": "flowing"
+    },
+    "person": {
+      "png": "midnight-smoke-person-48.png",
+      "mask": "person-functional-mask.png",
+      "hotspot": [
+        15,
+        6
+      ],
+      "strategy": "procedural",
+      "family": "flowing"
+    }
+  },
+  "requested": [
+    "pointer",
+    "help",
+    "working",
+    "busy",
+    "precision",
+    "text",
+    "handwriting",
+    "unavailable",
+    "resize_vertical",
+    "resize_horizontal",
+    "resize_diagonal_nwse",
+    "resize_diagonal_nesw",
+    "move",
+    "alternate",
+    "link",
+    "location",
+    "person"
+  ],
+  "skipped_locked": [],
+  "visual_approval": "pending",
+  "sha256": {
+    "alternate-functional-mask.png": "6cc92d40b4602261bd287fba103e590c86730bf51c491f3a53babc775e98b063",
+    "alternate-scene.json": "283488aa9fe0a65eea09405318328c86ba9e55da1df89772d0ba1522399ca8c8",
+    "busy-functional-mask.png": "7415045ff64e89671101b8f19b792564772b8d7dd0c5bbc43fdaa98790a49cd3",
+    "busy-scene.json": "ca2727719c9ba19c3a6c475dc3ddd59f579029277d41f15dc7cc62eb5f0319a1",
+    "comparison-48.png": "f5c4ece1f8549d5d79c6452f28811435a1761e03d6f9461a3f24abbaa39b4888",
+    "comparison-4x.png": "8626d13f0b54052d2b45445779829500640d95d8da34b8cf73990b11b9414b19",
+    "design-spec.json": "31426e680e310bd5136d995122cd3b5d2cf343e1fdbfd3b13d226c9a9ac37ce8",
+    "handwriting-functional-mask.png": "b991c0afe6d67d6ede06f3533cb373fa50b9a00d527dcc0711f99a0398403d28",
+    "handwriting-scene.json": "a38e27c8384cf3ad6b0c2c1d1b5591798134fcfa7050981eca77d86d5b5d4807",
+    "help-functional-mask.png": "e415075bc0e2d891be3873d5f892af18e697352a9cbee259b8ad1fcba571d39a",
+    "help-scene.json": "e3eb4361b6857b20a492d7e1c46d9c567c0ed40fd6d9b7fc7fdba72e220edc2c",
+    "hotspots-4x.png": "ddf2ff4a4fab0ed77393b423baf110738e0dd51c4286c162f8e133f80ac32d7c",
+    "inputs/concept.json": "ebc2ee00b7a924c590233d3479c32862b975036d87e47934f19c81af92f97335",
+    "link-functional-mask.png": "0b263416113ded226c8005478779b250e72b617501d8fdecb4e8250f9bb1c203",
+    "link-scene.json": "d80a8b287b499d91364f08a4f467fe124062b80c26b138320d320cbf3adcf36d",
+    "location-functional-mask.png": "5a0501dc2e0db6e7c9a1c4de4aaef5c90a4617dc66ddff771f20d9a04f1921ec",
+    "location-scene.json": "ab81eef54cca54152e5ef8bf47e6a806833fe90b1e153b76c66ead4bc991f895",
+    "midnight-smoke-alternate-48.png": "197173e8423e651a003a64de748ebeb0f478b52c1af20f83fa9c5f79eb9012ab",
+    "midnight-smoke-busy-48.png": "cbf1076b48b15b4bb4e72a05176801121aab49dbad88ba562edecbd8559458d6",
+    "midnight-smoke-handwriting-48.png": "5529ec7e2781bc55e04aa41894cb523636083455c0b0db477bf0e64aeaf26c12",
+    "midnight-smoke-help-48.png": "b83735e68e14001d27beea4c727a8f28227cb21a85a6c65603e7942f97e05372",
+    "midnight-smoke-link-48.png": "e3497f6ed6e064518a9033a1b7167754776f49919dfdf7f2d435c062bebd66b9",
+    "midnight-smoke-location-48.png": "362b7cde904df2a0309d1c63e19932ed6fc6291394014c3caffd0160e726076e",
+    "midnight-smoke-move-48.png": "cd80b4621a3edc1fe53fec8613025a7ab3ade4e98e11c5ab427cf3295b3d6612",
+    "midnight-smoke-person-48.png": "d6a740f8f6ff0930c2d34fdbe69fbc3ea85c31f6e57951c9bd972bc3cff33013",
+    "midnight-smoke-pointer-48.png": "c6bd246ef2dde2542232eef41271bd92f38c2a5c9b15dbe0f8766314910c60d1",
+    "midnight-smoke-precision-48.png": "e0a8f26bbd35b8bca66b98b63687bda3153727d78f7bd9f408e251e1db6ef738",
+    "midnight-smoke-resize_diagonal_nesw-48.png": "96eb30f79e487a71d36cfbd8091fe1f416547ae3b4687c65e2a452eead709488",
+    "midnight-smoke-resize_diagonal_nwse-48.png": "00346c13079fa72df296026e4778ffea43d234c9241f2225956f6aa566e3a915",
+    "midnight-smoke-resize_horizontal-48.png": "464c1664ca81a239ac5872fda129eef61cd791dc9484e64ce6e376276e15bd69",
+    "midnight-smoke-resize_vertical-48.png": "05501b6d6610695d5b87a6eceef3d8146a3af6ab708e8e4191b4b0a2e3d5e371",
+    "midnight-smoke-text-48.png": "7b91ab59d897c729bea767d9f7495436858f259397756dfa18b4ca82a6b3ad8a",
+    "midnight-smoke-unavailable-48.png": "189fff6f89fb275fd44f48e9a4f43a3e38081a24f31489dcc3f5429dff6733b2",
+    "midnight-smoke-working-48.png": "8c7b1e6cd4b93a4912aef5e503fb841bdc316d08637f20f9a3ef0a9e89c4c913",
+    "midnight-smoke-working-prototype.ani": "74a678ab316907d4e6a45f6c65165cb3107cece4bc690967efe07a8a82a850d1",
+    "move-functional-mask.png": "738f408589d622ce0bffea85d41c7a6cf26aff725382626b4c957d3a9f8e3c03",
+    "move-scene.json": "2db28d8e8457baee80983145efbe8342333512c1a408696201e44b23328704e7",
+    "person-functional-mask.png": "5a0501dc2e0db6e7c9a1c4de4aaef5c90a4617dc66ddff771f20d9a04f1921ec",
+    "person-scene.json": "d268bd6702f33aadc1ad14f128195fcee8e102ce6f33c486fa142765d5602fad",
+    "pointer-functional-mask.png": "5eb0617f89bb08c6e0238ef9277f82b737a75d2bde6c750d977f79e79a940074",
+    "pointer-scene.json": "85695858dc087a31c55fc47a489cc3e18fe628c69dd3f0e408f1970b0b039797",
+    "precision-functional-mask.png": "af8ece07e5dfed623cc36087bfc4d98af313e408309c3adad8a603b9c42eec5b",
+    "precision-scene.json": "3b6ec1ff269bed22ab57905e7707f6d5f8aecb38aa187601c2ddc5cda4b4089b",
+    "qc.json": "a45c24e3a2daba9c31e9cdf7d1c8d0d6ab9d51919209302a2d79db4a88c0ecde",
+    "resize_diagonal_nesw-functional-mask.png": "ef3232f4137095d51359b512bc9523a69c2145be87a79dc68fb6d8dfe4f11b7b",
+    "resize_diagonal_nesw-scene.json": "dc764a328097363f70e73ddd221863f84c212cf0e27c6f349ad7c657ebe9e4b9",
+    "resize_diagonal_nwse-functional-mask.png": "3af53f6934b6f9ed075ef9aaf4aba37856bdfebf609b848ef62944153d43036a",
+    "resize_diagonal_nwse-scene.json": "3d00dd29bcc105d25ad3e878aa829683ee5c3fbcdc41eaba5675cb43151166cf",
+    "resize_horizontal-functional-mask.png": "3d572ddebaefcdae3b078044981e059a487ee63ae97eb48b6685f3567335ddcd",
+    "resize_horizontal-scene.json": "953e8ea1916cad469a45ad54d04ef401b697178280ec1dd7670c0ca77754696d",
+    "resize_vertical-functional-mask.png": "9b9b629c06a92094c967bc674d12998f7e7c1bc4f6563255d962938ff39f9de7",
+    "resize_vertical-scene.json": "d826edaf65fcfde2eac8dd35aac91ac8670831ae7c6dc9bf6d81aabe9828627c",
+    "role-plans.json": "2b7d54af902e35e3bbe161d2cb6533035ab05b9b09b154fbbf0e4752c60cffe7",
+    "silhouette-48.png": "cafe9a276569b5010a8a8ae19d3dca529e198b1b3b5711ae68e428957df8e39c",
+    "text-functional-mask.png": "65ad809f6532196d7b635f7c993494a02c76c5103fd1783a2fd8d1ca7ec8403a",
+    "text-scene.json": "3926702c70d27799047d9b791389aee4ead109223460dee6276436f35111fee6",
+    "unavailable-functional-mask.png": "a7add471024a29e72aab24f177d28a8e5c50e896f93f1e46dcd2e8d5a5a9efab",
+    "unavailable-scene.json": "e3ec3d3ef08c19e3c8a3eb0070854697e9bb53db0537e10fb8bbaba7757d8255",
+    "working-frames.png": "59e751e6df9c704bd7cd48cb3a489bb3d617061d36ee9d8dab02987955849c8d",
+    "working-functional-mask.png": "4fee44e29bbfdc454af25c343976377d9f9c52e6137a6448f0335ecdfe8f7215",
+    "working-preview.png": "8c7b1e6cd4b93a4912aef5e503fb841bdc316d08637f20f9a3ef0a9e89c4c913",
+    "working-scene.json": "d732a2159ae4294d4e6ecf7d01bb8e3c249ed9f0f5b00dda73b741ae8fdf3d33"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "busy": {
+    "animation": {
+      "preset": "flow",
+      "amplitude": 3
+    }
+  },
+  "working": {
+    "animation": {
+      "preset": "sway",
+      "amplitude": 2
+    }
+  },
+  "link": {
+    "animation": {
+      "preset": "orbit",
+      "amplitude": 2.5
+    }
+  }
+}

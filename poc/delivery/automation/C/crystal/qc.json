@@ -1,0 +1,26 @@
+{
+  "technical": "passed",
+  "art_review": "pending",
+  "roles": {
+    "working": {
+      "alpha_bounds": [
+        1,
+        2,
+        31,
+        46
+      ],
+      "functional_bounds": [
+        4,
+        5,
+        28,
+        44
+      ],
+      "visual_mass": 550.61,
+      "functional_mass": 550.61,
+      "hotspot": [
+        6,
+        7
+      ]
+    }
+  }
+}
